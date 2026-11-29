@@ -93,229 +93,8 @@
   }
  },
  "cantu": {
-  "games": [
-   {
-    "date": "2026-09-26",
-    "time": "20:00",
-    "home": "Venezia",
-    "away": "Cantù",
-    "score": "85-73"
-   },
-   {
-    "date": "2026-10-05",
-    "time": "20:00",
-    "home": "Cantù",
-    "away": "Udine",
-    "score": "84-85"
-   },
-   {
-    "date": "2026-10-11",
-    "time": "17:00",
-    "home": "Cantù",
-    "away": "Napoli",
-    "score": "80-99"
-   },
-   {
-    "date": "2026-10-18",
-    "time": "18:00",
-    "home": "Trieste",
-    "away": "Cantù",
-    "score": "92-72"
-   },
-   {
-    "date": "2026-10-25",
-    "time": "18:30",
-    "home": "Reggio Emilia",
-    "away": "Cantù",
-    "score": "81-60"
-   },
-   {
-    "date": "2026-11-02",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Olimpia Milano",
-    "score": "82-95"
-   },
-   {
-    "date": "2026-11-08",
-    "time": "16:00",
-    "home": "Maxima Roma",
-    "away": "Cantù",
-    "score": "99-87"
-   },
-   {
-    "date": "2026-11-15",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Tortona",
-    "score": "92-106"
-   },
-   {
-    "date": "2026-11-22",
-    "time": "17:30",
-    "home": "Scafati",
-    "away": "Cantù",
-    "score": "83-67"
-   },
-   {
-    "date": "2026-12-06",
-    "time": "16:00",
-    "home": "Cantù",
-    "away": "Varese",
-    "score": ""
-   },
-   {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "home": "Verona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2026-12-19",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Trento",
-    "score": ""
-   },
-   {
-    "date": "2026-12-27",
-    "time": "12:00",
-    "home": "BC Roma",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-03",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Treviso",
-    "score": ""
-   },
-   {
-    "date": "2027-01-10",
-    "time": "",
-    "home": "Virtus Bologna",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-17",
-    "time": "",
-    "home": "Cantù",
-    "away": "Trieste",
-    "score": ""
-   },
-   {
-    "date": "2027-01-24",
-    "time": "",
-    "home": "Udine",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-31",
-    "time": "",
-    "home": "Cantù",
-    "away": "Verona",
-    "score": ""
-   },
-   {
-    "date": "2027-02-07",
-    "time": "",
-    "home": "Varese",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-02-14",
-    "time": "",
-    "home": "Cantù",
-    "away": "BC Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-07",
-    "time": "",
-    "home": "Cantù",
-    "away": "Maxima Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-14",
-    "time": "",
-    "home": "Treviso",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-03-21",
-    "time": "",
-    "home": "Cantù",
-    "away": "Scafati",
-    "score": ""
-   },
-   {
-    "date": "2027-03-27",
-    "time": "",
-    "home": "Trento",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-04",
-    "time": "",
-    "home": "Cantù",
-    "away": "Reggio Emilia",
-    "score": ""
-   },
-   {
-    "date": "2027-04-11",
-    "time": "",
-    "home": "Tortona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-18",
-    "time": "",
-    "home": "Cantù",
-    "away": "Virtus Bologna",
-    "score": ""
-   },
-   {
-    "date": "2027-04-25",
-    "time": "",
-    "home": "Olimpia Milano",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-05-02",
-    "time": "",
-    "home": "Cantù",
-    "away": "Venezia",
-    "score": ""
-   },
-   {
-    "date": "2027-05-09",
-    "time": "",
-    "home": "Napoli",
-    "away": "Cantù",
-    "score": ""
-   }
-  ],
-  "standing": {
-   "pos": 16,
-   "pts": 0,
-   "g": 9,
-   "up": {
-    "n": "Scafati",
-    "pos": 15,
-    "pts": 4
-   },
-   "dn": null
-  }
+  "games": [],
+  "standing": null
  },
  "news": {
   "milan": [
@@ -364,120 +143,155 @@
   "milan": [
    {
     "d": "2026-11-29",
-    "h": "09:03",
-    "t": "Il Milan senza Allegri ha già segnato più della metà dei gol di tutta la scorsa stagione. E Pulisic è rinato",
-    "s": "ilNapolista",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80ZmJUU3gzc0c1TnM1OEtreU9KZlN2VDE4VEJaTGI0aGp3d2NlUW9sV0tsTXpMbXREM1NQZGJPSEJtX0stRDJqbVFSRjRhYUFuTTVDQ2NYcExvUWxZaUJ1OTAxX3FNVzM0VWZjWXh4RWhXNVQ3N3dmWWRSOA?oc=5"
+    "h": "16:18",
+    "t": "Cagliari-Milan: Modric non c'è, Pulisic e Moreira dietro a Ramos",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUs0b28wSGc1M0x1Z21Wc0tLZTlibHczeFhKZFlUSHpYdW9kOHY4SkkzZ1hDc3MxQXJ0Z1M3dUFQQk5nUzhHN205SndzbFhLSlN1RjZnUmxyUm1Db3VHT2Rka3FPSjhEdDVpbEtZT0ZhNENwRVRwZHo1M09OdWJnOE9EWmtXb2VBR0ZHellSekYyblNnNmh2WkJ4V0ZhZ0Y2VnF4RXJOOEJMQnZNRWZrLWl4U2dPRThaeWFDUFNxX3lZcDhBaXQ1YlRKVU5MRUtGT1c3dHY4RzZtalU?oc=5"
    },
    {
     "d": "2026-11-29",
-    "h": "08:25",
-    "t": "PROBABILE FORMAZIONE - Verso Cagliari-Milan: tre in dubbio, chance Tomori",
+    "h": "15:01",
+    "t": "Cagliari-Milan: anteprima, probabili formazioni e consigli fantacalcio",
+    "s": "Calciodangolo",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGZ0YWVqVk5PNHNCc3lZYTZMczlIbVNQVFdTd0s3Q2FpRXhvbVNQLUhwTC1CcXM4NU9sS05CZjEwQUZ3LXltbUtPQTZWeUFCSG1CQUNKRVdYWFd3YmtvNWM2d3lpY01JbWhiaVd6UzcwLUVDNWc0aVVOWFh0U2k3MGRKRWE5TXBsaW94Q3VDNHRobDFWeDVlSA?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "14:01",
+    "t": "Calcio: Pisacane avverte il Cagliari, 'il Milan non è stanco e vuole vincere'",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeEtRLUpGMmtSTVdlVTIyTHhiX0FhT3psLUg2N256d3dtWkFIRGk3LW1oZXVfZl9SNGhmV1QxQ0hTOVh0YUxRc0dmRWNicEZtZk5FdTdEc01mMGdmdnZVdlU5dzRoalhjN0RoMG1qQ2NaRTJ2bmROV1pITEdwUkx0U2ItMFh1MWtDMlVveThpeVZXbU1YcXc2c2E2dXZSSkFCb1ZTdl9ObGpqa09lVmtfUmFmd2JHSDk2c2N0bTAtd0o1a3YzVm1YVmdPUi1lbFRXZE5MX0xVaHM0Y0liMXI1clRPREpQaklGbU0yWEFiekZLQ3lyRmfSAfsBQVVfeXFMTVJPVE5IVElBUVV0czhHN1RweWsxRFNHM3diMnRQS3dPRlB2eHhMSWp2VHZzNU8xa0RnSVg1S1M3ZkV6dlFDRDAtQkNrOVRvbmVnaG1LSGlOaG1HSDVENEVVRFkzZ090WnRyN1Z5NHladklUaU1aaXhKUUNoSkRNT21Nb3Rab1JwbldnVmVmV0oxR0ZhamJ2dU03WE8teVlDVm05RVgtRWV4VVUtalhUSjBCV0xwS2xuSG1kVjRReHZNM0ttdVVGMHdWTW1TU2xIWG0waHoybjllT2FaUWZyTEM2TFBQaWd3aEExRUpjMzNBaFYtaFV1STVIY3c?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "13:50",
+    "t": "PROBABILE FORMAZIONE - Verso Cagliari-Milan: Ramos c'è, Jashari per Modric",
     "s": "Milan News",
     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFRzVmo4M3hTMUR3TXBobm9BYm00SVdBRHBEVjJvZnNtY0VMa25fT0dveXdZbkozS3F3SWdxOC03Q2N2QUtfS3F2RHBCeWdkUk1JX3g0b2hCX2F5NHRTTkYyVkVZSmNqQUFsV3F1TWVIQm0wQ2RVNEFFTzEyNlB6SXBvRGpoazFSTW1TVWNXTkFfUjRTVTFnOXlZNXk0UXlJYWxGX09JUWlQdTd5Mk1oeWV4Zw?oc=5"
    },
    {
-    "d": "2026-11-28",
-    "h": "20:34",
-    "t": "Calcio: Frosinone; Alvini, 'superate le scorie del Milan'",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ05XdEFqbWZRZjE1WVAzR0hGcXQtVkJRVHFLYm4xa0FJV2NUQWdmemRxNDVUa1A0OHlXLUIzcjRqVzZaeDlFS3F6VHhNSHk3bUF1WVIyRUhiOUR0TlZWU3RtS1VOQS14NkNmeHVYWi1vZVVENm9lQXd4bnJaZS1KcW0xZk4zQ3dQOUJrZVFhVnVUUkhUNmQtZHR1SHVfMGozTUN4TF8taDZKT1p5UkhpQ0dpbXlJQllYS2xiSHN0anVaZnRwTFVmTzhMdzFMZjA5WFVMMzdIME43aHcyalJPcTJxZzNaUdIB6wFBVV95cUxPWUN6MjhkZkd3a2xhS0RRMjJlOXRNQk9zVGhrNHU0X05CQ0RyandOa2ZHT1NOZEp4cTRCVXYwdERIRTBPNXROZjVPSHRQMktkb2MwLWRtcTZiS3VjVDBuVVEzSXYxSTFmVlJLZldsTW5UUHhVTzZGTVpJal9aeXFseE9NUUgtVXFVWVRPdG9TZmp1MllZV25pRm9LWFFIanczOXk2T3NWQ1NOVjBFM2k3RjY0TEpUbF9oVW5WSmFBc3BIS2padDBQQXY2cTkwR09YczdCMGpQTzJ1cmlwQ0F3YXdFZnR5QU5ydzBR?oc=5"
+    "d": "2026-11-29",
+    "h": "13:48",
+    "t": "Pavlovic, Modric, Ramos, Bartesaghi e Camarda: chi recupera per Cagliari-Milan? Le condizioni degli infortunati rossoneri",
+    "s": "Goal.com",
+    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUlBCREt6R2M0ZzFNbGhxUzBNbjdCaFhkR3VuV252OU9OM041SFdBY0hkZFRuVWhkbU8teEtxbmZwdUhmZm14aWNINU1sdGxST3htSnZQWWZqcXZqTHBFT2lpeENfeGZ4WV9SM2duMENPTVphd3BQUjJLNFdpRTFYRGxOVlhfdWlFTmYyUGJqeWhXdlU4dmw4QkdrZGt6R25XcTlXTUJiOE5abnJzVWVhVzlJZHRXSGpxeEFvOU56dWZkekE4b0lKendlN1RBLUNWQm9KYndTU3lDTnB5ZW5hcTlwQzZ1Wmx1N2JDM2lWZzlzM1FHVDNGMDQ5NlM?oc=5"
    },
    {
-    "d": "2026-11-28",
-    "h": "19:38",
-    "t": "Arteta non perde di vista il Milan di Amorim: la mossa a sorpresa sui social",
-    "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVFVjSHdQTWdLSG5JYTZ1dWJHX3YtemlYUWV4b01CS0h2VzJjWW5JZHdkaE43UUVOc1R5SlFqYWJpSWowT19Ydnhyc3Fld09jM1pBVGRpdmZaZzVzRGp5Wl9Ca0ZQVDhLN2JLTktRaXV0MUdoaUF6Q1AwUTUyMzdqdUpEZW9OcVJ1ZjB0amtGZkhRb3FxZU91VFRfdDRoT1V2YUdRSVgtVF9XeEM4VHRhRFRBTV91OTNrVlAzX1VvdnJ0NnA3RjU2Z2pLVEI2U3VlaHFlaDlSSEwxZmdM0gF4QVVfeXFMUEpRcklsLTFQY1VCbGhHS1R0b3BzZXpaajVjVlh1TTAyb0Y1N181OF8weUU4bUp3cnhUb19fb0FsNHJ5bTZDQ3pyZmdaa0FkYlB5Q2FNSVcwSC02eWRNWF9hVi1DS0hEdHMxNy14aHVCclhobWtCaXZC?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "19:35",
-    "t": "Cagliari-Milan: dove vederla (Sky, Dazn), orario, probabili formazioni e classifica Serie A",
-    "s": "Il Messaggero",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcjYwVkUzXzYxR3d0eUhuRlFZYVFueU5vVjIzaUctX0UtZUpUTG04NFBSaVR4S2l1LTFPaGxhRnhHR1hWdko4TTFNUERyWXdpaGFlZlhjb2gwRFVfQVBNT2VFLTlsb1VjbVdoU1ZMaEJiN0tYRFJaRzJXZ2hpXzdsaGNtV0ZkeUgwOGpvSmo5bzQzdXlMRFB2ZHFIMUlyc0xiT1IxSjNZYVpPU3B3cnFjN0cxYzhBWFJuaXVIdDJqUDItWG94ODVlcHhzZm1aNFlhS01J0gHYAUFVX3lxTE5RYzZEUUwtOG9fTDhxYTdrU1V3WEIyTzRvQjU3UHNuOUNCbDJnMGI2aTZWWEppeVVqNEh1OS1XN0N2S25oMWR5MTZZOEtYcDRQSmkzRnpTUklHaTZvdGEyX1ZzbDlmc0pDM3RRd1M3eUkwYV92b3lyOVJUVHJYUXJfV2V1SlNrWXpxcjRyQmJVM2pUekd0WVJFb3ZQWEo2cDZ4MVR6Sm8zRllON2FOSGRoaUhPWUtVa2ZiMUpKWDdLQkNqcVEwdnhIQ0pnWW1vdkhGUnl0U01kTg?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "18:41",
-    "t": "Pisacane-Milan, nove anni dopo",
+    "d": "2026-11-29",
+    "h": "12:15",
+    "t": "Cagliari-Milan: LIVE – conferenza stampa Pisacane",
     "s": "Calcio Casteddu",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jSWg5U2hZZ0JYdG52eklQeF9WOGtGSEZjalU0dUhubEVGaVRYeUtHaFp0NkN5Y25NTXczeU12RVg2ek9NU19zS3pwRFVYOHJhSjM1N1JCQTZqZEhqYnp0Rm55T1NmcDJaeEkxa20tRm1ZeG5iMFI5X3BCYw?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3pabXMyR04xdlR1b0w2S1pzZ29VUGEySDRrUUR3OV9haUs2UG9RWUttZmgwNGZCbGg5OXRmUUY1aGp0MXpTVzBKU1dqclphaGNBZ3BXeHRuckdZOWdUSk4ydmNXbW1hT1VlQTZ4bGpRbjFwbDFUeHAzVnNfMjZTamJueXhNd0otWWNyZTByWkdmZw?oc=5"
    },
    {
-    "d": "2026-11-28",
-    "h": "18:31",
-    "t": "Mourinho non spaventa il Milan: Cardinale lancia la sfida per Endrick",
+    "d": "2026-11-29",
+    "h": "11:53",
+    "t": "Capello si appella ad Amorim: \"Mi chiedo perché questo giocatore del Milan non giochi sempre!\"",
     "s": "Tribuna.com",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUt1alZHVGF3ZVBaeFg2endVQmZrVi02UEJVY3VjVXBkRVpTTWEwaU9IWTdEUE5mNjI1REM5T1N2U1IyNXRzTHI3RkQyRHFRUHM2SnNSQlc2aXVoNGg2U1ZNR2dXd0cwVGg1cXktOXR0ZDFCc0RLNE5zX0N2LWZ5akt3WVpoLXBHREMxNVB2NEFmcVpKMHRVVjl5QS1tZ1pPQ0pYYWpmckN2c0Vy0gGyAUFVX3lxTE4wdkRGV3lma2dfRk15bm03eGZBMDNPLXFWVzdwYjlNdlpBcGUxTXpndVFzZEpuZHM0MTUyalZnWEw0T0p1Nk1POHktSk1vM2dVWEE2WDNoeF81c0JkZ2tyakdQY2NFVk1UUkc5Y3dXZURoal9kV1BJa0pfTmtVbFFQVjhmQU50ek16WU9yRXpidS1hUDY5Zmh5dTJIMXlTSDJfRkhUMHY0WGhnZUhYdWRQTEE?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY3ZPMEdpMjBsWHhkczF2aTZyeFdiVzgyTDAwdWIzNE5MUDdyZDBoZTZmWEVQTWFNM0w0V0dlSkt6cHVlVTJ4N3dfY01GVk9iUUpGOTBRVC1zRTVoUjVJUjZrcllkcm5ZWTl6eTduUmd0OU5DOXJjYXJSRmNyYURtUkViNFlSbDM4azMyMFE1SXAyMk9xRDlrN2NGTmRmS3RiUDI2cE9xTDlvRE9xZHlYcTkxb0ljX1V1OGNkV1NXOXdwaDNDMVN3amkyVkNMUdIBzgFBVV95cUxPY3ZPMEdpMjBsWHhkczF2aTZyeFdiVzgyTDAwdWIzNE5MUDdyZDBoZTZmWEVQTWFNM0w0V0dlSkt6cHVlVTJ4N3dfY01GVk9iUUpGOTBRVC1zRTVoUjVJUjZrcllkcm5ZWTl6eTduUmd0OU5DOXJjYXJSRmNyYURtUkViNFlSbDM4azMyMFE1SXAyMk9xRDlrN2NGTmRmS3RiUDI2cE9xTDlvRE9xZHlYcTkxb0ljX1V1OGNkV1NXOXdwaDNDMVN3amkyVkNMUQ?oc=5"
    },
    {
-    "d": "2026-11-28",
-    "h": "17:48",
-    "t": "Milan, Camarda recuperato per Cagliari. Prudenza per Modric, Gonçalo Ramos può farcela",
-    "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYVJIcjBQekU5N3VEaFpxNVlIN2ppQTRvVlRIYVBVSW1qM1dVNk5NeVpjdnN1ZHZNWWZ6WkdRZnZ0c3RYbkJLWUNJbkdXWDlxejZVejVvWnR3dVlUVmtmOEQxZkpNek5nTWQ1LUpGc3VGdmN1S2RzQmhVbUlpSW0tZjg4a1Rub0gwd3ZDRnNzYUEydTJNSjVfeVE1ZTNCR3ljWmlQSFF4bEZxR3BOWWNSRW1lT0pCb3FEUnlGbVhGWXFsOHFCSnZSZzV4UEZRb2JsY19JczhlTlpNT3JGVl9rcmRWNzNkQdIBeEFVX3lxTE9GWmt2bWtpdHE0b3pqdE5zOERTRUxGWnhyeXVWMW5jZi14T3VBcXhBQXZ2d3BQQlJ4WHgweDNkQ1pfSGIzbVVoVVpfSllXV0xHa0tyR3hxOTQzcUw4TnhxSjU1RzhnbGhvRTVLMW4zb3FtWnQ0UkFyTA?oc=5"
+    "d": "2026-11-29",
+    "h": "11:24",
+    "t": "Milan, Cardinale stanzia 50 milioni per il mercato: nel mirino c’è Balde",
+    "s": "TaorminaNews24",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWi1yYm9RQklWZjhRMHdjaFdiMDg0d1pIQk5VUzBiYm5xSk0yTmZ2MF9WeElXQ0tzMnJMTkdsTldkd3YzNkxGNDExdXdiNzE1a2VZV1Y2aWpwd2w4M0NXRGdRYTJGWm11WlJobkVhUkR2X2RpUjBLY0RWU24yUmtLQ3VZSXpPejJnY0FMUExQMWhxQjl0V2lsM0JmREhnZw?oc=5"
    }
   ],
   "cantu": [
    {
     "d": "2026-11-29",
-    "h": "07:36",
-    "t": "Il CNA rifiuta il tesseramento di Jure Zdovc con Cantù",
-    "s": "Superbasket.it",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTFFOXYwYTZFSVNlVWEwVzdqbTJmSGxWNW9XS1RVQndGSWk3RW40VzgyQWZBZGJTZWE2M2JWbkFRNWJPN1luaHZFbTdESTBBY1Zoc3REdGdIazg1TG1UVU1PQmw1QUlOcDJ6TWJCeU5uS1gwUFlFa1BwRnBpYXNlQVUxejJEZklQV2VNZngwcFpnWWJidFE?oc=5"
-   },
-   {
-    "d": "2026-11-29",
-    "h": "05:22",
-    "t": "NextGen U19 2^ UD: PallTS e Apu ko con Scafati e Cantù oggi contro Reyer VE e TV",
-    "s": "Vale Tal Gei",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3JtSGZVRE0zd3o5dmh3RnNOU254alRfT0IyUjVPZC1FMHh0eTZ3Vk9Zd0taWGRhdU5YS0pjLTJIdU5BLTFJOXJLdm1LVlUwU0hhdzU1M3pJU0cwNUxGUlhoZjVTdDUxdTdqSXhJNGw3aFBOU3VqMkFlWkMxQ21YazdJM3F1elJtQ3YzczNscVdyZWZTQkpEb2FkN3hhMnloRlhnU2dVNmlEY1k?oc=5"
-   },
-   {
-    "d": "2026-11-29",
-    "h": "01:05",
-    "t": "Pallacanestro Cantù, caso Jure Zdovc. Tesseramento rigettato",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVlUa2JsdTR1UG5TNzlqUDFIbWtxekJiRTU2cEExZDNuQVlLOG42bXp5Vmh0NHFKWThzMmgyZ0RQX3g2UFMtQzZnVjFEX2stSFZIUF9oYU1YVURKWVpqcU45c1lZbHR4RjZURWhFREJwcndFaVhaRnM1VUxZdTA5Y2l5Y0dzY0ZGRFlXT3JlS1lKQQ?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "23:15",
-    "t": "Clamoroso Cantù, il CNA rifiuta il tesseramento di Jure Zdovc: cosa prevede il regolamento FIP",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcUdtd3FlVW8xZG8xRTQ0MDV4ckI4dzYxcGliZjJYNFA1TFpaSlNjUHZWbjVEa0N0dEExT1FtRXBfNFl0N04xZk1KazA3ZG5kcmwzaWhrY3BiOThzaWp4R1RIbWVqa3RiNVZ4TnBWUURyQTJIR1pWc01wdlE1dV9IbUd3RkxZX21rV3VGdTlZQnhyMGIzcy1uYjVXMjdHRHNGZHZKLVJJN2VfZUxhRGxxd1dWNDdWX3NsaHBEbmtOZWlGNXEybjNGNTdhM3BDa0I5RmIySng5RTU?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "22:51",
-    "t": "Zdovc non sarà il coach di Cantù: ecco il perchè",
-    "s": "Backdoorpodcast.com",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91NXo2UjFyV2FnZXN4RU51WWtKNjlIcUxNVkE5QnB4WnVJMVRESk94cjNqZDhWUENPcGctdVJaRk53WDZ6MzZFc0lwYmk3eWZObEE0bFR5bjlzd3JZbWctOHItcU5LNWp6WWFDdFgyQmwydHpGa3JOTzd3?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "20:24",
-    "t": "UFFICIALE – L’ex Cantù Hassani Gravett torna al Sabah",
-    "s": "Basketinside.com",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1FwOWdab3ZJV0NYbFlIWUIzYlZLbHVEb3I2dEJ0NDNieDJ3TThZVG5zQ0MzVDNKeUNYcWRnbGJiajBwR0p0dDdBOWxCeXNtMjFyYktWZm5GV200U09lcUZhcl9UZk1xX3paekVjdFhUQ0ZnMEpxbndid0NVOTRGM1NWeDFvNTZsMW50Y3RHOS1uRGdGVGtzeE9SV0hXR1BmbUpnZnFVamNaMjJyV29YcVR5b1psZDUwQk1IZ0hKV2lGdw?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "18:00",
-    "t": "IBSA NXG Cup 2026/27, Girone A: l'Acqua S.Bernardo Cantù vince contro l'APU PrimaCassa FVG Udine (75-67)",
+    "h": "16:20",
+    "t": "Virtus Emilbanca Bologna vs Acqua S.Bernardo Cantù Girone A",
     "s": "Lega Basket",
-    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EM1QwWkRGc3dwMWs2QVhWTUN0MVBTRDBnN19UV3JoZ0RFQmJMdE9OUklzV012MGhYR05kM3FpRFBvemp1d2pkTm5mejRFVnRoUmhjUDg2VEE0ZXl3cWFXRXF5Mk9lQQ?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUdiWjA2TWlFQ1BucE14NlEybFhBSVZTSFR6SVlJTVRPU1U3ejg4emh6ZEtqM0RqU2Mwdk8zSFdheTdhZTVCSjl0clV4bkNRdjhOYzc1ZTRhb0tLcXg1T3lXcHFidUlnTEMxbFBjTFVGT1IzaGM4bEg3bDFtTkZpZTY0SkRZYXRGRWRSUA?oc=5"
    },
    {
-    "d": "2026-11-28",
-    "h": "17:39",
-    "t": "Cantù, Hassani Gravett ha già trovato squadra: ufficiale il ritorno al Sabah Baku",
+    "d": "2026-11-29",
+    "h": "15:50",
+    "t": "Cinque giocatori in doppia cifra per le V nere nel successo contro Cantù",
     "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFFxMWpwbFJYWWx1ei12bHBxOHdXM3FfdmdabElTeEs0VVlUN1YtWDFjR2dMWFpJOUh4d0FRbWVvTF9zSFU5MTBDNmlDOUVESkd6c3IyS3piVm9oZl9aT2UwUXphOGo1MWh1R3hyQjRSU0laSnlzZWl4R1p0YkdaZENlcGM2R3FkYzFneGNVY2licTVvWFdGSE56MXF0SlhfaVVITGJyc2FSaC1RcFdIelcwb0ttZlh1?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2xEaFlwLVFHdFRvdFB5dUNSVG12VG1FVlFfLWNmOGZJMkVlWG9sYUpWNWxmdm1WYklSdUM4RXFubnBaZ2FtbkpHNUZ3Qkp2Q24xWWI4SVZ4T3ZzcEJndVU4X0tmNnhuSGZRVjRFVVYwdDlabThPNHBmWXdncUUwQkpjb1RMWEFiRklkNXNoNXgydy1sb1F0RlZYTERTZmY3NTNFNU5xUVNZZFFjWk04YmRR?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "14:30",
+    "t": "NextGen Cup 2026/27, Girone A: il recap di Virtus Bologna - Pallacanestro Cantù",
+    "s": "Lega Basket",
+    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xQTlpbXZrZVUtY1Z3TVU0LU1fbU93d0xpbEdIbWhmSnlkc1RoVWMtcFU1X0JYa1h6Y2ltT3VYdGxZY3YtQjFCcXoySE5ZT0lQMGZObUpsc1kxVHBoQTNEamNnZDVHVm1M?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "13:41",
+    "t": "Pallacanestro Cantù, caso Jure Zdovc: rigettato il tesseramento del nuovo allenatore",
+    "s": "BasketUniverso",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1NXal81RTRmbS1MUTY0c29vZ1VYZGQ0aU1XMWtFX0VzS0luX09jZU02YmdyNVp0QXBQZnNJcGpvR05VczRSSG5uaVBlQWVkOTJhOThPcE4yanRjaWZOMWRJMk1NSy1XTndNSGdKMmNLQWFnUXhMOVBDTGZmNlM4aEhGT1JmSWFUb285WkY2SVhTUTlhYXo1QUFUWTZndm8zSDU2enktTmlaem1DamxXbXJfZw?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "12:47",
+    "t": "Terremoto Cantù, Zdovc non può essere tesserato come Capo Allenatore",
+    "s": "Basket Magazine",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVY2S1FrZGdrNks0REFRM0c5cXluSnc3QVFscVNYdHhXRnNuV0drMzRtTVlfcERiZHJyQ0xIdkoxdHVfbFhOc2Z3MnZudlgxYVZTdTFQUnR1cnRrMTZHZ0pob0RLaUxqdEJSSWExb2hxRFFzeHdHbDl6X3VsU24xSE40aU9kYk0tSWx1eWNKZTE4SURrcE03TWFDRQ?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "12:03",
+    "t": "Cantù, il retroscena su Attilio Caja: mancata l’unanimità del CDA prima di Zdovc",
+    "s": "Backdoorpodcast.com",
+    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DMllrYWlETzNLckJZQk1PdS1HaGV3NlRUeTdTM05lbjdZQzg3dTFxOHBkVS1jNzQzbTZQQTVMWU9USmNoQ1UzWUI5YUJkcnMtWGdySW5fXzhPZkNMMWl3NE1SNWhhdTJvYnpOLVR2cw?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "10:56",
+    "t": "Cantù, problemi con il tesseramento di coach Zdovc",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQU9vSWFxalp1SVVWc0pVaEtrOXJmMHUxR2xndU1RWEV4TmFCZkw5bThmSGpubXl0X1RqdkE2LVJUS05GekE5aDZCYV9TOGI0QmdfTGtubG9tdnFCZ0ppcVFtNEVXSWN3ZENmb3VxaloyQVNUNWMzQnpfOWxTYVcyYXU2OTRSUm9rVzJMNUpXTTlCaHlac0dSMHlNMlNyRC1mOHJHSE8wWjM5UVpDeDlWbE84QVdNV013cEHSAXhBVV95cUxQdm12WlpTZG9hSXo4cUItbEFGc1l5dEEzU0lYZWZtaUhDa2hVaWJVX2pjYlJiTXNlS1lKaWVicE5aQUhra21BTWwwS0tYSXBmTUo1bFluWWtYbUhEemVDYUJLXzk3NW9nd0tNeGdHTnZHOFhXUFJnSm0?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "10:48",
+    "t": "Tegola sulla Pallacanestro Cantù, il tesseramento di Zdovc a rischio",
+    "s": "Espansione TV",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNi15UkRycmE5b0oxMVZZbVQyRlJYSmJib2k3anpfSmlUcGRab2swMG9RU0Z6UnRHX3RPSDNiYzhDc3g3b2piWG5OeUYzMlBFMTFEdTVwM1lISGZxQ0ZwZkNaV2U1UGF6RkhlMXR4RnNEWTFPSUV3aEg5RGFGN1lrX05sY1g1bWFwN2xRcW9xQy1LSnNSQzNVZlZyVFY4cUY0NnVNSnVfTGNoV1k?oc=5"
    }
   ],
   "como": [
+   {
+    "d": "2026-11-29",
+    "h": "12:22",
+    "t": "Como-Juventus, il calcio in TV oggi: orario, canale e dove vedere tutte le partite della serie A",
+    "s": "Libero",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTZzUGFVa1JHbTU3YVlNSF9UbE1SWVpIR0Z1WUhjcFdRVG9KTjJqVER2NU45NmtMSGd5MGpvVy01RGNBendLUWthUUEtX255YlhsUW85WkhScVhKS1BJZEZPWnlzTlhkc25YR0JYN3ZFOFN5eXdOcHktS2NKXzNDa25DM3lCWGF3cUk4NEN1NFZoU2hSeHlKd3VTSmZia2dkd2NtT0NCYi1rT2Nnc3JNYnM5Ukp5Q3RQNU94T3l30gHDAUFVX3lxTE1XTXN4VktqQUt0NFhzWXE4MTJ6T09rSmJZcUVPaXp5bDk4LXRQbGNfS0NGTW04cnI1TzJxZ21nc3JHTzNZcUR3Wkh3bHBMZHh2STlVWWJNUTA0UE0zV2JzMVR1UzNxZ3M3WWtkZkw2TXh1Q3RwU1RXNXMtbktJX3d1THR1NlhoNHM2WEh0MjZvQWtGLUxZQmdHemZmRk9wV3llejdnbXFnUEJTZTdyY3lTZ0lQaF9YZW9Rb3VhTWtaWWxiYw?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "11:48",
+    "t": "Statistiche Barcellona - Como: Risultati Calcio",
+    "s": "www.eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWtBMnFyVUU1WkpwcFVrTmQtenJYTml5TmFVLWs1ajV1SXpYODNCdmxIVG93eXlNQjI2blYzRmdzb3ZBSjdXSk9PM2JjZDlkaURwSFkxQXdhQVJyQW9tdDh1bGxKM1NMNi1NZlNWWkprdFQ2TzByb21ONzFkOHBxeGtWQlk2SnZ1YXNmYVJjLWF5bmVpX3RVNFh4dG56SUJoTWNtRnlB?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "11:27",
+    "t": "Match Preview | Como",
+    "s": "Como 1907",
+    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByM3hiRFhlVVZncTViMHgzNVRjb1BJNXJpZUdsRV9LZXM1aGxLTmdVNjlPLVQ1S1UwWDAtRGRjTm80OWZXVWg4R05oclktU1RwOGFkcWtvVGE4US1rUFBlZFlJNVh0WktIYnc?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "09:40",
+    "t": "Como-Juve, probabili formazioni: mossa a sorpresa di Spalletti, Fabregas ne cambia uno",
+    "s": "calciowebpuglia",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XODVzZ0FHVC1lRHF1RHYzMUpEcUdSRVZOcllQY1ZOZUxvUTJFTmt5UnJwTXQ0R0tEWGhjMnZIM05rX0Y3OC1zaU9hdmxXT2s1Q0FkR01vVQ?oc=5"
+   },
+   {
+    "d": "2026-11-29",
+    "h": "09:33",
+    "t": "Como-Juve, le probabili formazioni di Fabregas e Spalletti",
+    "s": "Corriere dello Sport",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY0dEZWVHVDlTTjNNWjV2Ym5fTHNZTjFXZ0FicWdlZ2pQUXVYRmMzWHBHdDgxLWkzWTh4NGFPYUVWZlJkYl9SWWRjcnYwLWhha1l0X2IwOWVpR3NFR3E1NnNyWVdrQlcxeWxtWmhqUnV5ZFZlc0FUUnN3QlFRUFl3NHc0YkYtVFhpMTExT05JWXRuMDJ4eGFjNXNPSEl0RFZJa3Jic0RaZXBHRDJtSGlHZTV4eDNlU0E2R3hmb2JlcDU1MTMzMEVnZDZRbVrSAc8BQVVfeXFMT3BDV1ZpaUZ6c1RYNzVNX0NwUGFBazhOc1R5Tlg3MjExZEpZZHJLMTFiaHhQLThhN1lhcTJ5Vzgtcmw2NEJ6YlpFVFJJOTVYbDRLQ2hEQ0g1ZXZOSUM3S0NxZ1Q2ZFZCT1RMUmdiYUxoR3JwN19YcTAzNlYxQ3d4STIzWGRUemxCSFl4Wll3VUlMVW00QnF3M0dubDlhZGhhZWxydnIxelFJXzh1STFESmlydU5XeWF5aHg4U1FFeDl4S0lHUkxjY1NlRUlvNWtB?oc=5"
+   },
    {
     "d": "2026-11-29",
     "h": "09:30",
@@ -494,45 +308,10 @@
    },
    {
     "d": "2026-11-29",
-    "h": "01:00",
-    "t": "Como-Juventus: dove vederla in diretta tv e streaming, probabili formazioni",
-    "s": "la Repubblica",
-    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNExYYXppMEEzUllwUzZySEN0NVI5RU1qc3NOQ3JlM18xbnN5VEdJWDJQVzhrN0RGQVg0RUYtTUZyTXIzVmwtREtOUnNPSTAwUVJFMHg1VG1vVzUwdG1Hc2dsTEVYQ1VIcUVYZUt6dlVXbHYyRGJrcWMwaGhiU0dpNC1lVWRram9STEY5N000S2pFMVBvME9fQzhCMW4wdUZfSmFjZkRFZ1JjMVNuajNDeHJuU1c2Y05fYWNldjBuRWNVdUpvSXFIRjFicWZNMllLMnZGX0Nn?oc=5"
-   },
-   {
-    "d": "2026-11-29",
-    "h": "00:12",
-    "t": "Le probabili formazioni di Como-Juventus",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmJOTEQ5WUlfVkktanVGUnhDd19GLVh5eVJKNGxGZHJjS1NFYlVabVg3azFqa2xqWHUxdFhsMmYwNXMzTTVKeU9NYTZBbWIzeU5VcjFNSHdQMC1Zdkp1TUR1UWk1X0tWTXVPVzh6eXl0cGY4SVJoVEw4SGJVUWRxcnFIZTBKLTVNeE4xT0hLb0xUVkY4T2R3Qg?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "15:27",
-    "t": "Fabregas in conferenza stampa alla vigilia di Como Juve: «Recuperano in 3. Siamo una squadra umile, i miei giocatori sono operai. Non abbiamo niente in più di loro»",
-    "s": "Calcio News 24",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmp1TkhFZWpTdkkwMWtQVUpocExIWlk5cHF3akE4WjVhTVVEYmRCUzdDY2JkS1Nrb3lTUFl2N0J6RExQNlpQMk0tbVBxS3VDLU96MnBydmcxd25qRjFPa0M3NGtMaVJzMGdIejhzRDZzSnFyb0JPMnYtYlBKaTZRLV9nY2c3MFljcGZHQUtjMVFwZDEwcFBVWXVJVzNSdw?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "13:36",
-    "t": "Quando gioca il Como, prossima partita e dove vederla in diretta streaming: big match contro la Juventus",
-    "s": "DAZN",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0M5YWxkTVU1VHItRDJfdGpTNmVJcWx0VUlwVVRDQ0xUZzZXZ2M3dVl4RTk3YnRtWjJnakV4OGQ5YTJJU0p3Y3NhMGJQNDlpWDVqSktrbnZuM0E3aTFuUjROTnIwd2Z2N3VCSGM4TXkwMVpYNjJQdjFQX09VQ0RWTjFjS1lYRmJqRWltZDM0TTNJekZkOE0wMWF4MFdxRXU2TmNjQmlzUFF0ZHFrTm1NTGtkNk1wdGF4djVHZk1FdVZkVngtWEw0dA?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "13:30",
-    "t": "Como-Juventus, Fabregas cerca il tris contro i bianconeri: segno “1” avanti a 1,95, Kolo Muani vuole essere ancora decisivo al Sinigaglia",
-    "s": "Agipronews",
-    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeExEX1FsSm5xemY0aGZyU19lWXlQTU5iS0pfeFNDekdaaDJKeHBHUHp6Yzdsck1ISk12LUN1RE9UNkJ5ZEJYdmRKTkNoUzh2RXFBdHlBSkNLaTljU0pDaU1PeGxXM09GYU1yNEc0SjRDaXVYQ3JCelo0dVVCMzNvWVlyVVZiNFoxR2hxOWZJVHh3ajZuZksyZ2dRbXJNYnZyT2tfRmJPa1VfVDdWRVBqVmREUGZrX2dHNmthcHNQYmtyUWtrc29QQmRZc083aGF6VDFlUTVLRExsdVgzX0lUWml6OU9WdEUwMUROTVRGRHMweXhnMFE?oc=5"
-   },
-   {
-    "d": "2026-11-28",
-    "h": "11:48",
-    "t": "Probabili formazioni Como-Juve: la scelta su Kalulu e l'idea in attacco di Spalletti",
-    "s": "Tuttosport",
-    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbjRSMzFaTV8wSWFEdllaQzducXlMb0xEMWtZell1SDVpZ1F1X0tEQWExbzFCTkxJWHBlVGZLbVNMel9JWE5OWmFwbERVMXp2eHplRzcyZ3JwYzR2a012SkpvZzRBU1NTbUN1Zml3WDVSaFhfN1dXbXJKVEM3dV92Y1dqTERKNmJTOVQ1dmlwQkJfM3VGQ1ZINExiRjllREVoWTFuUlFtZERxdF95QmszNnRSNjFwYmdUbDltUWNZQ2RCcDZTV2xZdWZabGlwQTdwXzNVVzN4MHp3eHE4SGpLR0xWdzVlT08xb2JOcGsyMWxqd9IB9AFBVV95cUxOT2ZOT3JpRkt3S2Rhc0VrZVh1X0FsdWZ4ZjhCX01jR2JVdWhVT2hNXzB2cThuTlFkQkttME5CV2kyaUNpZUd0R3VKV3JVSHVyT1JBMmJma3VhNUtjZE0zR28zRUdYb3gza0lKeVFsakZZVHAwblFDQ2c0NEdObGFtaEVRVHRBQTNPcWdicXFscHhUOWdBb3ZIcHZwdUJCckNmcjZlSkNnbU9DUkVCMTh2N29lUThUNkNUQzJzazRHM3YzOEROeWRzZ3JYYnFRX0FvdzRkeXg4eWUtRzFIR3VlekdSdjZ2VXNKVGpCajYySURyaF9m?oc=5"
+    "h": "08:17",
+    "t": "Como-Juve: Sky, Dazn o NOW? Dove vederla in tv e in streaming",
+    "s": "La Gazzetta dello Sport",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmNRSFBvQTFjQ2dTYWJNdDZ5TTRwajNOZ1dQUlV4NjdUYWJtbnFZWnlGS1ByYUhaTndBc3hJM3pZVlc1MEs5N3R6M1JENnMxekRMUG1xNUV2b2VIcjQtc21ucG1oSERmdzZCaUYwelhLRG5KZXZtUVJVUG95V2hIckE3VmdaSW5ULTNQQzlPZTBzNHowMFJuN2dXSnhMNkY2ZXpZM1lrc0ZrMUpuUUJLN0ktT19GYXNIU0FYUDBxazVEajM4UHc40gHMAUFVX3lxTE8wZ25JWk9FSzRCc2hCSG5uS2hkN2M4N3A5SFFLOVpEbDctSjBzT3dxMmI5TFB2TGxoajZRNnVYNElMaUVBSFBGNldJYmZ5eklManVUUGxwcWl1ZzFwLVNSUWtyY2dGNkhiV0lXQmZlaXd6QzFEbU5acTd4S3k3aVJKaGRjWl9laktxblJ0T0NrQWpEV2VXZkx2RHQyUlp4RFZ5RnM1U0Utdl94TEtBZHc0ckcyV2hWY21Sak9sZjNidjlBcWNCVHZIS1RISw?oc=5"
    }
   ]
  },
@@ -862,7 +641,7 @@
    "2": 8
   },
   "2026-11-29|Como – Juventus": {
-   "1": 48,
+   "1": 49,
    "X": 27,
    "2": 24
   },
@@ -1139,16 +918,16 @@
    ]
   }
  },
- "updated": "2026-11-29T09:06:23+00:00",
+ "updated": "2026-11-29T17:43:57+00:00",
  "log": [
   "non finita Como – Juventus STATUS_SCHEDULED",
   "classifica milan 4 27",
   "classifica como 5 26",
   "classifica milan_eu 20 6",
   "classifica como_eu 3 12",
-  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 9, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
+  "cantu 0 partite None",
   "notizie milan 3",
-  "notizie cantu 3",
+  "notizie cantu 0",
   "notizie como 0",
   "stampa milan 8",
   "stampa cantu 8",
