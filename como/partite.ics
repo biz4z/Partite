@@ -199,15 +199,10 @@ UID:ae5f5bc2d600dee6@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261129T204500
 DURATION:PT2H
-SUMMARY:⚽ Como – Juventus
-DESCRIPTION:Serie A calcio · 13ª giornata\nTV: DAZN\nhttps://biz4z.githu
- b.io/Partite/
+SUMMARY:⚽ Como – Juventus 3-0
+DESCRIPTION:Serie A calcio · 13ª giornata\nTV: DAZN\nRisultato: 3-0\nhtt
+ ps://biz4z.github.io/Partite/
 LOCATION:DAZN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Como – Juventus tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffdf004873f3d7a1@biz4z.github.io
