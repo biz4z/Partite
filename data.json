@@ -18,27 +18,13 @@
   "2026-11-22|milan": "5-1",
   "2026-11-24|como": "1-0",
   "2026-11-26|milan": "2-4",
-  "2026-11-29|como": "3-0"
+  "2026-11-29|como": "3-0",
+  "2026-11-30|milan": "0-1"
  },
  "standings": {
   "milan": {
-   "pos": 5,
-   "pts": 27,
-   "g": 12,
-   "up": {
-    "n": "Como",
-    "pos": 4,
-    "pts": 29
-   },
-   "dn": {
-    "n": "Frosinone",
-    "pos": 6,
-    "pts": 23
-   }
-  },
-  "como": {
    "pos": 4,
-   "pts": 29,
+   "pts": 30,
    "g": 13,
    "up": {
     "n": "Inter",
@@ -46,9 +32,24 @@
     "pts": 32
    },
    "dn": {
-    "n": "Milan",
+    "n": "Como",
     "pos": 5,
-    "pts": 27
+    "pts": 29
+   }
+  },
+  "como": {
+   "pos": 5,
+   "pts": 29,
+   "g": 13,
+   "up": {
+    "n": "Milan",
+    "pos": 4,
+    "pts": 30
+   },
+   "dn": {
+    "n": "Frosinone",
+    "pos": 6,
+    "pts": 23
    }
   },
   "milan_eu": {
@@ -322,6 +323,11 @@
   "milan": [
    {
     "d": "2026-11-30",
+    "t": "Cagliari-AC Milan 0-1, Serie A Enilive 2026/2027: il report | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/serie-a/2026-11-30/il-milan-passa-a-cagliari-1-0-firmato-rabiot"
+   },
+   {
+    "d": "2026-11-30",
     "t": "Cagliari-AC Milan, Serie A Enilive 2026/2027: statistiche, classifica, arbitro e squalificati | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/serie-a/2026-11-30/cagliari-milan-match-preview"
    },
@@ -329,11 +335,6 @@
     "d": "2026-11-27",
     "t": "Olympiacos-AC Milan 2-4, UEFA Champions League 2022/2023: Omari Hutchinson migliore in campo | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/awards/2026-11-27/hutchinson-mvp-di-olympiacos-milan"
-   },
-   {
-    "d": "2026-11-26",
-    "t": "Olympiacos-AC Milan 2-4, UEFA Europa League 2026/2027: la cronaca | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/europa-league/2026-11-26/rimonta-milan-ad-atene-4-2-all-olympiacos"
    }
   ],
   "cantu": [
@@ -364,60 +365,60 @@
  "press": {
   "milan": [
    {
-    "d": "2026-11-30",
-    "h": "16:21",
-    "t": "Cagliari-Milan: dove vederla (Sky, Dazn), orario, probabili formazioni e classifica Serie A",
-    "s": "Il Messaggero",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcjYwVkUzXzYxR3d0eUhuRlFZYVFueU5vVjIzaUctX0UtZUpUTG04NFBSaVR4S2l1LTFPaGxhRnhHR1hWdko4TTFNUERyWXdpaGFlZlhjb2gwRFVfQVBNT2VFLTlsb1VjbVdoU1ZMaEJiN0tYRFJaRzJXZ2hpXzdsaGNtV0ZkeUgwOGpvSmo5bzQzdXlMRFB2ZHFIMUlyc0xiT1IxSjNZYVpPU3B3cnFjN0cxYzhBWFJuaXVIdDJqUDItWG94ODVlcHhzZm1aNFlhS01J0gHYAUFVX3lxTE5RYzZEUUwtOG9fTDhxYTdrU1V3WEIyTzRvQjU3UHNuOUNCbDJnMGI2aTZWWEppeVVqNEh1OS1XN0N2S25oMWR5MTZZOEtYcDRQSmkzRnpTUklHaTZvdGEyX1ZzbDlmc0pDM3RRd1M3eUkwYV92b3lyOVJUVHJYUXJfV2V1SlNrWXpxcjRyQmJVM2pUekd0WVJFb3ZQWEo2cDZ4MVR6Sm8zRllON2FOSGRoaUhPWUtVa2ZiMUpKWDdLQkNqcVEwdnhIQ0pnWW1vdkhGUnl0U01kTg?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "15:37",
-    "t": "Serie A: Cagliari-Milan in campo alle 20,45 DIRETTA",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ3V3eUlkR0tYbmxkdTRMM2I2QzdINzVMUU1jLWRPLU5TcDFzWnlfZDRhd3I4WWxiSTBQNU9GYlJ5ZmRPZjNFdkYwZ2R3dE9WRmhlM2dqdU8tN2ZtdnQwSEdhM3oxVGMxQzJpeFFWSWE4NFphbFBmck95ak1fVXdTUzVZQTBzN0U3bFhaR3dob0dPUTNETUdnZWF3WUJHNlB6SVVZUHZtVjM2X3I3MzlBU3NjRnljaU1DaENPeEJUYjA4emI2YnFSMW9IcXdyQmtDbnBsbE4ydWRuSGUtZ2wwTG53?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "15:06",
-    "t": "Napoli, occhi su André: il talento brasiliano e il retroscena col Milan",
-    "s": "https://tuttonapolicalcio.it/",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3pEbHNUS2VmVmZ2amJmbnVfYzhvcExNQWRvR3hheS1DMktaRGU3N3k0M0YtX09kLTVnNHdUcUNnZ0h0ekJTWDlwdHQyUkgtWWljbWU0R2lyWkstSGJfSFBNU2VMaDlLa2ZjdEtsajI2RFowWmxtNVdxa2h6WkFxbmNqV3NRZjM3Q0tMWHctR05wNWxhaEhsdkdpLUJidTYxbXA1OHRqS2p3NnI4dUhB?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "13:36",
-    "t": "PROBABILE FORMAZIONE - Verso Cagliari-Milan: Hutchinson dal 1', davanti c'è Ramos",
-    "s": "Milan News",
-    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFRzVmo4M3hTMUR3TXBobm9BYm00SVdBRHBEVjJvZnNtY0VMa25fT0dveXdZbkozS3F3SWdxOC03Q2N2QUtfS3F2RHBCeWdkUk1JX3g0b2hCX2F5NHRTTkYyVkVZSmNqQUFsV3F1TWVIQm0wQ2RVNEFFTzEyNlB6SXBvRGpoazFSTW1TVWNXTkFfUjRTVTFnOXlZNXk0UXlJYWxGX09JUWlQdTd5Mk1oeWV4Zw?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "13:25",
-    "t": "Cagliari-Milan, le probabili formazioni",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNl9qWlZlZUx1TWRFbkt0bWdOYnJZQUt5MV9VYWZQb2xRenBRSmhuRWJzTVRFOWppVTlZMWwwbEVXR0sxY2hkdDViTk15VnoyQjVBRWV0bVlMekFxM19rWkpWblZid1J3SFpqaEtVVExWZURPN0xEamJKZzlVUHF3dmdLX0VrdDZDa1UtbE9vdmIyN09Hb1ZTLTNoY3E?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "13:17",
-    "t": "Cagliari-Milan, le probabili formazioni: torna Winks, conferma per Grandu",
-    "s": "L'Unione Sarda",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdzFJdmQ3a2FoQm1GRXgtVTVjUEVqYXhhZmw4T0VzdHNCU1JySG9EOW9Sd1RYckxIMVRGc2NHak1MNU5aMFlONlVZQkNrVjVCVUtsZ1Zyb2VRd0tsTFdHcFZSRDJNQXlidGhkbzFxWjFrQkd2Y3pzNF9vNEg1VlN1ZGhGenA4QzJWTzZ2NEtDeVBGbm1yNHVTeklDTmRpVmZlaFFwQ3J2QV91bG40Y2Zya2dRQWp6RHB5Wnow0gHDAUFVX3lxTFBrU3hhRWlmalhHdUVWME9PZ3VZbXhuYkJaSlBXU1hhVUhMZ3JiaHVTVl95QnRXNENFczVXR2p1YXNBRndsUjR2a1NQTXh0TlJMU2hxTVpLdTM0NlByNnhJcDNMNkNjcVZVcXlXOVZycWxqaVlJLUMyWE5xLUFhR0txRXgtOTE5QTdvQ0poWHdoVEk2SXhuM0VkYnBnTzI2QzU0N2ZTNUZvekJLeXYzbzlta1JvZWc4MjcwZDBMMlZMeXVyQQ?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "12:47",
-    "t": "Pulisic, la rinascita al Milan: dai mesi difficili al ritorno da protagonista",
-    "s": "Tribuna.com",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1dZR1NjN20zTHc5cVIwN05lRzJaVF9DbmxHc0ZhX2EwdEFZV21jQl9qc3JnNlpGVUtVT0hQQ3hSUGJpWFhidnZIaVlhX1FVcTNsSnRUeXhBdjlCTzhoUGthU1VMa1FVdzNzcmhhb0hnaG1YRWJDV1lQN283ajV6eVBHTWRXZHFiUldHUVppX1dXTTjSAZgBQVVfeXFMUHBvcGZtVEtWZy1JYXlFQUNkZWJPbkNURUlfeW9iamN3WF8zdWhVS0dzYVplR01lZmR5RmtldWo1RnlzTF9XV0pKZXA3M3d6dGg0VERMb2hIazk0RXpXYkxHQnA0MHp3T2xDZThXbmZMXzdGWG5ydlZxNXhqeG1jSnJOTVIzQlBRdVNOVHVJeThtZFdiMUE5QVU?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "12:39",
-    "t": "🎾 Cagliari-Milan stasera in diretta TV e streaming: dove vedere la partita di Serie A e a che ora 🛑 Calcio News 📆",
+    "d": "2026-12-01",
+    "h": "06:08",
+    "t": "🎾 LIVE Cagliari-Milan: risultato, cronaca, diretta TV streaming 🛑 Calcio News 📆 martedì 1 dicembre 2026",
     "s": "musicletter",
-    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdHFWQV9OTmFGOFF1Zm1JWGJhM09VZ1NnQTBneDlSckY1Z0ZwRkdkSEhDNkxKQTV0aEtKRWF1cUlZMFdpSWhVRWxTcTl2cU5VWG5LU2NWZmFzZkR4R25LWGRLaFBKNnRfeU04TEZNdzFJVzhKU3FwcUZTcVdYUTk3cWVoMTFMNS1ZR1dSX04wdDA5S3M5R3lZTDRxejBoc2x1RVVWVXF1OC1ycUR6ZXl1WVYwaFRadjBhM1VfUS0zVXV2V05vdXEzbno0QWNFMXFiV1BvUF9nOS1nSHYzUTR5QWdoSXc?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcGhzU00wLUlycnhEc1lvSXllYXNKSHF3Qy1wOXdnYWN6ZzdIOWhPZVpSQ0tRbzZWUElmSlIyVzFrZlhKZU11MWp3MUJrM0VaVUtGQlI0QzZhc0otYjdELW9qMEFrQzNoUkEybWJKRnk0MjkzWlhpRXhhZndNcHJaaXlzbGxpUzFqdTJCeE5GRWhxRnJ2clMyLVFFYjR5TktPSkJrTGY3dHl0WjNfdWJRSnY3LV8?oc=5"
+   },
+   {
+    "d": "2026-12-01",
+    "h": "04:49",
+    "t": "Il tecnico del Milan: \"Ramos deve giocare più semplice\"",
+    "s": "Diretta",
+    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZnU4ZjY4TkdwQk5ESnhPZVhqWWJvOXNQMzFudkdlQnZsS21OWHVzQUItMWphRHV0WDZYcnRMck5XQUVRQTROZWE3dDNqLVlxZUNFbFYzVGdCbjFKVXh2QTRhb0hMdVVzTmFpaWJ5cHVvVVpFUG1TT0pMcEJkQjdNMEZDN0h1bnZRMmFIRTlKZlFPM0tOV3JfRUhWa0c2U1cxMHpEbndDMnFaNFZOMm01YTJucUJCcWhiZTMzZHdiUWV0QUlaa01yVW1rQTlJa19UZHhZcGJSWW8yc1NhcTMyX1FmSm13bmJW?oc=5"
+   },
+   {
+    "d": "2026-12-01",
+    "h": "02:33",
+    "t": "Il Milan corre con Rabiot: 1-0 a Cagliari e 4° posto ritrovato",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNc3dyaFNpNjNDalhwR2ZZNWR2S3lpNlhreURkcENSNlVzVEhOTHNFN21GMzBlXzZLbWhpSnJ2TVB4akphbGFOUGdXTkdLV1FXVG1HaTRxdFZGZG56WjZPMkdoYlR4SmhmM2dLOG9wNlFGcjBNX3gtcnBfdkFRZ0V1V0s1V2RUMXhYUk9QemN2UmhONWZqdF9STThUb3ZOelpjTllkcExpcHltVHphdXp4eVJYWFI0c1FLWlEwTHEtVmlTUGVUME1CbVBDa0dESmNoLUVma2pIUHloU2YzandMTUxad0t6MU1HVmFYcnBPVThaYXhhX2NpTkE3S09SaVRKZTlaSzZEdl8zYXN5eVZyYllOZ3FWalhoWHJ0WktUR3M3RDhEeGxja25pXzJEOFd4Tjc0MXVFVGVsMVFKVUE?oc=5"
+   },
+   {
+    "d": "2026-12-01",
+    "h": "01:09",
+    "t": "Live Cagliari - Milan - Serie A: Punteggi & Highlights Calcio - 30/11/2026",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUUM5QUl5d0d0WUVYSVRIbHNxWmVHTVlQVU9fZ2ptNkQ4dnhBUkwzaXBXQms5d3JYVjNYZnFxZFVJV0RaNWdMT2hDbXFqRUdOQWhRTUJndjdzaDJaMjdQSENtRmRHZTdDeVJhMzhKVjdfQ3pCZHU1LWVBTlVpT20wRHBpSlVtQ3JqcmFOMzhRM0s?oc=5"
+   },
+   {
+    "d": "2026-12-01",
+    "h": "00:00",
+    "t": "Cagliari-Milan 0-1: gli highlights",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXIyb3hhSHFBbEJOMGVMS2pxMlltUGlON3dFVWtBYk9xYU9nSnNMLXJaWkplbHBERHc4UFBTWGdEbGtTbEZWUGxYdUE1QVpKd2JXMF9NVnFLQW5Sa3F2eHZYSUV3Y3R1Y2RyZmVBOWdRaXZQT0lYZ2k2d3NqbVNuTHlyYmhHSE13OEk3ZHZ2RFVna3ZFNFBsS0lvWlAzZ1FlMU9xN2tDYVhpMlNt0gF2QVVfeXFMUHlsbHIyUzcwMDRfeEpPZGdaLUdtbXo3c2RwTUItWlV5N2RpYWd0MS1HUXN5YlR5LW81TGU3SGM0ZGlpRmxkendOYmJheThLSm5sajA3eko2b0FxRzllNzl6YmZtal9odmhOMVhSUkEybkpWNjB2Zw?oc=5"
+   },
+   {
+    "d": "2026-11-30",
+    "h": "23:59",
+    "t": "Il calcio italiano sta cambiando, parola di Amorim! Slogan virale dopo Cagliari-Milan: \"Non esiste più il catenaccio!\"",
+    "s": "Tribuna.com",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2tkVFZ2MXFlNXdWMzZoTWZEUlVvajdoeGZ1ZjB5ZURhSEhTT25XVWtTakJ6QjN3WlR0NjcyMG5VTUdlQ3BpMzcwbXJBRl9OSVFiVjYyenJWRWJpQlFtSEhtSnBobmxYNUlsME0tcnAtRW1teXBmQU5yRC1sbDRPUlVQY1k2LTlJTVZ1Y1NDSDlJTFp6MVFHMXBucGhodzh4RW1DdEF2eTRzU0hYQWEweVNCU1E4aVRHVGJSYThIQlBkLTA1LThoU9IBzgFBVV95cUxQSW5ud0xfMlBrZUY1Qkt2M01RNFFRV2E1WWNwRnpsZnlMU0JTQ2RHclBocFNYYkt2VmVLVFFHUi1NMjhYTkJ5NkpfMHdUSy0wd21qanZqOTAwMFkxVGRzRUdoa0xRYVdlSFVzWDdTT1VyZXhTVVFQUW9qckJsc3pUMTJCZklETXpZcEE1TlcyNHZQOXB5R2t3UnNxY0JlTVJqRWVTbWdVaFhpLVBDR1daazlKcDFuMlZoajBrWUdlQkc2OUVKb2xEdjhzVE1tUQ?oc=5"
+   },
+   {
+    "d": "2026-11-30",
+    "h": "23:55",
+    "t": "Serie A, Cagliari-Milan 0-1: Rabiot ringrazia Caprile e fa volare Amorim",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcTJSS0dPNlNlNEdUeUpjREppUDJ5X29VZkZuenZXZmZHZnRVaThuSFFFN0F6MjlLeDRJbkg4bGtuR3lDXzIxb0lyWlRRVjBINVBHMEVzcVN2TlhOSVVDTjBLYnZPWm5CZWs2d01EUTBYOFljVnBaSkozelVMQy1BcUlieXExLVBaMmxxdjUwTFhTaGg2dlBzcm51VmtMYXF5NVZWTGZvbzctc0VJdEJnQkpxd1FKdVFNeDE1MmdOeEJzQkhlX2hIUmxYTVhFNDNQbU5CTWpNcVZjTWRkUm5z0gF4QVVfeXFMTXhuVVkzNzdxdzE1cml4ZGxFTFJKZmU2OEttaHhHWWlBVlBnY1BzLTNSMlZuY2lCY0FqZmM4dXBSclhUWHgybUx1cDFHZ29SZFE5MWZ5T1AyQTVXLWVLQW5vUVJmTGN1YWlHU28zSmkzczBsaXZzMGg2?oc=5"
+   },
+   {
+    "d": "2026-11-30",
+    "h": "23:42",
+    "t": "Milan: Amorim 'meno energie ma intelligenti nel gestire la gara'",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZ3dteGUxOXRqbG54U3FUbTh6aEY2bURiYjBHWnBWZjMzam1wZ1lTZVhSY1pqSUlVUFFWRThsZERPZzlLQ3RFTTJveGZadlIwQU51WEN4WGJWQVBEQmpyVU9RNUZlOF9KQlFCemwzSDNhVlVubXlnNUVOalpQLUVXM2s4bEdVdXNrQmJlUWhjWjJWRExMQnhfUHhjRC1BR0xIZlFKMm9IcVVMYmVIRWtPcld6YncwS093UklTVHItcWRNV2VIUWtmZDhzX0QybEN0VUhHYXNfWmYxZFdFVW5aME9TMkVpZDNKclZBNzMwVzU4UdIB9wFBVV95cUxPdlRHMGE1Mm52RFZXRkZjeUY3eWREVUVSdU9tSDJfMFZ0V0J2bl9Jb21XNk5McEQycjVDajdFc3loS3ZyR2RCbklYaGNqdnd5VFBDZFZZNjhBd1ViYnM3cWhDSzdfNHUxZTVnTlRBU3hpUDV6SnpHRjNWV1Z4VXZySXVZWjFFcjJ6T2o0bmRmUjFvdFNmVEFJX215VzRhLXZNMzBmb093SU5ZUUhIQ3ZFSWZBVzdEQmJ1NkN3blZ2eUtQVFRXZmpxYWxzWVFMSHJOWGs2VWNhRExHWHFNSVlTMmN2RzFqbmZyRnl6VmZvUDhZV0xaX05R?oc=5"
    }
   ],
   "cantu": [
@@ -464,11 +465,11 @@
     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5NWtkczFNZHV3bzFrOHJXSVRadjduSnlTcjZiZFU0SGdqRFFwa3NDNS1KZDBTUGxNQ1VxRlBfM2pBcFZrSzh0c0JJbnhTeTFpbEthOW5qOW1NdGZacTdCelVEVTNqR2hZTHZLZTZQOEZ3UDBLWGc?oc=5"
    },
    {
-    "d": "2026-11-29",
-    "h": "16:20",
-    "t": "Virtus Emilbanca Bologna vs Acqua S.Bernardo Cantù Girone A",
-    "s": "Lega Basket",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUdiWjA2TWlFQ1BucE14NlEybFhBSVZTSFR6SVlJTVRPU1U3ejg4emh6ZEtqM0RqU2Mwdk8zSFdheTdhZTVCSjl0clV4bkNRdjhOYzc1ZTRhb0tLcXg1T3lXcHFidUlnTEMxbFBjTFVGT1IzaGM4bEg3bDFtTkZpZTY0SkRZYXRGRWRSUA?oc=5"
+    "d": "2026-11-30",
+    "h": "07:00",
+    "t": "Cantù, è incredibile (ma vero): Zdovc non può allenare in serie A",
+    "s": "La Provincia di Como",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNTFKckhuQ3hiXzJyanFwZ1oydlN3WlNZem1iRmpHRUNzMk9rampNUW13RldXdG04Q21FYkRxWmY4YnE5czNLRjRsWWhoLWFNLTdpMHJ4NnEyRXZoMF9iWXhtZU5wcjBHb3FXc0NTa2E2WjZoNnNWbVEwVlJsQmJFOERLYk5MMDdDNW9sdWdOUjVKbTRYUFY2OFhiMTFERTVHc1lOVFpBUHdHeHJSc1A5bHJzdU5UalpPMlhhU0Z1Z0hSTl9GTnVsWUx3?oc=5"
    },
    {
     "d": "2026-11-29",
@@ -479,6 +480,13 @@
    }
   ],
   "como": [
+   {
+    "d": "2026-11-30",
+    "h": "22:00",
+    "t": "Lombardia - Amatori CSI Calcio a 7 Serie C Open Como - Girone A - Giornata 9 - Molina vs Lenno Sq. B",
+    "s": "Tuttocampo",
+    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hRUZjTGk2RnVISDB4QmlkX3pIN2RhVDU0NmdtNnJhY29tZm5lOHFpb1RvSllMc0J5RUVxMWw3Q0JYSW9mUXFhdmRQSWFzOUw1Q0xLR05TaUhVWnpJWWJaWGxn?oc=5"
+   },
    {
     "d": "2026-11-30",
     "h": "13:24",
@@ -495,24 +503,24 @@
    },
    {
     "d": "2026-11-30",
+    "h": "10:52",
+    "t": "Coppa Italia, come vedere gli ottavi di finale Como-Cremonese in tv e streaming",
+    "s": "Mediaset Infinity",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ2ZQaWNjT1g2bndweW9fSHFnMFUxM1ZQWXcxS0tXY1FTV0EweDJIQ0tmTmFiMEtsSnViQlJsVlIzOHYtenh4UEdSaEhzSXhmakgtLWg3VVNtcHgwU1RES1ZOVWhoT1VHREVnREg2bGxpYUtURE90Vldzb01MNE5IcTNvQnYybWc2a2pmMXB3OVhlMGg5cEdrajg2WEpMaVBDWkZTb1BQY2tleVhiX2FwYjc2bG5RMmNTVHN4MXNDVEdpMnJzWWRRLTV3SmtMV2VwTWJnQ1JaYU51MGFEMDdxQmJZZlZvTlVSOUVjVFNsTmtvb0MyV2FENmJB0gGoAUFVX3lxTE5DdzFHb0ltSkJ4ME5zdnJZVk80RHBnc2NFVXkzU2w4UE9vRllHWWVnejk4SEowN0gyYmx5Mi1veXZtQkFvLS1OOWgyUGw1OG9uc1NuYUVTQkhzUFBqemF4WE9SLTJrUXV1WDBjRlpSMlRjWWJFVDBXUjNJelhSRnMwTGR6eEtGQWE3NDNhcERkckJjbWxGOTVyVDlPV0ZfX2RDNGlodTlDQQ?oc=5"
+   },
+   {
+    "d": "2026-11-30",
     "h": "10:39",
-    "t": "Kolo Muani, l'espulsione in Como-Juventus analizzata a Sky Calcio Club. VIDEO",
+    "t": "VIDEO. Kolo Muani, l'espulsione in Como-Juventus analizzata a Sky Calcio Club",
     "s": "Sky Sport",
     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMWJXTmk4WXMtMk9KTUpGT1d5NTUxVWhBUTgwTGcxczNsdTU4NUVhRldBMWM0eTE3QXlqT0VyX3V5NzZQUVJaRHQ3V25MSWdadmw5WmlrNzlFNmp3WGU0X2ZhZFlETzlQaFBoRDl6T1l6dUgxeE9nelhDdUtXZ1E2allJS01PbmNaRUtXOFdWMGhIeWpCVjdFTUhwdHA?oc=5"
    },
    {
     "d": "2026-11-30",
-    "h": "10:12",
-    "t": "🎾 LIVE Como-Juventus: risultato in diretta tv streaming 🛑 Calcio News 📆 lunedì 30 novembre 2026",
-    "s": "musicletter",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmFxSVhZZlhjT0lJbUZYYXk2M3ZnRjNtVmNxdzlzWE9pX1VXSUlHcnpiZ01IZTQyeXlUMEw1bFVmQUV0SkYxQzBpYkRhUlZ1NnlmMVZTUFZsN1gxTTRyM1l1S1ctd2J1dEVtUEM4aGJ2Q2YxWG1hTlloeml5MVNaTkNwU1BjT1dyMDQzTVhnMmhWV3UtZ2hUSkp0d1QwWWh4c0xkSDNHOEItTWhp?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "09:45",
+    "h": "09:39",
     "t": "Calcio: la Juve in 10 per 85', il Como la travolge",
     "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSU1KOWhrN3FFMkZPODE5emllREFNLUxXRE5oY2N2SEs0cGNkTFNGeVdUQ1FjRDJDLTJqYUtBWVRKX2RkSUhrMlVzZE9DZDhqYWI1U0JNQmhIUnhzYUl6VzkyNEJaV00ya2pzRXFITG5UeGNsdHF6YVFzajNUR0pIUzN6YUIzZ3J3VjRKZTBOY29TSVJKVVZIbHkycTlCcGJSd041d2FLWnNma01jUTJWRUJTaG82dW9EVk5Bd0FJMno0MGpTS2pvdnBsSHhCVVNETXVCWGdQLUF5TzU0UHp5VV930gHiAUFVX3lxTE5JTUo5aGs3cUUyRk84MTl6aWVEQU0tTFdETmhjY3ZISzRwY2RMU0Z5V1RDUWNEMkMtMmphS0FZVEpfZGRJSGsyVXNkT0NkOGphYjVTQk1CaEhSeHNhSXpXOTI0QlpXTTJranNFcUhMblR4Y2x0cXphUXNqM1RHSkhTM3phQjNncndWNEplME5jb1NJUkpVVkhseTJxOUJwYlJ3TjV3YUtac2ZrTWNRMlZFQlNobzZ1b0RWTkF3QUkyejQwalNLam92cGxIeEJVU0RNdUJYZ1AtQXlPNTRQenlVX3c?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONU5VeWRrRzVxYTJjWVVfbkltYXlxZ2pWN1lGNWNPM3BSNWo3aHVIdV9TMTk3d0kwM1VqbTZPYVgtdE50VHAzaU9jY3dEWDNDUm5UNGlMQUxDR0ZjV0VxN0JwLWxGOFZUal9CZUFEOGJCMTNiQlduMk1sdnlNRVdYSmRlVHVmUEdwcm9fUnlXVzVpSDNKMGVYM0ZQZGM3MDlfdnVPazlvUFlNUF94V2xUaFM4bFlnUFhNdjFjZndSbXJXY1JfRjVKQjVfOTVSMmxUSTJ3bXRubjhNRE540gHiAUFVX3lxTE5JTUo5aGs3cUUyRk84MTl6aWVEQU0tTFdETmhjY3ZISzRwY2RMU0Z5V1RDUWNEMkMtMmphS0FZVEpfZGRJSGsyVXNkT0NkOGphYjVTQk1CaEhSeHNhSXpXOTI0QlpXTTJranNFcUhMblR4Y2x0cXphUXNqM1RHSkhTM3phQjNncndWNEplME5jb1NJUkpVVkhseTJxOUJwYlJ3TjV3YUtac2ZrTWNRMlZFQlNobzZ1b0RWTkF3QUkyejQwalNLam92cGxIeEJVU0RNdUJYZ1AtQXlPNTRQenlVX3c?oc=5"
    },
    {
     "d": "2026-11-30",
@@ -527,23 +535,10 @@
     "t": "A fine partita Cambiaso insegue il bus della Juve che si ferma e lo carica: lo stavano dimenticando a Como? Il video",
     "s": "La Provincia di Como",
     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSG9WSndpMml5SUd5bDNZRGhYeXctbUhFclZmTTAyeFRwcHZIR2toODNEVGVQbXdaV19QYkJRWUNUdnBPRDBuMXVWUHhKekJOVk9KTjcxWm1GUUxpbUp4SUFxVVZyazVNbW9YRGtlWWhGZmpOVjBtOFpIUFdmOGRLRy1SLUFIQUw0MGhrRlVaeklDRVNtTjVKUndNekh3eVBFb281TXdwUFNjalNwVnRIcDJxT2FXZzk2cXNwWWplRm5iemhnaEo3Qk9vLTh3VE1ZWlVlVHV1Y2VzcU1YMTJsWjJ4bFFMak9hN21YSW91Qjc?oc=5"
-   },
-   {
-    "d": "2026-11-30",
-    "h": "08:17",
-    "t": "La Juve affonda a Como, vola il calcio della Capitale. Stasera tocca al Milan",
-    "s": "Il Sole 24 ORE",
-    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnpETmRSc21zQ1VKekpTMkFpeTRUd2l0N1BLMjFBZDlfVjJFb2RTZnFpQmw5aEVZY0dhcF9iRWlhaW5YZjVxMGdvckhwclZ6NzFZeG5selNtVGRjVkc1SExHNU9NWk9XYlF1M2FYOXZ2TTh6UjlyczNxQ2F3ZVIzU2hJSUdObEN5a3hBNXprSk5Td0tqU2Zkb0N6elJIcHFGOU9odA?oc=5"
    }
   ]
  },
  "fixtures": [
-  {
-   "date": "2026-11-30",
-   "team": "milan",
-   "match": "Cagliari – Milan",
-   "time": "20:45"
-  },
   {
    "date": "2026-12-06",
    "team": "milan",
@@ -861,11 +856,6 @@
    "X": 26,
    "2": 23
   },
-  "2026-11-30|Cagliari – Milan": {
-   "1": 21,
-   "X": 26,
-   "2": 53
-  },
   "2026-12-05|Monza – Como": {
    "1": 14,
    "X": 21,
@@ -1008,11 +998,11 @@
    ]
   },
   "milan": {
-   "match": "Olympiacos – Milan",
-   "date": "2026-11-26",
-   "comp": "UEFA Europa League · fase campionato 5ª giornata",
+   "match": "Cagliari – Milan",
+   "date": "2026-11-30",
+   "comp": "Serie A calcio · 13ª giornata",
    "formation": "3-4-2-1",
-   "score": "2-4",
+   "score": "0-1",
    "lines": [
     [
      {
@@ -1030,23 +1020,18 @@
      {
       "n": "K. De Winter",
       "j": "5",
-      "out": true
+      "out": false
      },
      {
       "n": "M. Gila",
       "j": "34",
-      "out": false
+      "out": true
      }
     ],
     [
      {
-      "n": "P. Estupiñán",
-      "j": "2",
-      "out": true
-     },
-     {
-      "n": "A. Rabiot",
-      "j": "12",
+      "n": "D. Moreira",
+      "j": "22",
       "out": false
      },
      {
@@ -1055,9 +1040,14 @@
       "out": false
      },
      {
-      "n": "D. Moreira",
-      "j": "22",
+      "n": "Y. Musah",
+      "j": "80",
       "out": false
+     },
+     {
+      "n": "O. Hutchinson",
+      "j": "20",
+      "out": true
      }
     ],
     [
@@ -1067,28 +1057,23 @@
       "out": true
      },
      {
-      "n": "O. Hutchinson",
-      "j": "20",
+      "n": "A. Rabiot",
+      "j": "12",
       "out": false
      }
     ],
     [
      {
-      "n": "A. Cissè",
-      "j": "70",
+      "n": "C. Pulisic",
+      "j": "11",
       "out": true
      }
     ]
    ],
    "subs": [
     {
-     "n": "F. Terracciano",
-     "j": "42",
-     "out": false
-    },
-    {
-     "n": "C. Comotto",
-     "j": "28",
+     "n": "A. Cissè",
+     "j": "70",
      "out": false
     },
     {
@@ -1097,55 +1082,25 @@
      "out": false
     },
     {
-     "n": "C. Pulisic",
-     "j": "11",
+     "n": "C. Comotto",
+     "j": "28",
      "out": false
     },
     {
-     "n": "Y. Musah",
-     "j": "80",
+     "n": "F. Terracciano",
+     "j": "42",
+     "out": false
+    },
+    {
+     "n": "P. Estupiñán",
+     "j": "2",
      "out": false
     }
    ],
    "goals": [
     {
-     "n": "Mike Maignan",
-     "min": "31'",
-     "mine": false,
-     "og": true,
-     "pen": false
-    },
-    {
-     "n": "Jota Silva",
-     "min": "49'",
-     "mine": false,
-     "og": false,
-     "pen": false
-    },
-    {
-     "n": "Omari Hutchinson",
-     "min": "56'",
-     "mine": true,
-     "og": false,
-     "pen": false
-    },
-    {
-     "n": "Alphadjo Cissè",
-     "min": "63'",
-     "mine": true,
-     "og": false,
-     "pen": false
-    },
-    {
-     "n": "Christian Pulisic",
-     "min": "71'",
-     "mine": true,
-     "og": false,
-     "pen": false
-    },
-    {
-     "n": "Diego Moreira",
-     "min": "90'+5'",
+     "n": "Adrien Rabiot",
+     "min": "8'",
      "mine": true,
      "og": false,
      "pen": false
@@ -1153,11 +1108,11 @@
    ]
   }
  },
- "updated": "2026-11-30T15:46:42+00:00",
+ "updated": "2026-12-01T06:11:09+00:00",
  "log": [
-  "non finita Cagliari – Milan STATUS_SCHEDULED",
-  "classifica milan 5 27",
-  "classifica como 4 29",
+  "risultato Cagliari – Milan 0-1",
+  "classifica milan 4 30",
+  "classifica como 5 29",
   "classifica milan_eu 20 6",
   "classifica como_eu 3 12",
   "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 9, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
@@ -1167,12 +1122,12 @@
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
-  "calendario milan 26 partite future",
+  "calendario milan 25 partite future",
   "calendario como 25 partite future",
   "ERR logo cantu HTTP Error 403: Forbidden",
   "loghi ['cantu', 'como', 'milan']",
   "formazione como Como – Juventus 4-2-3-1",
-  "formazione milan Olympiacos – Milan 3-4-2-1",
-  "quote 6"
+  "formazione milan Cagliari – Milan 3-4-2-1",
+  "quote 5"
  ]
 }
