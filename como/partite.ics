@@ -209,15 +209,10 @@ UID:ffdf004873f3d7a1@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261202T210000
 DURATION:PT2H
-SUMMARY:⚽ Como – Cremonese
-DESCRIPTION:Coppa Italia · ottavi\nTV: Mediaset (in chiaro)\nhttps://biz4
- z.github.io/Partite/
+SUMMARY:⚽ Como – Cremonese 0-2
+DESCRIPTION:Coppa Italia · ottavi\nTV: Mediaset (in chiaro)\nRisultato: 0
+ -2\nhttps://biz4z.github.io/Partite/
 LOCATION:Mediaset (in chiaro)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Como – Cremonese tra 30 minuti · Mediaset (in chiaro)
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:47a06151591e29ad@biz4z.github.io

@@ -19,7 +19,8 @@
   "2026-11-24|como": "1-0",
   "2026-11-26|milan": "2-4",
   "2026-11-29|como": "3-0",
-  "2026-11-30|milan": "0-1"
+  "2026-11-30|milan": "0-1",
+  "2026-12-02|como": "0-2"
  },
  "standings": {
   "milan": {
@@ -322,224 +323,219 @@
  "news": {
   "milan": [
    {
+    "d": "2026-12-02",
+    "t": "Operazione Lavinia Tornaghi: il comunicato ufficiale | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/media/2026-12-02/comunicato-ufficiale-lavinia-tornaghi"
+   },
+   {
+    "d": "2026-12-02",
+    "t": "Vota il tuo MVP di novembre 2026 | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-02/vota-il-tuo-emirates-mvp-di-novembre-2026"
+   },
+   {
     "d": "2026-12-01",
     "t": "Conferenza stampa di presentazione di Markus Krösche: Milanello, 1 dicembre 2026 | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/conferenza-stampa/2026-12-01/krosche-per-me-e-un-onore-e-una-responsabilita"
-   },
-   {
-    "d": "2026-12-01",
-    "t": "Cagliari-AC Milan 0-1, Serie A Enilive 2026/2027: Rabiot MVP | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-01/rabiot-mvp-di-cagliari-milan"
-   },
-   {
-    "d": "2026-12-01",
-    "t": "Markus Krösche nuovo CEO of Football: il comunicato ufficiale | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/media/2026-12-01/comunicato-ufficiale-ac-milan-markus-krosche-nuovo-ceo-of-football"
    }
   ],
   "cantu": [
    {
+    "d": "2026-12-02",
+    "t": "Pierluigi Brotto è il nuovo allenatore dell’Acqua s.Bernardo Cantù",
+    "u": "https://pallacanestrocantu.com/pierluigi-brotto-e-il-nuovo-allenatore-dellacqua-s-bernardo-cantu/"
+   },
+   {
+    "d": "2026-12-02",
+    "t": "Rigettato il ricorso per Zdovc",
+    "u": "https://pallacanestrocantu.com/rigettato-il-ricorso-per-zdovc/"
+   },
+   {
     "d": "2026-12-01",
     "t": "Due vittorie con la Lituania per Olisevicius",
     "u": "https://pallacanestrocantu.com/due-vittorie-con-la-lituania-per-olisevicius/"
-   },
-   {
-    "d": "2026-11-30",
-    "t": "Bric’s ancora al fianco di Pallacanestro Cantù",
-    "u": "https://pallacanestrocantu.com/brics-ancora-al-fianco-di-pallacanestro-cantu/"
-   },
-   {
-    "d": "2026-11-29",
-    "t": "Due SU tre per Cantù in Next Gen Cup",
-    "u": "https://pallacanestrocantu.com/due-su-tre-per-cantu-in-next-gen-cup/"
    }
   ],
   "como": [
    {
-    "d": "2026-11-29",
-    "t": "Como 1907-Juventus 3-0: la cronaca della partita",
-    "u": "https://comofootball.com/como-1907-juventus-3-0-match-report/"
-   },
-   {
-    "d": "2026-11-29",
-    "t": "La presentazione | Como 1907-Juventus",
-    "u": "https://comofootball.com/match-preview-como-1907-juventus/"
+    "d": "2026-12-02",
+    "t": "La presentazione Coppa Italia Frecciarossa | Como 1907-Cremonese",
+    "u": "https://comofootball.com/match-preview-coppa-italia-frecciarossa-como-1907-cremonese/"
    }
   ]
  },
  "press": {
   "milan": [
    {
+    "d": "2026-12-03",
+    "h": "00:01",
+    "t": "Camarda, perché difenderlo: ai giovani serve pazienza, il Milan deve aspettarlo",
+    "s": "Sportitalia",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjZlS0hld0o2eEZnX3Zrcm5DekVETnR4RTM5cmdObHhjZTdid0VDbE5GVFhLWXVNMWxNektUMkZHLWJlVU8tTEVRS1J1LVJNOFdUV3Zoa2dzalRNdEtUX0dJaGpLY3VwRUJOZHpkLWV2TlB3bFpmWkRiaHJJSGRyLTM5WGNKTWM1Yl9iTUJFUkNBNDc1VXB4a25DNDItN1gyb0xCalp6RklEWkktYmxQODZ4alg4QQ?oc=5"
+   },
+   {
+    "d": "2026-12-03",
+    "h": "00:00",
+    "t": "Così Cardinale ha rovesciato la narrazione sul suo Milan. Scudetto: missione impossibile",
+    "s": "Milan News",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZVo5NHJmdW9MUnpLSFNvLXNMV2VfWU5LWVFsLU5JQ0ZqaVg1d0tlZGJqR1hEMlZOZTlLYnZQQTlOanVuU3k5ZVFWYlpPaXdidFp2Y2FBUlJWYWJhU3BENFR1dkJLTV96MmVjRjlEalMyc2w4b1dIU3RpNUxfRU0wZkNGNjlsb2VDWXo1R3VEaVoycW1uQzg2NHQ1R0doNjVvc2JQYnFuQXFWN19PcUs0?oc=5"
+   },
+   {
     "d": "2026-12-02",
-    "h": "00:05",
-    "t": "Krosche in zona Amorim, al Milan serviva una svolta così",
-    "s": "Sportitalia",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejRyRy0wNWVnTGhuajFiTXlOc3Fyb3N5OTNnNUhVampNN2xmVThzVThHaUg2ZEYwSlQ2ZE9sYzNIWW5WZWluTE9EVjB1aldZd0cyTDFmVWR0aUd3em5RakJzdWZ2SUVoa1B4NVdkT3JSTS1PZWNvV0o2R0Z2UFFPRnZuX3hsbVI3M3h6S19HbHZsM1pXVkRWLTdR?oc=5"
+    "h": "22:37",
+    "t": "Lutto nel calcio morto in un incidente Palhinha | fu protagonista contro il Milan nella finale di Tokyo",
+    "s": "Zazoom Social News",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRGREZ1A2LUVvRFZzQzY3QWYtWUVkdFlTUTgxNVhRNlI1clVjb29KVThVeUJYb1JUNDVQQ25DXzdjNnRGX19ZZlNqaXFDcGZaLTlUNS1kcjBBeTF0RzcwZkRrSWVWZG1nblczd01YQnRCUkZYWWhuTzIxUnlxSFVabmstb1RxaHA5TllBNDRSR2NYeE02LWs1R0ZXNzFNN1Q1OEJrQWtiSHFOLXBJeVhvMDBCSVJhOFIwTTczR1B1elloRTduTFpxalRJbFpZWjVVWnNOLVNUUEZOeFgz?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "19:26",
-    "t": "Milan, la sfida di un'altra idea di calcio",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUzIya0Jpc2ZWLXkxaUIxRmJkdTMyQmRXZDJkeFFYeHZVMTZaQlVyaWxPNUxmWjJrRVdrZVFhSG1KbUljQlhrYjZONjl3M3VocmFwZEJYUG5uSl9rbDEzVVV0d2Q4R2VqZ0RjZjFIMlZjekxvdGNheGxfbXlqMFFtaDhR?oc=5"
+    "d": "2026-12-02",
+    "h": "22:30",
+    "t": "Milan, rivoluzione a sinistra: spuntano Raum, Udogie e Balde",
+    "s": "Europacalcio",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3JPWGxuZkdxb1RCWmlUVDBGams0UmRySjBiZTNZVHNieVVMbWhBZHIxQ0V1bTllRk1xRHBudWhUV1M5ejdOSVZLdl9XU2xQOW9ZcmNzdC0xajk4eGducnR6dnNfeWJOWXJYNzMzT0x3NmpDOUoyZ1V2eUhWZTUyQTRSS2dWSWdKbEszZU9Xaw?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "19:07",
-    "t": "Milan, Cardinale vuole vincere subito: fiducia in Amorim e progetto Krösche",
-    "s": "Sportitalia",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOak9lcDYtdFU2aHpBN2FtMTVwd0hHVmNpYUtSamNLNHRONVAtSUozRDljUmNURFBCdjZFMlZ1dW1qMnJwWUdfR242VmRsd3RLYlkwUEdqOFdMZVlRU2xBb2JDYzFSQkVnWEZfa1dBdlJmTlV2Q1dDdWY2cWZQZms1cTQ5ZHZ2TmxUMmJuaVNBb1BSYTBWZHJuOFBIZjcxUTBUTDlOaGV5eTVrc1Q4dlU4aVln?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "16:56",
-    "t": "Nel giorno di Krosche al Milan, l'Eintracht Francoforte presenta il suo sostituto",
+    "d": "2026-12-02",
+    "h": "22:00",
+    "t": "Krosche chiede gol al Milan. Nainggolan annuncia: \"A fine anno mi ritiro\": le top news delle 22",
     "s": "TUTTOmercatoWEB",
-    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWnAtNnJPcEdETmQtUDE0dmdHSDBiVVhhQXF3NnhlQjBWMTRKUXhTcTRkT0Y3bkJyNV9hWXhzVU04d21zUlRNaENkQ0tzU0MzSVdwMUhXeE42M19lTDVaWVhrbHdqUXdnM0I4RmVvSlNuQmlZUWIzOGpvZjR0N2lpUjRPZFNrMVNkbnRUMlhvY2dLdmk5bHRpUmlYSlBfejA?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSk5ac3VTTUVkeVVWeFJlRHdfZXdBQ3BZbVpxX3NqOTZUb2pwN2IyZ0F1TnF2VnVuQjlnSDFPSF9JSVJjRWt2d3Z4R0IwTk9jY1phdVR0cl9KRkdiUWx4U3piMkFsSGxVS1kwanlHUnFJbjZXRXAyVlhfLW0zaTlZYzloMHk0ZlRKWms3Q0tPR3ZQWUhlRW5UYUNMODdyWWpNazJOYndSdlg0N3hFekJGMXhmdw?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "16:51",
-    "t": "Milan: Amorim, difficile vincere lo scudetto ma lotteremo",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQa3hZYzJmRnljUFNaNE92cmlqaERueU1fcmRTS0xES2JFek5LTmZ0X2h3ZHFzMHpVTDk1RlR6dGJhQnBYY3dNdnRVSWxkdUtpdXotQ3Y3WXVvdE5Ja19EM1hZN3R3anVYZWRXeFpsN1JlTmhQYlBBdUgycXdTZS1hOTBqX0ZKLVhlMDA3aHB2TEZoWTl5ejBDUHBIaHpHWWZJMHB0VWhvZno5c1RLUy1uaS1YT3QtR1dtcUl1dlJnZGczLUtBV0d1cmg2SklHNHR3TnQ0SmljejcyT0Rkc2tzT0tQOHBseWxIeGfSAe8BQVVfeXFMTXBGYWY3QXR4cHNUOHl2QWswZjdqdV8taVFzSWJqX19MM2Y3TGdHakxWUzREaHlBa01uTTJNQnYxeG1XSFZmQ2J2X1pWeXZtTDNQNHZnMUdxRzhCV3pNUzJzUUNnS0tFZ2tRZlg2TXRwR0ptZW53OFhiS2N1LXdGSGFOUnJIM3FiS21SLWxmdzkzU21KZjRIZnRDcEFtSk9oeTNRUDduSlo2NWxPSng0SG9idkoyT21tR1BfOHRmYzFpbFRvdWhUZ0U0d09QNzlwSzFrV0xPOXNQMXRITjdUenhXdUNzVmVRZ3hLS1RMU3M?oc=5"
+    "d": "2026-12-02",
+    "h": "20:15",
+    "t": "Krosche sul nuovo Milan: \"Importante proporre un calcio offensivo, per fare tanti gol\"",
+    "s": "TUTTOmercatoWEB",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnlNTUpCc2xXWmdEbWo2S25HREp6c0QyMXRfQ20tdzAxLV90VEpSbTIxT2dYYy1QUmtLUmZMYnJJak5GOGtacUlEQUNHWllYSVJfbl9EalV2Q3pNamRhQmwyUkF0aXRJcklFRk1ocjhZZi1Db1V4QWtpNGlRd2dtbHoxY1JzODl0azd5ekwtN0xsZ3ZJTjFLQjFxU2RnaFZwNTV0V0pPb1IxNnkw?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "16:34",
-    "t": "Milan, il proprietario: \"Non ci sarà budget da spendere\"",
-    "s": "Diretta",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT2hPcmRPZzFETjh3a1E4bEg0S09JRkJ0MExTN2liVEtTTFVydVhEMnZtdmlPSElRSW9PR2hCVV90dmtaVmVIUEVuaUJqeGhucFdldTBDM1lyRVZkTHhvUktpYldKa2lmV2tkRXNaRzhlNDhpOEtmcFYwWjdha2QwdEY5WXY2S1AwRFFzODRESk1WVG1ldUdYTllaZkhlQU9wd2V3ODk3bjVxNm1JckNCUGJpcnBwV1JaOG1UWUxhdzNvdWRfWWJ5aVpTUGpHU19xTE9j?oc=5"
+    "d": "2026-12-02",
+    "h": "16:56",
+    "t": "Milan Markus Krösche si racconta | Maldini e Baresi i miei idoli Vogliamo giocare un calcio offensivo",
+    "s": "Zazoom Social News",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTnZTWTVUcUpwcEtWTnFselBaWHdiNkRBOXRvc2hoMTRYTHNINWdKdXpBczlYMWJBak9tRWd4WEZxODVUMGRBWEZxRjFrTGxrbk5lUFFCRlU4VDc3ZmFHTS1KOE4wcC1lVEtMcmE0WHNHbmhIS1IxMWg0WkU4RXpyeUpwTzVfSHhaVjUzTVpTRnp3cUd6ZTFaRUdwREQ1QmdZZW5Yd0xLTTRaMU0zZVVEMDdLNkpPbFFOTnpnVUJBREt6VHNMNXVsRXdoV3VmeFp0WXJhOTRlQXA2UQ?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "16:08",
-    "t": "Cardinale, il Milan ha le carte in regola per vincere lo scudetto",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNS1WSTBITzFCdkVmMms1WS1ScG5kdXZsWEZhbWZYajdXYnJfaWNqLTVSMHMyelJxdmx0R0hPaDZ3OHZJWWlFVUsxSmlZcVluNnAyQ1BqTHJFdnRkSVFPRE9QOGVHTF9NWXRFdlFWeXZuN3pjZWpMSklKMVlmcVE1MXRuMEZrOE9NQzFXMzJkNUZ1MHA1em1YQWVVN0k3STl2TXplUWVmTHNiTVQ2WHNQWVEwTm95YUVXY1JJQV9KTnlMMjhxemhnWVpSeV9zbS1LSDQ3Q3B0M0JPTl9nZWQ2TnIyZW5uOTZNNnlGRm1NZHd4UFhIcFHSAfsBQVVfeXFMTXFlSzNiVnF0bzFXMHZWMDZmbDVlNWM5ZnRYNnhKUlRVaFpZNFIwM0ZfTlNaRzNtR0YzcDF3Yi1EZ0RyOWRYTjMwWW9JcVpjOFNrSWJXQ0tiYlNEUG5lZV9EQXJkNHBRejJ6YXY3bmhhcmVVTHZFUGUzWUVpOS0zbWpmQVVwNkJmZGNNS2FwNzAyOFVhTkRHZWxnYU1EZ29iU1Y5UHpEM01xTXZoUjN5blVUZ0VFYi1QQjFEb3hrTWlpRFl2X0o0alFBdnZJN0lEdVVacmROM1J2N0c5YUtXTHo3dHJfTTBqa0x6QlZjTWlVMTNSSXZ4dHFoaVU?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "16:00",
-    "t": "Krösche: \"Felice di essere stato scelto. Il Milan non è solo una squadra di calcio\"",
-    "s": "Radio Sportiva",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZW4wQUdNcmlUTmZHZkhHbm5sb09IUWJyZ01MLUtVdTcxSTVxeldXTGZPSDVzaGpRX3pMUm1sRTZNNHhXbnBWc3BvTi1LMmhqYlRuQ0FUbmRROVF2eEdZTlNiZlozQWgxaGhocDdPQ2dBdWhFazJBTEo3OWk1UHFHdU9jaUh4azU5N0NIcTdWZ05ITjZ0RllLdHdyQk8wNExKWDZLY1otVW5NS2pyVHIwQS1hY2JwS0Mz?oc=5"
+    "d": "2026-12-02",
+    "h": "15:59",
+    "t": "Milan, da Modric a Pavlovic: le news sui possibili rientri",
+    "s": "Sky Sport",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlpUWTdNU1laaXFZRkdUQU1XdXh1ZGVFM3M4TVJoZU9uV2JRQ2E4T3ZuSGd4QkdpV1BIRjFlUkQ4TDBCamdTeUhLSVJ0N25vcEczeFFzTjkxc1JJTm0yNld4SWl2SDVrLVN5eHVPb1MwOVhkMHFhRHdEeUNVakk2cXdERnlwenpxT0RlNV9GdUQ3RUp0endWSlh4aw?oc=5"
    }
   ],
   "cantu": [
    {
-    "d": "2026-12-01",
-    "h": "18:55",
-    "t": "Cantù Arena: il motore economico che trasformerà il territorio",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQemZyVHVrWTBsc21Yd2RpZl85bGpvaXlJekM5Y3E0TGFWR3FCbmZ0Q0VaQXdfNDZPU2VfYWxEc0NhdlV3LXFxWUNnajBJam1PbUd0R080ekp1dFJWVk02RFZKS1N3SEgtZWxWekdXRkM5Z0o1aFJvUFZQanFzLVEwMXd4Ri11OWlPTkp0UVRiUWtmV3RVYjMtVnF4TzZDSWtBcGdxVEw3dGFZX1BWSzR2M3IybzlFRXAtX3NPREJHdUdxZmdPZ2c?oc=5"
+    "d": "2026-12-03",
+    "h": "00:01",
+    "t": "Basket, Cantù sceglie Pierluigi Brotto per credere ancora nella salvezza",
+    "s": "OA Sport",
+    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYXlRNUVmRjNONV9kLVBUQ3lFQl9vaDBPakg4b1U5blFPOF9ncHhuWUliZklYMUdZRXhiVnA4Z0stbXZmS2REWFlUbW52TG82LUxfaGJyS2w3VW0zRzRmS1dZNnE4LTVrU0d4TXBwUXQ5bEFwaW9lMDlPaTczXzViMjBsVGJZSWwtVjVWNzI4eGJwdHJOS3I0TVp1YzhEWU9xVlYtbF9TQ0Y2WVnSAasBQVVfeXFMTmF5UTVFZkYzTjVfZC1QVEN5RUJfb2gwT2pIOG9VOW5RTzhfZ3B4bllJYmZJWDFHWUV4YlZwOGdLLW12ZktkRFhZVG1udkxvNi1MX2hicktsN1VtM0c0ZktXWTZxOC01a1NHeE1wcFF0OWxBcGlvZTA5T2k3M181YjIwbFRiWUlsLVY1VjcyOHhicHRyTktyNE1adWM4RFlPcVZWLWxfU0NGNllZ?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "17:26",
-    "t": "Pallacanestro Cantù, nodo tesseramento per Jure Zdovc: tre soluzioni sul tavolo del club",
-    "s": "Backdoorpodcast.com",
-    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EWFJiODYtY1VOZ2QwTmE0S1YxRnZwcFlFeVFld1ZyOE82eUZKOWhwcnM5ZGt5Vm1vMWJLRXJ5SEY1ZENRRFNaczRQZFRZaDZoVlRNbnZORXg3ZmtJcU13ZDEtUzAwZUtleVBBT1Fja2Y?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "16:15",
-    "t": "Pallacanestro Cantù, Green e Mike Smith tornano a disposizione per il derby",
+    "d": "2026-12-02",
+    "h": "21:49",
+    "t": "Pallacanestro Cantù, ufficiale: Gigi Brotto è il nuovo allenatore",
     "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajlLbldzLXRHTUIxV1p0enFjQWFSWTFpVWVqc05lNUJVenk5WGJzMHBZa3JaTURoSGJYeTBOVHdSUFA4Sk11eFJZbmV4RTZkVS1lOUZMYl9mMzJ1dzFkS1BJN1U3SGVPN0RwSUxfQWNzMnNNR3Q3OHRaNFZ2RWdQYUI4bWNRQTdIcUlQWG1kaW5DREJBT0JjN2VIdGZEb0NIOU1GTDM0Zw?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREpaZUNXOVpZT2Z5bF9mSXJxWVpYbm9sRHlGcTRNX29oZGlOTGtzV0ZpdmQwYXRPWUg3QTl6bFVDaVJNc0ZzRmlxM1Q4cEI5dm9uNDdEdGxBM3RhdjNyUFkwVWVJMF9mdEczZHg5OWtteXdHbVc1REtwTzFqMWd0anFqREJwcDktQkszQVkzQXhRdkN5OUMtM2FULUFocERyNFZ4M29aWQ?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "12:00",
-    "t": "Basket, la settimana dal 1° al 6 dicembre: Bulls-Knicks in Nba, Virtus-Partizan e Milano a Tel Aviv in EuroLeague, Cantù-Varese in Serie A",
-    "s": "Sportface.it",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYXNpcU9idlBEajU1czlVdUpEWWM2dWpLeGg3cnA4czFqQnBJS2pjb2NDa1BpUWNLVVAtcDRIbzJYUkVBeEhpWUdlQlBYNUNtOGNobk9GWHZNZldnUnF6RE0wUzVjeHpqN00xVGx6ZkZPRXI0N1BDVnlBUF9HeGFBd040dU5LREk1MkZ4dGZXT2lzZ2QwLUVWaXNyaXZPUlo4LURRb1Rn?oc=5"
+    "d": "2026-12-02",
+    "h": "21:18",
+    "t": "La Federazione dice no a Zdovc, Cantù corre ai ripari con Brotto. Ma i tifosi non ci stanno e contestano la società",
+    "s": "CiaoComo",
+    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYnV0WDQ0RFVKZXFYWGhRTU56dmVaS2lIbkhIUWJtcXFxQ2g2X3JGaUliakstbFBLaktTd05ndEFDSXdFTlZ2S2hGenkxQlB3QS1ISnZlWTNSejBHd3NSOTZscm1pSURlTjB5SW9nOTVCM3duQVE3QkZLQ2hCS09aZHl1cFlVQk9neFVsOWNUY1FiZ3pwSlg4ZDlES041cWdfWUUzMXNKNHhJZU9TVUNxd0F1V3BiSHZQQ0JlNTk5WFRKYnQzakpiS3c3aVR0cWpNRmktMEZhTFZSaFl6blJhYlVmZGFERFUwUlVWNQ?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "10:58",
-    "t": "Basket: Dino Meneghin si sbilancia su Cantù-Varese",
-    "s": "Rete55",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMmVMUDdOWFpkbF90YlJlX0R0ZFpZeGZVMFNUSDRLREJ1MFVXM3JZUEt1Unc2WDRFRXZlN0R2enczLXZ6S21URGdTM0Y3VGVOX0RYelpOdzlvNEJsWmVFYi1fN0t1bF9qZy05R2szekROTFdRRzlFX3k5dkt3ZXdsa0dMa2MtRzVXX2lxcVdSTkJMXzd5?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "09:36",
-    "t": "Pallacanestro Cantù, è ricorso sul caso Jure Zdovc: si punta sull’interpretazione della norma",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDZEcXJFWjk2QUdIT0tEQ0VHWmNYa3pwU0hqNXh0aHRwU2pRQnhTMGdSemUzU2tDR0Z0RXowa1cyRTJkWDV2OTFKSWNoMmpvaXpvZlJ2bzc4OVB1VFFMTTY4aGs5QWllUDVOTTY1RmhVWlpqc1ZZM0J5d09LTU0tdnlYLWNCMERnNE5ReENOa2xJWG9ZZGt5TlFOajR4Mzc2UmVGeHAxSDYwOHUySGpHM3BUd19EeGlOUHRKWg?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "09:19",
-    "t": "Harlem Globetrotters: il \"Rivalry Tour\" arriva a Cantù",
-    "s": "Prima Como",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTVhFTi1aa0M0N1p5Q0xJR1F1bk5UZEpQVEZaWVVyYTB3WWh6dnhrV3NRTEQ4WXJDRnF2LUxLejhtR0ZkdjRheG1FM3hoaVV1YVU0N0g3aUVhandlQU50VmUtLXZlZnBCSTh3amxoTTRIVnFGM1ktTC1zSEw3eHRBUUYta0pXZ3RiNXM0?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "09:18",
-    "t": "Cantù, FIP irremovibile su Zdovc: la possibile soluzione e i precedenti di Djordjevic e Mrsic",
+    "d": "2026-12-02",
+    "h": "20:35",
+    "t": "Pallacanestro Cantù, pronto Gigi Brotto. Sarà lui a provare a fare «il miracolo»",
     "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONV9qeGdKRkc2NWp2YzBtb3pva1p3Z29EVDJBZTRsZ3pPYm53UE5GRVhJSU5RRENINWV6eFp1Ym5vaG5oMGZBVnYzUm1SajA1bERXaGdaVFo0cHIyOC1mZ1drc1FYbjdJRU5lWTdfNXdtY01BMzRFM29nYkNJOEt6M3IxZW9EZUJtemc4ZTRnakhSZE9BYmJScjE1bU51bV91eWdQZkloclM0NFFSSHVZU1NWbXphY05yQ0ttSDZDYllfYmxIM1YwemhncnZ3UlVmaUJ2eWszbw?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTHFwbU1hbFZ5UXh6SXlFbTRKSmE2WDFTS1VkbzBfZnpVS3ZBOVVDSTJHX2ltU3h4bzFsQjBYTFlucFQ0QlhKaVh4QUlqemlYdEViYnJXeUdlLWN4cFBOSmRMcFFReTJDSGduekNOS21mR1VGQnEtUG13REQzLTk1S1FOSjBKdTloUVpsWVdCQVlnZ2ZaUlVCaTU5R1pMYjQzaVJScHZwOWZfSUVKek9DQ2o5b1Q?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "20:27",
+    "t": "Pallacanestro Cantù, Pierluigi Brotto pronto a subentrare in panchina",
+    "s": "Basket Magazine",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQalppTFlwVFkwODdOQ2Z5b0F5UFhjY2dhMGFyenBiQWt6cDV2OUdYa2FfZ3J2YWhuUjBGZnRQdWF2ekVSeXE0N0VScFUtZFJNUmwtemdUQXYwaEtFUU9NSnp6OXdlejBOVnVXN0RmRGpmTnRaRkR3azVmdnhZWXJZQ0c2VHBMTUdnODAyaDhiazJxa3ZqUl9wWjVoZDM?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "20:01",
+    "t": "Ufficiale, Pierluigi Brotto è il nuovo coach del Cantù",
+    "s": "Tutto Udinese",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0FtWHVVcDlDRmV3SUN6UHhsMUNoMlBHU3JsOVZBSDhMQkx0NWFYNFFOMmxrckZlcjdZdkJmUHU3UUc5SmpsTm9qQWhXQWNCOTlJYUZxOE05YWU0cm90MjNINkI4b09NbThSSlN6VGs4bWprc09kSE9uTGN3ZXJfTw?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "20:01",
+    "t": "Caso Zdovc a Cantù, il Tribunale Federale respinge il ricorso. Cosa succede ora?",
+    "s": "Tutto Udinese",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHNYZ01OSFBLclNBNEZzRWdibk1MWVdiem1ZVmpkSm5NektzUEY3Z3FDUjZmQmI3T29zeHdSTmk4YXNqY0pwSkZvbXNnalktcGNHNW5qREFrUDNhbkFoVXVfZUxHU1dWcXBUaEREbnp5ZEVsUlZJbzBZbHUyN1dvRFRVSUhqWFU?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "19:16",
+    "t": "Cantù, rigettato il ricorso per Zdovc: non potrà allenare. Brotto sullo sfondo?",
+    "s": "Basket Magazine",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWElBZC1aNkZJX1l6eU9vMlp4N3phYndUc2F6aWZieXFOSjJjd0c2ZENtUmNHVjFkcTVmN250VFROTV9xR0JCdmZxSk1pTHoybW1ZUlFWOVE5Njh3b0ZRamgxVElaaVpxX3NfVEY3dDZUdGg3Mm5sREQ0QUY5QWVlOWxfWkRPQ0gtZ19TMU5GZF95SFpmTDVqcC1Sd1d3S2kyYVpRUVRB?oc=5"
    }
   ],
   "como": [
    {
-    "d": "2026-12-01",
-    "h": "21:15",
-    "t": "Juventus, nessun giallo su Cambiaso: ecco perché ha rincorso il pullman dopo il Como",
-    "s": "Tribuna.com",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbDZZdEgwR1Y3RU1ibll4cHktdGdMbWpRQVYweU8xYU1uSWxWWGl4Mk1sZ1NzSXp6LVJNMXhpVmUzc3RVdDFiN05RVGZPdnZTV1RiUFlkbm44dmZxOU1BM0hwTFVNU2xiS09SRkRLZnR6cG1UdmFaakdYMndQX2tRV2ZLMVNhemM2aEs5SGdKR0tTWTI0ZGpYT0o2dUJKdWdyWlhWbko0QUlrYnFlMDFBNThfRUtSX1pWTGRwY21qcDJwdFND0gHEAUFVX3lxTE9sNll0SDBHVjdFTWJuWXhweS10Z0xtalFBVjB5TzFhTW5JbFZYaXgyTWxnU3NJenotUk0xeGlWZTNzdFV0MWI3TlFUZk92dlNXVGJQWWRubjh2ZnE5TUEzSHBMVU1TbGJLT1JGREtmdHpwbVR2YVpqR1gyd1Bfa1FXZksxU2F6YzZoSzlIZ0pHS1NZMjRkalhPSjZ1Qkp1Z3JaWFZuSjRBSWticWUwMUE1OF9FS1JfWlZMZHBjbWpwMnB0U0M?oc=5"
+    "d": "2026-12-03",
+    "h": "00:16",
+    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
+    "s": "La Gazzetta del Mezzogiorno",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjlnY0lhd2htNHZRVzhScXV5S3JiRjRKeVJBQXhoV0RCbnRvc2xhRV83WDRSTWRkb0FOZHp4T2RyREdxYms2eHRveEg1UGlLcmJoR1hkZFRCaTMyZ01qd1BWS2t5aHdGNmx4WVFHOC1sajFfYWpGblNGbXNyOHA0OU4zV3A1eS00M1kzRnRfWkF0YjB5Q2pnR1dQYWFnYjNURnZaWEJBNkQyRl8ySUNCdHhKRjZGUHZCOEduQVRR?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "18:49",
-    "t": "Juve, Spalletti sotto esame: il k.o. di Como e il caso Kolo Muani",
-    "s": "calciowebpuglia",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IamhpUTcxWkU1R0JQSzdNcTd0M0pEU2NXS2NJN2E4aDc4TFdyUVBLQ1RuUlVmeU0tMnlUS2VJS0ZWYmp6U3JVLXhBdlhXVUFZZXc3eEdJSQ?oc=5"
+    "d": "2026-12-03",
+    "h": "00:14",
+    "t": "Coppa Italia, come vedere gli ottavi di finale Como-Cremonese in tv e streaming",
+    "s": "Mediaset Infinity",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ2ZQaWNjT1g2bndweW9fSHFnMFUxM1ZQWXcxS0tXY1FTV0EweDJIQ0tmTmFiMEtsSnViQlJsVlIzOHYtenh4UEdSaEhzSXhmakgtLWg3VVNtcHgwU1RES1ZOVWhoT1VHREVnREg2bGxpYUtURE90Vldzb01MNE5IcTNvQnYybWc2a2pmMXB3OVhlMGg5cEdrajg2WEpMaVBDWkZTb1BQY2tleVhiX2FwYjc2bG5RMmNTVHN4MXNDVEdpMnJzWWRRLTV3SmtMV2VwTWJnQ1JaYU51MGFEMDdxQmJZZlZvTlVSOUVjVFNsTmtvb0MyV2FENmJB0gGoAUFVX3lxTE5DdzFHb0ltSkJ4ME5zdnJZVk80RHBnc2NFVXkzU2w4UE9vRllHWWVnejk4SEowN0gyYmx5Mi1veXZtQkFvLS1OOWgyUGw1OG9uc1NuYUVTQkhzUFBqemF4WE9SLTJrUXV1WDBjRlpSMlRjWWJFVDBXUjNJelhSRnMwTGR6eEtGQWE3NDNhcERkckJjbWxGOTVyVDlPV0ZfX2RDNGlodTlDQQ?oc=5"
    },
    {
-    "d": "2026-12-01",
-    "h": "15:57",
-    "t": "Como, il DS Ludi: \"Sebastiano Esposito è un ottimo giocatore, valuteremo in base a Kean\"",
+    "d": "2026-12-02",
+    "h": "23:53",
+    "t": "Como 1907-Cremonese 0-2 | Match Report Coppa Italia",
+    "s": "Como 1907",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFZieVVQYU5CTWhYcV85TEQ1V2VJWGxkd3c2aWdrcGVaV1RYRUZOV3lMS2stdVRFaGJXaExNMjktOGlkeEtCRng4eWtmT0I4QWcwWWxiRmJsYjc1M205Wjd5aUQ0anNXR2QzUFpCVURVTDlpQTVQX2xNc20wVWQwOA?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "23:45",
+    "t": "Gran colpo della Cremonese: 2-0 al Como e passaggio ai quarti",
+    "s": "La Provincia di Cremona",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDU4a1NoZ1hDLXFFTGFzWHJJcVh3eF8zNVAyZVNNYmFLeE9NblBlUmFyc0plOFNrQlJjV0ZNMzhVMjRJNkFEMFJGWllQWS1mMFJPSjVUYzJMR0VWREZlcjdCdmdUZE5iS3BEbENZdVJvZmJEOERYMng3MWl3MTBqRVJ3OTdKZ0E?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "23:27",
+    "t": "Como sconfitto a sorpresa in Coppa Italia",
+    "s": "blue News",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3ZxUkl4a21LN2VkeERjTEw5TFZtaWNQbHR0NXU2clk5WWdZYUhOQTAwMWpINEdoVk45VC01MWp3enBTekF4R1J4c2ZSNDg4U01fbXJqTnVNYnlqdkxhWjNISTRESC12Zk0wVUNrejAtX2l6SFBVdGxablFOZlpoVA?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "23:22",
+    "t": "Flop Como, Fabregas: \"Non si può vincere sempre. Le polemiche? Parliamo di calcio…\"",
+    "s": "Tuttosport",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVFFYOGZ3ZjVxOTVYblJqYkhYQjIwTkhOOEtVQjNGTUktOXRYRGFTU1Y4QzctSzYzTzVMOE5pUjRYNURCU3NUM25SeXhpbEticG9fUlN2OE50blI4NU5BeHBBazBfWEcxRVkzS1pUVFB1WHA1MVpzWnRYcFZ4cmxZNmhvdVhsVTRjNFFyUWtLdXJBdmFJUHRtc3JIODJfeENBVnNzS3J6YXM3cUVEYmFiMG1KNkJLcUtQMjRpa0QwWnpjYy1ZYW9fQWJ4VVFzSnFrcnJyWWRZdEVQam15YlFpWU9B0gHkAUFVX3lxTFBTN1lSNER0T2ZUT3RzSVpOOUN1X0dBZElZbFF1bTBYQkpyb3JFR3NCLXBRVTBlWEJ5ZjV5YUxBeExqMURzd1hqOVBZeFpZUTdVNHNTQUc4emw2WHBibWFhVWxyYWNmZGMzUlhrSjVYMEZuUGNsVi1sbXhrd3RnYXRYY1BvSjFnRFRRZkRvVmYydWc1cFhLWlFjOWN0UWdMWXo4eGlFZDNyOHQyTTdaX3k3QUdfLUtQWldSR3cySWpCQ1QwemhyU1kzX2d0a2o5bFM3RXhhTWhJTjVweUNZWW5QN0ZpRw?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "23:09",
+    "t": "Coppa Italia, impresa della Cremonese: sbanca Como 2-0 e vola ai quarti di finale",
+    "s": "QS Quotidiano Sportivo",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFVXc0E0Y1dma0hRTkIxcE90YnFwc3hzVzlMQjAwRldkaUQzRDM0SFh5ZkNrSU1FVmxrX1FEUFJTaFlSZUIwWEljclRObVJVaGt4QXF2TDZJZ0xsdjJLQVFmSnFuWVZDZWV4OG1yWVJlSW9ZbUFrSHVkbTBxX1ZUYUdiZUpkb3JlTEpGZk5CaFVzU2YybUVGTkdRcU9LX1pfcEVBWnJHR1NUaU0xRjAxTTZOM2NkbFlDUy1iZlVPbjlXZw?oc=5"
+   },
+   {
+    "d": "2026-12-02",
+    "h": "23:01",
+    "t": "Clamoroso in Coppa Italia! L'ex Napoli Pecchia fa fuori il Como di Fabregas - VIDEO",
     "s": "Calcio Napoli 1926",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1BoMHoyN0FXaU9lYTl0YmtRT0NrWnZMVHVuMzVVSHVZQWI5WlMtWXpMNDdvcThuUEk4NzRSZ1JnNS04M3VTakxNT25qYmhNZWYxTlhfM1AtV21LLTdLWWJQWGhxcE9ZRi1UQVh2bWs3ckNSMklTNmR3QkdqRVNRejBGYThjem1mNkcyX0c5aENPaklZUWs5ZE1CcHlsV3dvLWxfZUdQakdhRnc0TDdQRVIyNHjSAboBQVVfeXFMTkdFYklRbFRzeVN5OW9Nc29oNVc4elpxNDY2M2RmZmtzNWRsb3cyWVZYb1RZU3c0a2RDOGxPbWVweGhVVElpMGRNSUNlXzJjZjcyVmdzQkJ6eldZSjYyNFlORzdrakNJMmtzNE92YVhtV2duSzFoc1I3NWpySEJsbElSaDZ0QXFHQ3lublUxUlQwUVhUX19sNVpZRDJzVG9XRjR5ZWlvYjREejZDcXFoRnNmSFRuRnR2UFhB?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "13:55",
-    "t": "Monza-Como, è già febbre da derby: Curva Sud sold out e tribuna quasi esaurita",
-    "s": "MonzaToday",
-    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGtxcERJWlNZMHJqM091eWd5NERXeEZnZTVsSUFWOUFiRmdESW5xZVdmUGRWaGpGRGNTa3hvMWhWN0FZN3g4WFl0QkR3SE9qeVAwdS12NkxLaUZVcVZjVjdnY05BMGVpRUZvdFdRTktzVFpBWXFDM002cXN1SFl0Vl9YbTZsaDBPLTBSbXBaYTA0TjBLWENsaA?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "13:46",
-    "t": "Domani sera la Coppa Italia: lettori di Calcio Como votate la vostra formazione anti-Cremonese",
-    "s": "www.calciocomo.it",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcVBVeXJTVHFjeVcxRlM3U2dPZ0t4MEp5c0tHRXlONFRvYjgtZjliRkxNVHUwcS1OUlNpbDNtZmdGaGhHSGdNNUZqRU5OeWJOdFBCMU5PTHdrbEFEOG9xcDJqemUybE1SZ2VMM2NoUGVnMjhkZzZCQUhRMnk4ZndEVGc4Z1YxWnRPbnlXbGsxQURiWXphNjR2enZ4VzNCSzE4dG9YYTVWYUp1TTJ6a2w5aFZjX0hpcUxjMHhiQw?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "11:28",
-    "t": "Voti altissimi dai lettori di Calcio Como dopo la vittoria sulla Juve, ma un terzetto stacca tutti",
-    "s": "www.calciocomo.it",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSWIySkM3ejJuOGt0WHFLeEw5b3pjekIxYWZwdzNCWTFjXzloZjlFVlRsWVF0djM2WVMzeFF5RllCZk1TWU9TNDA3cUpfdEVicFlrR2VsYjF5TTNfT0Z4YnJfNENxTFNmbjc2aVBHREQ2UkFxYVNtUHhydzZ2c1ZuZ1FUcGMxVkhnc3N1SV82TENjSFlEMUpWT3p4WHRVTGllWDlHU29aTzNjMUJCUlRLSW5qWEl2TGhFdHVTeW5nZFo5Zw?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "11:10",
-    "t": "Ranking UEFA, Bayern al comando! Il Como entra in classifica: la posizione del Napoli",
-    "s": "Calcio Napoli 1926",
-    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVnFBUF94QThiUkc0MHRsQnluRnZCeXlDaExoeTM1NXAzdEhiUmViQkJIQ0haN240bEhzZ1MwbjVVMm0ySjVKUkdNMFVncnhrcjRhMnNkeDhMekluTy04dGthWlNSLWdsZWxIbExWa1ktRzd4RHpTQnZpZE51Ylg4cS05Z1VmWmNPWUxBY21YSW9Ia0Vwd1ZIZzlQUmhOOGp0dUlZY1FjaEpUMzV5VDZFU0NIQ0wtR2t1YmNscVpyQXlLRVZFSk1fYW91WVB2Y1ZKdUpVUGYzc2toT0FPWjNIMWFpMlFra3FEWnh4T3IxTEJLUVU2ZjVZQ3cya2RuZ1Q4aThJ0gGIAkFVX3lxTE1hY2FFZnZfbzBfM1pBRi1XVVAyekZtSDA5MWU1Z2VUUHU5c19rT0ZYMm5INzNEOC1VSl81UHk1TUU5b2FzVDFNa3Y2UHpjekJrZE5zREhORWFXWC1qTVM5VldCUkpfdzBpdEppUUlLWThJd2JqRTVxTjQtcjFmTHY1TFU4clJ4TWNjR01WcDBRcHVCOWw0OHFBZjRPc0dVZ2J5UjR2NE1Kcm1SMUFvR2tIYjI5dFdTMFJCWS1HclU5Y1lsaWRGVi00NkI4OGJUdHVmeVU3YUZpQ0Fha0x1cWU4ZHVTTGl6SUpTb1JNUC1LMUZDVzhGTmU1LTVZekcyUk5kdGVKcnY2dA?oc=5"
-   },
-   {
-    "d": "2026-12-01",
-    "h": "10:27",
-    "t": "Como mercoledì sera di nuovo in campo: per la Coppa Italia arriva la Cremonese",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQd3gxZzBVdzE5Z1ZvdTJYLW1oT2dYLWZNOUVUeUl3S1RfTVR6LUJzSzNkU1dhMS1mUlBXRjROM29CaXYxTThlbElDaVlrU2lFb2YtcXpYbUs0WVVRMWN6dXFzOFlHV05GY2tIbm1ZMkFxMzlLREpQRFowTmcxQ2lCMnA2SmREeWZNUzJHUzFOeW5MZlBYODk5RllWRm1FbThlcmEtRjNnRk9qVF96NzVfa2hUMlI2d3JIRUg0dTNyem5fUnVKTUpGaDJ2bHBSMkdMNm45NENYV2hURkcwTWRSM3cxNGRQTWlyOWhBOURoZHQ4VW5TbjhLOA?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEwyODdMcWg0aXRKaEV2WVlVWktWLS1FdDIxaEVCTFIySDdwWExKMzRERTJZaVNpcFh1ZG9CSVktUFNmQWFiVmQzXzRCNDJwQkJ4TXJkakdwc191Wm84MExFanh5MVJZR25icTdGYkhJQ2puZXlnM2R6SVBxVE5qVTZSdEZKSW9sMnIzZ0RiUW0yRFZVc2hEV3FIbUZQbVVVWDhHcmRkZTJNSUdzYkVqcHhUTkNCWXp2b0diYUZaSzTSAcYBQVVfeXFMTkRHMXhvcWFLREpXYnE3SnBSaE5EZ1dyTFM4Z1RZYTVSSWh5LTFrcWkwcG9nOFdjTVVVOTBGMzdSLUU5eUtrVXBWUW1CcVdmY3VQbmNldXh1dGxRejc5b2o2YVA5UThuUEV2cmY2a1ZZX1VLVmdKVkt4MEhDTlBSWDZVSzdGMjRzSlZndlE3WUNvdG5yZmYwV2pMaERJQlJNbnAxR0hvSXBKWkVUR2hNNlJwc3d0dU5odTFkTkx6MG9BNVpPUVhR?oc=5"
    }
   ]
  },
@@ -851,20 +847,15 @@
   "cantu": "https://r2.thesportsdb.com/images/media/team/badge/vy599w1784567424.png/small"
  },
  "odds": {
-  "2026-12-02|Como – Cremonese": {
-   "1": 79,
-   "X": 13,
-   "2": 8
-  },
   "2026-12-10|Milan – Sunderland": {
    "1": 51,
    "X": 26,
-   "2": 23
+   "2": 24
   },
   "2026-12-05|Monza – Como": {
-   "1": 14,
+   "1": 13,
    "X": 21,
-   "2": 65
+   "2": 66
   },
   "2026-12-06|Milan – Parma": {
    "1": 77,
@@ -880,128 +871,126 @@
    "1": 60,
    "X": 23,
    "2": 17
+  },
+  "2026-12-13|Napoli – Milan": {
+   "1": 41,
+   "X": 27,
+   "2": 31
   }
  },
  "lineups": {
   "como": {
-   "match": "Como – Juventus",
-   "date": "2026-11-29",
-   "comp": "Serie A calcio · 13ª giornata",
+   "match": "Como – Cremonese",
+   "date": "2026-12-02",
+   "comp": "Coppa Italia · ottavi",
    "formation": "4-2-3-1",
-   "score": "3-0",
+   "score": "0-2",
    "lines": [
     [
      {
-      "n": "J. Butez",
-      "j": "1",
+      "n": "R. Sánchez",
+      "j": "97",
       "out": false
      }
     ],
     [
      {
-      "n": "Á. Valle",
-      "j": "3",
-      "out": true
-     },
-     {
-      "n": "T. Chalobah",
-      "j": "99",
-      "out": true
-     },
-     {
-      "n": "J. Ramón",
-      "j": "4",
+      "n": "Kaiki",
+      "j": "16",
       "out": false
      },
      {
-      "n": "Y. Couto",
-      "j": "27",
+      "n": "M. Kempf",
+      "j": "2",
+      "out": false
+     },
+     {
+      "n": "A. Dossena",
+      "j": "13",
+      "out": false
+     },
+     {
+      "n": "I. Smolcic",
+      "j": "28",
       "out": false
      }
     ],
     [
      {
-      "n": "M. Perrone",
-      "j": "5",
-      "out": false
+      "n": "S. Ricci",
+      "j": "21",
+      "out": true
      },
      {
-      "n": "L. Milla",
-      "j": "6",
+      "n": "A. Lahdo",
+      "j": "15",
       "out": true
      }
     ],
     [
      {
-      "n": "M. Baturina",
-      "j": "20",
+      "n": "M. Caqueret",
+      "j": "8",
+      "out": true
+     },
+     {
+      "n": "M. Liberali",
+      "j": "30",
       "out": false
      },
      {
-      "n": "N. Paz",
-      "j": "10",
-      "out": false
-     },
-     {
-      "n": "L. Da Cunha",
-      "j": "7",
+      "n": "J. Addai",
+      "j": "42",
       "out": true
      }
     ],
     [
      {
-      "n": "T. Douvikas",
-      "j": "9",
+      "n": "A. Diao",
+      "j": "11",
       "out": true
      }
     ]
    ],
    "subs": [
     {
-     "n": "Kaiki",
-     "j": "16",
+     "n": "L. Da Cunha",
+     "j": "7",
      "out": false
     },
     {
-     "n": "S. Ricci",
-     "j": "21",
+     "n": "T. Douvikas",
+     "j": "9",
      "out": false
     },
     {
-     "n": "M. Papaccioli",
-     "j": "54",
+     "n": "N. Paz",
+     "j": "10",
      "out": false
     },
     {
-     "n": "M. Liberali",
-     "j": "30",
+     "n": "J. Ramón",
+     "j": "4",
      "out": false
     },
     {
-     "n": "M. Kempf",
-     "j": "2",
+     "n": "M. Perrone",
+     "j": "5",
      "out": false
     }
    ],
    "goals": [
     {
-     "n": "Nico Paz",
-     "min": "45'+1'",
-     "mine": true,
+     "n": "Fellipe Jack",
+     "min": "70'",
+     "mine": false,
      "og": false,
      "pen": false
     },
     {
-     "n": "Tasos Douvikas",
-     "min": "63'",
-     "mine": true,
-     "og": false,
-     "pen": false
-    },
-    {
-     "n": "Tasos Douvikas",
-     "min": "80'",
-     "mine": true,
+     "n": "Tommaso Berti",
+     "min": "88'",
+     "mine": false,
      "og": false,
      "pen": false
     }
@@ -1118,9 +1107,9 @@
    ]
   }
  },
- "updated": "2026-12-02T02:19:24+00:00",
+ "updated": "2026-12-03T00:42:30+00:00",
  "log": [
-  "non finita Como – Cremonese STATUS_SCHEDULED",
+  "risultato Como – Cremonese 0-2",
   "classifica milan 4 30",
   "classifica como 5 29",
   "classifica milan_eu 20 6",
@@ -1128,7 +1117,7 @@
   "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 9, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
   "notizie milan 3",
   "notizie cantu 3",
-  "notizie como 2",
+  "notizie como 1",
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
@@ -1136,7 +1125,7 @@
   "calendario como 25 partite future",
   "ERR logo cantu HTTP Error 403: Forbidden",
   "loghi ['cantu', 'como', 'milan']",
-  "formazione como Como – Juventus 4-2-3-1",
+  "formazione como Como – Cremonese 4-2-3-1",
   "formazione milan Cagliari – Milan 3-4-2-1",
   "quote 6"
  ]
