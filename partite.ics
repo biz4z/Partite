@@ -489,15 +489,10 @@ UID:47a06151591e29ad@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261205T150000
 DURATION:PT2H
-SUMMARY:⚽ Monza – Como
-DESCRIPTION:Serie A calcio · 14ª giornata\nTV: DAZN\nhttps://biz4z.githu
- b.io/Partite/
+SUMMARY:⚽ Monza – Como 2-0
+DESCRIPTION:Serie A calcio · 14ª giornata\nTV: DAZN\nRisultato: 2-0\nhtt
+ ps://biz4z.github.io/Partite/
 LOCATION:DAZN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Monza – Como tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4dd8b3d604ef9f5f@biz4z.github.io

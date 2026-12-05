@@ -20,7 +20,8 @@
   "2026-11-26|milan": "2-4",
   "2026-11-29|como": "3-0",
   "2026-11-30|milan": "0-1",
-  "2026-12-02|como": "0-2"
+  "2026-12-02|como": "0-2",
+  "2026-12-05|como": "2-0"
  },
  "standings": {
   "milan": {
@@ -30,7 +31,7 @@
    "up": {
     "n": "Inter",
     "pos": 3,
-    "pts": 32
+    "pts": 33
    },
    "dn": {
     "n": "Como",
@@ -41,7 +42,7 @@
   "como": {
    "pos": 5,
    "pts": 29,
-   "g": 13,
+   "g": 14,
    "up": {
     "n": "Milan",
     "pos": 4,
@@ -50,7 +51,7 @@
    "dn": {
     "n": "Frosinone",
     "pos": 6,
-    "pts": 23
+    "pts": 24
    }
   },
   "milan_eu": {
@@ -341,6 +342,11 @@
   "cantu": [
    {
     "d": "2026-12-05",
+    "t": "Gli ex di Cantù-Varese",
+    "u": "https://pallacanestrocantu.com/gli-ex-di-cantu-varese/"
+   },
+   {
+    "d": "2026-12-05",
     "t": "Il Sant’Elia conquista il girone b del Canturnament",
     "u": "https://pallacanestrocantu.com/il-santelia-conquista-il-girone-b-del-canturnament/"
    },
@@ -348,23 +354,18 @@
     "d": "2026-12-04",
     "t": "Coach Brotto prima di Cantù-Varese: “Dobbiamo dare un segnale”",
     "u": "https://pallacanestrocantu.com/coach-brotto-prima-di-cantu-varese-dobbiamo-dare-un-segnale/"
-   },
-   {
-    "d": "2026-12-04",
-    "t": "La serata di gala “XMAS Party & Awards” 2026",
-    "u": "https://pallacanestrocantu.com/la-serata-di-gala-xmas-party-awards-2026/"
    }
   ],
   "como": [
    {
+    "d": "2026-12-05",
+    "t": "La presentazione | Monza-Como 1907",
+    "u": "https://comofootball.com/match-preview-monza-como-1907/"
+   },
+   {
     "d": "2026-12-04",
     "t": "Cesc Fàbregas entra nella Premier League Hall of Fame",
     "u": "https://comofootball.com/cesc-fabregas-entra-nella-premier-league-hall-of-fame/"
-   },
-   {
-    "d": "2026-12-03",
-    "t": "Como 1907-Cremonese 0-2: la cronaca della partita Coppa Italia",
-    "u": "https://comofootball.com/como-1907-cremonese-0-2-match-report-coppa-italia/"
    }
   ]
  },
@@ -372,62 +373,90 @@
   "milan": [
    {
     "d": "2026-12-05",
-    "h": "11:42",
-    "t": "Gilardino striglia i suoi alla vigilia di Milan-Parma: \"Dobbiamo fare gol, troppe occasioni sprecate\" -Video",
-    "s": "Gazzetta di Parma",
-    "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbktoaWI1T1pKbGVBQ2hFb1RRQjZ3akZQUFUwc0o3anZPSzBESHYyS2NjN25fY0NEWEY3UXktb3VvSmFGN3kzWnFwY0JoTVIwUGZNMkhKOTNhX2NhVHJDM1pkd1JVazZ6dTYtMEljTmJEYVhBRHlpeTZvWGZDRVNLd2NVV1NyX1NubUdtWERwZXNKN2plRDhVVU9IUktsVkF3Nnc4TXNFWS1BOFBmSHNWdEtQZW9RZTVQODllTVMxaFNQempMTjBTbnBGZmRoc2FoZFFXU003SHVfWlhfbWF6MzF0d2tKXzZBcmFhaUJPVVU3ZGtvbm9zUHA2YWtWY01xX2c?oc=5"
+    "h": "19:22",
+    "t": "Formazioni Milan-Parma: le ultime sulla partita e dove vederla in tv e streaming",
+    "s": "Goal.com",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0RuNWlpQ1dCRm5Zd0dzSHR2RHFobXlYNGFaeUZnWi1CZEJwRTYxWGJSSm9acmZoUEoyTU0xbld1WkhwY3VXX2l4T0lqaml2S2RtZjJaVlowWG1YbDdVa290ZDBnTU10Z0F4dkJ5U21hdU9haHp1eHVOcmk3clZjMGdXRGhSYUlNWF8tSG9VYlBNS0JZUHUwUU1VaXozVUo3U0pUMHFSQVBIRVVEQ244clJkYktSN1NEcUxfWnNmSFQycjZyTllXdGJXcw?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "10:34",
-    "t": "A caccia del filotto. Condò: \"L’obiettivo della quinta vittoria di fila accende ulteriormente il Milan frizzante di questi tempi\"",
+    "h": "19:20",
+    "t": "Milan-Parma: probabili formazioni e statistiche",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTm5aYlRhQjBBRi1qTi1yVVl2Yll4RURlYTJoelRHR192eU8ybWxBaHZUOFJfNEhFWlE0Z20xWEd6MWszTGw3RkpuWk5CSkpDQS1mNjJFeGxEY0h5RkRSSlhuby15MXI5c2c2VTVPSlFBcGJvellZMDNLSFo4Yk8tTmRodnhxbVdmQXQ5NnEwWWs0dFNiWWNTMzcwdVRwRHlQa0xZVzI5NnNEOGh3ZGNhZzlfQnlDUlNkZlVlNnM2aURJUjZrUHZWU2g2M2FOdTFtc19qMEY1MA?oc=5"
+   },
+   {
+    "d": "2026-12-05",
+    "h": "18:24",
+    "t": "Ancelotti jr si propone al Milan: \"Perché no. La Serie A è iniziata a peggiorare quando…”",
     "s": "Milan News",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd1FubGVtMzE5LUVpbVlMQ3J0ZE5PcnlnN09XTzVzMTY0ckhFQXZCNU9feUdMSUNNYlg2LXV2NDQ1UElIZEx3S2k0cFUwb09qUWt2TXV4N2pNVmVUb0JWb2hHaVVPdmhJVll5YzY3SDIxWG54ZkJobE13YXI3NnZXZm1OVXpPdDRTdFI3a2lOTjZMeU1JQ2ZCZ2pTeXJSeXVERGsxN1lndGhwbnRXRWJPc1k1c01GWTJzS1RvT1hHZlZXV3RDRF9FYzUzRWFVVlU?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODF1MTFpQ0VEdTN0RE1rd2NCUmFISE10eWIxWnpSbnB1RDRaNzdTLVBXOGgwN1p6dTRDdVBNTlp4aWhnbTNkcVFHb1BfU2p6TlBac2tocUg4SS1GTVVDUlp5RVU3Y3ZsbmR1UzhTZVRfWlcyZl9hYm1JWUtVN1ZiaEpkVFhMbVhFZUJjUXZVVzh2czhOVDRYMXpxb0ZheURscXZCSQ?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "09:45",
-    "t": "PROBABILE FORMAZIONE - Verso Milan-Parma: recuperati due titolarissimi. Amorim li mette subito?",
+    "h": "17:30",
+    "t": "PROBABILE FORMAZIONE - Verso Milan-Parma: out Gila, c'è Tomori a destra. Dubbio a sinistra",
     "s": "Milan News",
     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeE1ORHdtSFZ3eEZQX2ktOFRheENaNFB1VWxGQU03Y3VhbTQwWXV3emJwbTIwRmNMLXloYWN6Sm10UkUzaUxvbnRkNTQ1Sm5HVTVKNm1PZ3FPQnIxV1ppMFVXX3pjcEdxM2RIM0ZlX0VkMTZiOWFrOXJnV1N0VG96RzBQTWlUckJlbVdrRlFSa3ljMm5FMng5MGZTSFFyVVhnWkJkd1JDZER2UFBYaHlYUWk0dkpuYlZUQUE?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "09:39",
-    "t": "AC Milan vs Parma",
-    "s": "Calcio.com",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU3NjclR5dlRpa2tQZV83VElienZMb3NfY1pxQTN2NVpoRkxpSjNkWGI2dUo5SjItVWxXVTZPWm5jeUxRcEhIWXNsTjdRYmxJT1NHRUNnMWxJemNmUVlRUW9UN1hCU3FVR1lWaFRQcndyai1qd19iMWdMQkRrV3FheXhHZDM?oc=5"
+    "h": "16:11",
+    "t": "Milan: Gila si ferma per un problema al ginocchio, salta il Parma",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZnpZeERsSThLRjB4anMxaFcybGlhRmxxd2U3R2JqOXpCNXM1RC0wV2VqLUNKbW5ZQXBXZ29GZFhmZldoV2RJZ0xxWjdMd0xOeE1VRWw3MlpfR01LU1B0TjBvNzdESUJ1UEVBeXEzRGF6RDFKdVNsNHQ4cUFRVUQ2QjZ1T1lZV05oczcyUDl3LU9iV1JRd1NOc0JZV19KZ2w4WGJQbjdib2xRRGRwYnZhMUIwTUhjU0h0Qmk4YW1KdzNyUGJFZmZUQmJDRktFNXZvXzBoQnRnWTdmNldlcDdGS3JOVFJkQjZpejUzRnFyTE53al84?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "08:52",
-    "t": "Modric si riprende il Milan, cresce il minutaggio e cambia il futuro: tra un altro anno in rossonero e il ritorno a Madrid",
-    "s": "Il Messaggero",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUU1UTFGTENkbVhSMzNaOEgwdFk3SVYweUZfSkxhdTljZDN4Qi0xS2ptYktYa0hVRWNMUk04UnR5RHRQc1VfRm53RVZrS3JpSXZJY2xrSVA2MV8tUWtyMTluMTN1UVYwYklXN2xkYzRTTlF1YTBYNVRIZ1ZpY2ZDT0lqNUl0aU9sTVhPSE5PZ1VuVDllUjB5VnhhWUpfU09COW840gGfAUFVX3lxTE5Xc0VDLTd2alBycExTTzBQaXZVLVp4OGQyU0RpU2ZSSndqcWRLejNBUmdtejg1Mmpmd1MwZ1E5bmxwY1B5V1J0VnJhU3RGSXJnbTdWLVVKYWNxR1B5N20ybF8yOXE0SHc2alkxMEgwN0dLajk2anJWdUpkUWZCaGdfX1BsbGhnZmxfQ1NQSzd2VkVmeWRaWWxVdVJnbnJEZw?oc=5"
+    "h": "15:47",
+    "t": "Milan, infortunio per Gila: salta il Parma. Come sta e quando torna",
+    "s": "S&H Magazine",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjFFRmJfMTVDSmJhaHNJbWJUdzZaaW02emk3OVNISFJ6M3RpZ0djd09ETlAybWxGZEFvVDVsZGNyYXhTSV9PUVFITE90NkdIcFlMbEhUUGg1WHJzOWFsdm15NlVTeXIzbkc5aExkc1ExdDdVQlJQRmFfbDE1RVhUUmFGOTJOc2ZkejZKTlE3eXJrOXpjUDFQdVh5eG9ZVEExUktCc3M0aHZGeG13ZDVF?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "03:19",
-    "t": "Dagli avversari più forti all'idolo calcistico del Milan, tornando agli inizi col Real: \"Pensavo di dover lasciare il calcio\"",
-    "s": "Tribuna.com",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV0JfNUxqUXh5THpVY0NfSmRhRnJBd0N5UW8wX3dob0paMHFCN1lUQ2NNTlBubTRYcExZRmx1SzA0bXpTR3p2YlBZYjUzSmpvOE44bnN4SkpWd1R0Uk95RFNYUVFIeVY1NkNKTkZDaGo2VVpZaVhvWUhuMUVscXdEOWNhWGRfZk5UOWZvS3dqUDRpaEnSAZgBQVVfeXFMTTAtTXg1eWtXUnZ3Wm1PMGhXX2gyNWhTQUswUGdGdWw1MDZ1bXlTVEEtWi1qU3dlWTB2SGpGLWtWX1lOMzFzY0xIbG9uLUJuUHVwbC0xcmhvSjZXYlZoZHV2cnhJbmxxal80N2tBLUlVZVJWNElWbFI2M2Rsam5MU055WHpyR2VmZGE1RV83U3dGdzRlZmRYUnM?oc=5"
+    "h": "15:22",
+    "t": "Milan-Parma, guida tv e streaming della sfida del 6 dicembre",
+    "s": "DerbyDerbyDerby",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWIwUWNqdUZsWnctM1pvZlBUbHZ6RmlscDBaYVhWZXdTNWRtdElmbW1kaVdqM19kRHI2TEphUVFfSWtSZlpmVEVpSUFsS2s1VENRSVk1LXVNdlR5T0J0TDRzbGk1dHduNnEwX08waFJQbHl5eWppd2ZoV0RwV1JCMDlfQm14X3hyZi1WZnJpS3d6V2cyTmhsUk9TSnQ5WTFsUGhR0gGoAUFVX3lxTE9UaGRac1JBa0lvM2ZzUmVOYlNqUnFoTjlqNTA4bVFnZ0NMMDZ0QXFqNE9PS283ZGN3Ymp3bEJCU1BRWVhjaE53N0Q5V0VtOU5FYXZHV2xxeGNpVDdudVNTdF9odTJsZHVvYk1zUjVLRDdvU3Q5S1dUaS04djl4TGdrdEVpaTFwNC1tVHF6OWFvczNaWnJvMzV2aGhTZ1FOd1RwUnhJQm5KVQ?oc=5"
    },
    {
-    "d": "2026-12-04",
-    "h": "21:34",
-    "t": "\"Endrick se queda!\": dalla Spagna sicuri, Mourinho blocca ogni contatto col Milan",
-    "s": "Eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPVXZLN2g2NEZOZFRoWEVGUVF5SThDLWNFSjJjLWFadzZUZFZEcE9zWW1QeDY2TnY2QURLSy1NR2ZwT1d6X0NJenRuSVhFSHQzT2g2dW9YXzNMVzJyeXdyLWNsY2lHVkF4MHpXREdjaG52WEFJbUFMaGEtV1d0N2RrZm91R19xd2lCdVcybjM0aWt1MVpZRDZObTJKVmJGSUtCTGttSXQ1a21BOWM1Z2VZN1JMWlc2dGtjcWg3U0RWTmRROUF6WVJza081S2MwUDd3RTE0QTMtOW9UYzdwc01RYUdPWVFUeTNQdWprY0ppN2I4aDU2ZENGbUxUdENGRlRfcTVGQmlwdGk2dHplVjBSUElHVldScDZnclhjZERqOXJnaWZFX1E?oc=5"
-   },
-   {
-    "d": "2026-12-04",
-    "h": "20:51",
-    "t": "Milan, i tifosi tornano a sognare",
-    "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFA2SmhfdFJkSUpPMkhjbmZoRzhfZkpaZnN6QWdiSHdvTjlLMFB0TmZob3EwT1d2eUk1c1ozVFlLTk5iTVBLSHVhaXBubDBzSG5KUkl1V0Y5eTU1bnRfeC1LZDM4bDhRR0ItWUZRWUd5WTdRV0NxMzhwVXpBMzFNRWp3TGFvWVZKTHVTRm5LbE11d21ydVVVakxkTHBmeFY0d0k2cDhlNVV3Z2PSAXZBVV95cUxQM1pnSElrYUNHclFTam5QOEVSbTY1Mm1CTzVESHJYX2E3ckpIMHgwMnNQQk0xU0tzcmV3NnVVdmNERllZU2V5UU1kX2JzZ1ZNOC1fZ1hPZkJfbXBFcFZlcE5nM25jQ2I4SUFTdkJRYmhmWmRuZHZ3?oc=5"
+    "d": "2026-12-05",
+    "h": "14:45",
+    "t": "Letizia: \"Nell'undici titolare Milan più forte d'Italia. Ma l'Inter ha in più...\"",
+    "s": "Golssip",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEFpUXd4R2Q5ZEZackpuMkIyYllMSDB2SlZ1VjllNjlrYi12V2dvYXU1cVlTSnA3ajFmSUNYemNBSFBKaURTRVlmbUg0ZTN2WFMxOGNkdDM1SEVtb1dDdEt2R1pKUjM1NWJyaVpBQUxIMVRDUGQ0N2lUWExFQTFiT0VNODBWV1UxUU9JQVdsOF9VSnh0SXfSAZsBQVVfeXFMUFJramd6RTIxZjdPNEpiU0xuck1ZV0gwVjVxVmtzTUR1UHlwNnZYaDVYcFhJcFd3bDVoTlU3WFhLYjVUVWtncnpTSVJuQm16Zkd5RVd5UGNZSkZfRnBNWVNYRUNTZXZWbDJyVTdCTlNsMUN6bS0tU25GOW9uem9oZ2RHbzZ2UWwtczlac0dQdk1CVEdnRldCTWtRdm8?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-05",
+    "h": "17:49",
+    "t": "Caso Zdovc a Cantù: \"Uno scivolone abbastanza grave per una società\"",
+    "s": "Backdoorpodcast.com",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR01LdlgzQ242c21iX2dwbnR1dHQwWUlKUUNyd3V2YXIyS1Y0VXRGRGtvRjBJekR0T3RUdFlEM1J5MXFqTXByVTlCcHEzLUFNcDNsbG9wRURBUkNJUFJoY3hna1RhVFpnTndfV3c5VjRIVDd4bHBUaURRNUo2RDRqYg?oc=5"
+   },
+   {
+    "d": "2026-12-05",
+    "h": "16:26",
+    "t": "Derby Cantù-Varese: Brotto chiede un segnale, Kastritis recupera Renfro",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnRhRDhIYWZNbDZIaTlzUE10NFlyY2N4TGZvc05objltOVEwVVpoYzNLbGRqVDdhN3V6OGtUenRmcUZRQWgzRl9tLWRqaS1xcUNxVzJFNHNsS3RCYS1wNzZtbzRkeHF4MnBWczRUUkZnOUpVMmR2TUhHcFpvc1YzOGplNE5DOGdDcVIwNkdOWDQxOWx5bTlBWW11U0d1ek9fY3lpYXJ4czJGUFJJQzY2QW5GdHlGc0tQcXc?oc=5"
+   },
+   {
+    "d": "2026-12-05",
+    "h": "15:15",
+    "t": "Pallacanestro Cantù, Brotto: \"Dobbiamo dare un segnale e il derby è l'occasione migliore per farlo\"",
+    "s": "Sportando",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2R0Znc1LWFneWY2LWk2M2VoQkNTT0xMQ3JTaTdiRVRIZWJqUVhKaGxaN0FueG1iT1k2Q1pkZEhzWG5IM0tkSjU5ZkJvM2Fmc2xGWVRNTFVVQjJ0N2VqcWgzS29wX2NHVEVVWktsdnlHWFpoWGZTU0Nmc2JSRnA2dWpLLUFMQ0trQ2xSZzVNS1lTUnBwUnZoMW1WWGttMkdMOWlBcURocUJmbElrUl9wRlBpdTdRd0pxX3pIdWdjdzgtUQ?oc=5"
+   },
+   {
+    "d": "2026-12-05",
+    "h": "13:14",
+    "t": "BASKET – Coach Brotto prima di Cantù-Varese: “Dobbiamo dare un segnale”",
+    "s": "Il Canturino news",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOckg0VFRrREtGd1dSc3JRNlVHUUVUZU9MZDA0aklUY3hidFlYb0lYSEZLXzJyNUotb2xfaC0tZVpoR1ZaYTJ2NUFSNlFHX2cwZW1kNXIzRUUwckxCemQ5a0NZMlg3OWR4VGJrS0RyYTJWMmQwaUIzWEFuVU43TXMzOV9rdHVESXFQT2RLNVRJb2l5a0FXdXFiX0pHTlNHaEk?oc=5"
+   },
    {
     "d": "2026-12-05",
     "h": "11:02",
@@ -451,96 +480,68 @@
    },
    {
     "d": "2026-12-04",
-    "h": "22:35",
-    "t": "Cantù, termina l’avventura di Chad Brown in biancoblu",
-    "s": "Basket Magazine",
-    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb29iM1pPRk9wN3NuaHlqTF8xbkVVQW5tY1hMOVVoTW1lSkJWNFdPYXhSSDVCdGpFWVlRS1lMbUI3VERXd1lGZ1hMenE5czVWRkpaYWJVOVBySzJoUXVMcEtWT0VJbGlaamNXNThWc2tveXRhdHd3d0liN3lYeWRPVHBqVDIxdw?oc=5"
-   },
-   {
-    "d": "2026-12-04",
-    "h": "17:26",
-    "t": "Cantù, le prime parole di coach Brotto in vista del derby con Varese: «Dobbiamo dare un segnale»",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPejljalQxTnM4RW52dnJGeVVZeWpvM29NYVkwOVZUb0VzT0M3R0I3RjRBTC1BclhReWpSRHRRYnlwWHc1d1dDeXRTZG41dC1ob0h4a1JjZWlVQXN4RFRnRXExZHBsS2Y5NzRxVXBIaDVtZm5xaWtGaTNLVGdCOGZySHlrWU1uMHNHSEZhemtUZ290YXo2TTRZYXhqSXo2S25YSjdEZFlnRFU3N0J5VkZXODkxdDE2R0k5cERVYUJ6YlBoWFZUbjhRMkZIXy13UVN5NmJUbzhqR2lsTVpKQkE?oc=5"
-   },
-   {
-    "d": "2026-12-04",
-    "h": "16:50",
-    "t": "Derby Cantù-Varese: Brotto chiede un segnale, Kastritis recupera Renfro",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnRhRDhIYWZNbDZIaTlzUE10NFlyY2N4TGZvc05objltOVEwVVpoYzNLbGRqVDdhN3V6OGtUenRmcUZRQWgzRl9tLWRqaS1xcUNxVzJFNHNsS3RCYS1wNzZtbzRkeHF4MnBWczRUUkZnOUpVMmR2TUhHcFpvc1YzOGplNE5DOGdDcVIwNkdOWDQxOWx5bTlBWW11U0d1ek9fY3lpYXJ4czJGUFJJQzY2QW5GdHlGc0tQcXc?oc=5"
-   },
-   {
-    "d": "2026-12-04",
-    "h": "16:10",
-    "t": "Cantù-Varese, Kastritis: \"Pronti a lottare su ogni pallone\"",
-    "s": "Basketinside.com",
-    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS09IMEdyQ1JXZzJiSjJIVVFqRi16MmlZQ0tSWWtKdF8zNS00YmxnT3VBMXpGVndfdFMyTDluMF9OZUxza0U3TmJyUC1BYXpabXhXRDZjVzFWU0RNa1RjQjVMdF8zT2IxalNQcHd4UnJuMzYySU1feHN0MXpwMXFDZnZSUm8zQ0pPbDFsZnBDQ2VraGNzRE9TYng1TjBQbTlFQ2xSWV9vRTFIdw?oc=5"
-   },
-   {
-    "d": "2026-12-04",
-    "h": "15:42",
-    "t": "Christian Di Giuliomaria, consigli per Cantù in vista del derby con Varese",
-    "s": "Sportal.it",
-    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDlnRG10TWdfU3BidkpUdlJMY1U0VFlYMVBlRUNzM0ZoczVmUXRmU3ltWUFHZE50blhxS2dKTVFWUHJGNVA5cWx3Skw2MDhmandpUm8wVnpDVmRaM3kzWnVUSU51VldJaFNUR1NmMTh5TDV6UUdJYlB6cHBUdDduNjluaFZsZWc5Y1hsZFdCYWF2YV9QSUdzcWpyTjgyMlpPZ2syZW83ZnIzcnRaMTZNUUZxTllyREFZSER3YlpJc1VYTjZGVkpWQkZR?oc=5"
+    "h": "22:40",
+    "t": "COACH BROTTO PRIMA DI CANTÙ vs VARESE",
+    "s": "Sportiamoci",
+    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFo0UUZmazlUYm5VN1EyTWtFWDFPRVYzbDFIdENheHNPenh6S2hqck05YXl3LTJydFpYMkJPd1ROOXZIWk40YWU4TkIzbGVMOWh5QndiU2RhVFd2OXJVakFseldNQ1dYTmdFck90Q1hmNzA0NUdEbk1ranNTYURpekdR?oc=5"
    }
   ],
   "como": [
    {
     "d": "2026-12-05",
-    "h": "12:00",
-    "t": "Calcio Serie A, c’è Monza-Como LIVE: capitan Pessina “catechizza” i compagni",
-    "s": "Il Cittadino di Monza e Brianza",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQW5FWXBTQjNkZC0tRWZCeEcxUmVHLU1wUlA4MlZmeHBtTDJNOVVySEE5WVl6NmlCZHZsZHVBLW9walZUeTZiM2lNVE82YkNvVFk5ZXRFX3hUU1RNNm5DclpNYlAtQ245emIzUGtuYU9tZEtCeXhZamN6eEhybEp3TmkybHBjc0NoNk9zWVB0dFJFMVA4elkyb0JUaU4wQ3MyYU85NnpnOFl3VTM4cTA5MVFR?oc=5"
+    "h": "20:14",
+    "t": "⚽📣 LIVE Monza-Como, serie A: risultato in diretta streaming 🛑 News Calcio 📆 sabato 5 dicembre 2026",
+    "s": "musicletter",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHlMQjhDT1R0VDlEbV9SZTd4UVFnMGE2MFp1eFdfUm5UWUdUd3pqSUVrS1B6UXA0Wk5iZzJ6NjRlc1lDQzJYLWtBOERyS2VmamxNcmJjYjV0c1ItdWJBNUI2TWJfQ3hQNFR5S2JFTWd1M2NMV1JqSl9DeVBaOGtfR1RqM3NDWktpRUtwQ0xyc0NadzFtM2tBMjFCTi1lQWZTV29hMGpBUDBSTTU2RHJv?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "11:00",
-    "t": "Il calcio di oggi: Monza-Como, Frosinone-Inter e Napoli-Lecce",
-    "s": "Tutto Atalanta",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlJTYkRHbWM3bU1wR2xUVjJkQ1Q2bFg2UTlSTDVlaHBFb2VCeGRzWU52QzNhTmdjeHJGcngtRDFvRlBBZ1E1c19JUGZ4bkVjT28wdjlKaDBueFBVLWdXWEtFeDlZQmFVZVFkTUJTVC01WDJacWJPUjExcmNfM3hFOXhLSzZyaHJHTG5QS1l6LXI4UTJMMUhoeTMwdHg?oc=5"
+    "h": "19:34",
+    "t": "Varela e Mangas, colpo Monza: Como sconfitto 2-0",
+    "s": "NapoliPiù",
+    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CRkdtcXlrTk03VUhMa2J6RFBuNzlPY0FNRVFORGdMcHhaSy0tMVBRN2pEUzNLX3NEUkcxcE1FOUZ0MlhnMXNtWkFxVXlubm0yVDctaEdtWXdwXzNfRjNvNk1qdlBFSGpua09kR0ZnQnkzdkh6Z0V3?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "10:14",
-    "t": "Probabile Formazione Monza - Como - 14° Giornata",
-    "s": "La Gazzetta dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TcnlfUE5NNkZLSW1YTzA0c3preVNRQUc0X3hwWURBZlFBYmJZTVV0bkFIb0ZSbk80TE9Gd3hEbUM4b05VUjNRbzl4cjJTSzBhZTNnM3Y4S0xoRTNqUTFBSHQtVDhtSkZLRUxr?oc=5"
+    "h": "18:24",
+    "t": "Calcio: Monza-Como 2-0",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVpKSWtEREZIdUEtOG1OX1RPbmNQanUxeGljSzd4dzJCOTR5NjVoSUVKSEVZcXRDb2JLcjhlajdlZ0cwRUJvTXdEdGk2bWhWNkV1TGxocmttQWoxeExwTzhGTWFwLW8zc3RuYm84S01CazVpVGYtUWs1MTlWSm1Yb2dTMmFGTjRpNGZRYWRPWkQwd2tLUjU3UFBfcF9USmtWUGdJZzVPUlAyQldZaFdTZGFLdk5WVnNpNVlsSnh30gG-AUFVX3lxTE5BWkpJa0RERkh1QS04bU5fVE9uY1BqdTF4aWNLN3h3MkI5NHk2NWhJRUpIRVlxdENvYktyOGVqN2VnRzBFQm9Nd0R0aTZtaFY2RXVMbGhya21BajF4THBPOEZNYXAtbzNzdG5ibzhLTUJrNWlUZi1RazUxOVZKbVhvZ1MyYUZONGk0ZlFhZE9aRDB3a0tSNTdQUF9wX1RKa1ZQZ0lnNU9SUDJCV1loV1NkYUt2TlZWc2k1WWxKeHc?oc=5"
    },
    {
     "d": "2026-12-05",
-    "h": "09:44",
-    "t": "Dove vedere Monza-Como in tv? Dazn o Sky, orario",
-    "s": "Corriere dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYXVlR2djNDRVa2ZjR0dxZWwzcVFqVVVtRXZ1aG5LVldmaUQ2U3h4NWpIVl9zZWlicUZKMWpFZUJtYUhSUmxkSlpLQ1h5NVRMSjkyT2xtc1AtX3lxU1lrVmo1MVZQWWJOVEdZQTBpOE9CMkVXa1ZyVGlzX2daSXB1Uk9mMDdhdFBRRkFpeGdxZEFxUkhfNWdjZF9wUWdPblktRl9mNUZmbHJSWXJDMmNnUkU2bUExZ0JXNGlaT3pR0gHAAUFVX3lxTE5INTdVVEEtZkMtUWJVdlk1ZHdOUTBnWmZ1eE9USG5ueFBOdmlrYURiYTVva1RkWllESzdQQW1jdlZ2OHlRTjhnWHc0Z1NYQ3g4bno0bnBENUU1T3kxeGZNSElGa19rZ2lJWXNzd0lTcU11Yk9fZGZWdDhHNmhIT3R2d0Nvbk5kUGZOQm90Q3lFbmpNZXdFeWdidDZVR3dGUHpwem5XcHF0OTVEZWlqSlVPaGZJT1RlR2NVRmd0ZXZacA?oc=5"
+    "h": "17:51",
+    "t": "Monza-Como 2-0, Fabregas: \"Oggi ho perso io, mi prendo la responsabilità. Loro sono stati molto più affamati di noi\"",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRnVHMTVJRE1QTUdXWnRaQXg2aEk2M1BRWURrSkhUVE8wb1czcUFoWGNseFRxV1VSbTBJOEluNU5BanZTcmtqQ1ZvOGtkdzZ2WkJNMTFUbHVPRGJ3ZTczRmZucFMxdVlGM21jNnZ0OE13azRqZ3hJMXYtc3VscFlPN1Y2LXN1U2VxU3pTb3EtdnRZM2NHbUxPN2VLVlV6VE9HS1V1c2Z6UGtCeklDNzlFY0Vla01EMUJoTGJaSzJYcWdydm5sUnQzR00wc3ZrazZITzhLUFZSTEc0T2VSeEgzUTNoU2p2X2U2WW94R0JRN2tuQUhmTzdNWlFGYVNmQW9fSDZBWlhzTWJQVjJlZGlENElsWQ?oc=5"
    },
    {
-    "d": "2026-12-04",
-    "h": "21:30",
-    "t": "Juric: \"Il Como gioca calcio europeo. Di un altro livello con Inter e Roma\"",
-    "s": "FC Inter 1908",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzFRNVJITXdZeDROVnFZMHN2Rk1GNDBVNE9Xb3AtSndod0RhMm9scHFDeGZvdldMNFM0TGlBc0sxNGxlREFjWWEyVnZGekpuOV81dU0zOXh5SXBFUThFNWdJaUI3WjhSWnQwcHBfRk1SbTFxSGRtemQzckZJTXhOcXNocEF3cDFnblZyWHpzeVUyakxN0gGaAUFVX3lxTFBQTmkwdFp5cFZkTDk0eVBiSDRubFNxMEZMMUcwQ0k2NGJmcEg2alNiaEtobnY0UENJRFhsM2VKeGVMWmNSYlpVYmtPc2thV2F1Vnl2UGRTT3dUSzJmNXZFYlFfTDRQV1k1ejZoWHl6TXBYMTAwNkh3V25pWnZXaW84cktXUVdpa1JIdHlGUU1Xd2VTOW15c05pbUE?oc=5"
+    "d": "2026-12-05",
+    "h": "17:40",
+    "t": "Il Como cade anche in campionato: 2-0 nel derby contro il Monza, ancora a segno Varela",
+    "s": "Calcio Napoli 1926",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0ktUUV1ajVZalc3cUZMZFlrUlA1LXh4Q0VQdTJLWlplOFRqZV9jdHpCb0IyWDJFMnp2UGNxdU5Fb0RoOVh4NDRoX0FHXzRkejhSWTJiUjk2ckY0OVM4TktGRkNzSDhkQlZJZDVKWGRKTXlld3RRd01NR1dlVDQ5N2dIZW42YTRUMFZVUTBlTmZ0eUcyOTBjcmxFQVJDanJxWGc3bk9QV1h0SWp3T01F0gG0AUFVX3lxTE5pYmQzX3I2N25aSmM4NFVHUlRvZF9GeXE3SG00WnlJOEdXZG5HbU5IOGtQclFnUHNTcnVJZFpxS1JpUGp5bGloMi1qLUczRWQwcWk1ME9NZDliLUJlWXBBSUd6bElqUHVRN2tSTEliMHNjOG5vNGtMdE5pTEpCczljcnRxSEJPTV9IWUNoWkFDRzdRWnN6ZElXSUY4cDMyTkVSVmhYY1djcVRPdF94TGpGM216Yg?oc=5"
    },
    {
-    "d": "2026-12-04",
-    "h": "18:30",
-    "t": "Monza-Como, probabili formazioni e dove vederla",
-    "s": "www.calciocomo.it",
-    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSEVEcURWWTQ5bnV0MEZSNXg0aElFRER6RWpPVTZmUEZzdFpiaXJ4T2c5cjNYUmpZbGd0cVhuRnk2ZDU1WVFZc1o3T1ByYUxKQm9KM093N3NBZnJ1b2dOVXlEZDVnbmtKczFuYW9xbkF3OXYtWUN3b2Z0bXo3QQ?oc=5"
+    "d": "2026-12-05",
+    "h": "17:13",
+    "t": "Serie A, Monza-Como 2-0: Varela e Mangas firmano il successo dei brianzoli",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNakkzNVphZnRZRVJVVDhlQ1ZkelVDSUFadnFPTm1HdktURERxd25UUVZfVEYyNjZRWFlkSDB6bFk3YTF6M2RSOHl3SGlzTVVVVGpXWEhlTFdscmZLQ3ZWenRIQnhYeE9NOWRiZVlheWJpUWU3YnhRVVRPLTJPUDNVRThJUHYxQjZEVy1QZmFjVXk5TUxRU3g4TUVZNG5XTENNSVl1QXFhVVdZQ01ONERZRlJoN2FHaThGbG5PcnBCQmFLNUxQVkthZjlEeTBVOHFjcjU0TnZMbGJXTWhHX04xZTNB0gF4QVVfeXFMTUxyQm84bDdrUkowNHhyTWJESnpTc2pFd3JvN1ptWWtKOVhTTnEtRmVnWUxPcERhVk56cU5WdGRvSWNNZVVTVzY2ZElfUXJmNmRYMmwwdldpS09wR2JmWWJfN2RGYXZTWmpiYkVrRzdULUttOWJwSGQz?oc=5"
    },
    {
-    "d": "2026-12-04",
-    "h": "18:29",
-    "t": "Juric, all. Monza: \"Como, Inter e Roma giocano un calcio di altro livello\"",
-    "s": "FC Inter News",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNay1lWDMxMDVFcXdMNHZNQWxtMVJsQWRTU1NMS3VrNjB3M3hJWkdmOVAzRURTTHdLWGJKTExZXzdXeUZTSGRCWnJBVzYtV0Q1WkxMb253MTBqV255QW9wODg5cTB5dmI0UE41LWlLejhKVFJtNnNfNXRJTDVoRWJLcFR5Z19mU1h6bGlzdm1ZazlLOEhxRTdzeEFUMA?oc=5"
+    "d": "2026-12-05",
+    "h": "17:10",
+    "t": "Monza-Como 1907 2-0 | Match Report Serie A Enilive",
+    "s": "Como 1907",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ucGhTQ2NWb3lTdC1oSmV2eDh5RU9XRGVTMmtMeUxrQlJUT21LbzN1c04xQ0FVbVlhb2ItVFIwcFRIQ0JCYTBzdmhiMXZodlNhaHJqME9HWTEyeGdUS2h1Tng2aHM1VEs3am4wczE3Y2N4NWxPRHRnXzdqNmZsNHM?oc=5"
    },
    {
-    "d": "2026-12-04",
-    "h": "18:20",
-    "t": "Fabregas: «Oggi è normale che il Como vinca anche se non è normale»",
-    "s": "Calcio News 24",
-    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmJYRGJsZ1Vsc3ZTa0s2VXBNQ1E5WmQybGtHUm53Q09aTW95ZS1waGZPY0RwSUVIdGRIYzloWVNNSXZNVWFsUWRaekVWQnBObkZEZzdweGxPbXFicVBQaDY4enVYZVhpQU4yYUlkSG1Cb2JBSE4tSzRoMVdVRTQxVkxPb1V6bXl6eFNzaGNoUEhUdXJuUXhvUA?oc=5"
+    "d": "2026-12-05",
+    "h": "17:09",
+    "t": "Il solito Varela e Mangas, colpo del Monza con il Como",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSWhOZFVEMm92QXktVG40YmR0bjV3V2tSbWFKU3R3VTBFTWxmcmhzX1hkSXVTV0Y2X0Z5VXFhU1o5NXp1VnE4bUU3ZWVkMG5iRU9DSFNkU1Y3N2tmeDJuSHB2TzNyRVF3S2wyelE3d3h1UGpCTmdLT2E2OVo5ZkVIZUJERG5FUXdPZWdaY3ZFeG5XMzRqaFlJbjFnbUd2SkxXbk5ucFk1bmFuZUhxN1BSMUxNLXRJRldaZlZ0N2d5c1lNRE05Rjk0ckhXSFJJZlFEbHgxcFVXUFRnbXVNYkl5RDA3Zi1nZG_SAewBQVVfeXFMT25KSFN3aHJBdG1IZ3NjQlJmSXRPMmpFdklOSERWTXp0Uy04TGcyblh6dC03a0U5alFKNFBfWDFXMFdUZ0pzUmZfMnpXQzZxWlRIc0U5R3lKWFg0MU9PNDZVYkpnR29kSFp5a1ppT2R6LWd0cTdVZWNYR3UxMVRQeDZHZ2xFU280SFNKQ09sbVBQSVRENk9JbFJMNEVhbFdzMW5QTjNibGcxTVhsY2dtZldEQm5sRjU2N2VyX2tNX0VxMnotSzJWd0RSbTVycHloNzNSelc0LXBYUTI2TGFCbDhQUWNJZER5TnY5Qzk?oc=5"
    }
   ]
  },
@@ -694,12 +695,6 @@
    "team": "milan",
    "match": "Milan – Udinese",
    "time": ""
-  },
-  {
-   "date": "2026-12-05",
-   "team": "como",
-   "match": "Monza – Como",
-   "time": "15:00"
   },
   {
    "date": "2026-12-12",
@@ -857,11 +852,6 @@
    "X": 25,
    "2": 22
   },
-  "2026-12-05|Monza – Como": {
-   "1": 14,
-   "X": 21,
-   "2": 65
-  },
   "2026-12-06|Milan – Parma": {
    "1": 76,
    "X": 15,
@@ -885,39 +875,39 @@
  },
  "lineups": {
   "como": {
-   "match": "Como – Cremonese",
-   "date": "2026-12-02",
-   "comp": "Coppa Italia · ottavi",
+   "match": "Monza – Como",
+   "date": "2026-12-05",
+   "comp": "Serie A calcio · 14ª giornata",
    "formation": "4-2-3-1",
-   "score": "0-2",
+   "score": "2-0",
    "lines": [
     [
      {
-      "n": "R. Sánchez",
-      "j": "97",
+      "n": "J. Butez",
+      "j": "1",
       "out": false
      }
     ],
     [
      {
-      "n": "Kaiki",
-      "j": "16",
+      "n": "Á. Valle",
+      "j": "3",
+      "out": true
+     },
+     {
+      "n": "T. Chalobah",
+      "j": "99",
       "out": false
      },
      {
-      "n": "M. Kempf",
-      "j": "2",
+      "n": "J. Ramón",
+      "j": "4",
       "out": false
      },
      {
-      "n": "A. Dossena",
-      "j": "13",
-      "out": false
-     },
-     {
-      "n": "I. Smolcic",
-      "j": "28",
-      "out": false
+      "n": "Y. Couto",
+      "j": "27",
+      "out": true
      }
     ],
     [
@@ -927,8 +917,8 @@
       "out": true
      },
      {
-      "n": "A. Lahdo",
-      "j": "15",
+      "n": "M. Perrone",
+      "j": "5",
       "out": true
      }
     ],
@@ -939,62 +929,62 @@
       "out": true
      },
      {
-      "n": "M. Liberali",
-      "j": "30",
+      "n": "N. Paz",
+      "j": "10",
       "out": false
      },
      {
-      "n": "J. Addai",
-      "j": "42",
-      "out": true
+      "n": "L. Da Cunha",
+      "j": "7",
+      "out": false
      }
     ],
     [
      {
-      "n": "A. Diao",
-      "j": "11",
-      "out": true
+      "n": "T. Douvikas",
+      "j": "9",
+      "out": false
      }
     ]
    ],
    "subs": [
     {
-     "n": "L. Da Cunha",
-     "j": "7",
+     "n": "I. Smolcic",
+     "j": "28",
      "out": false
     },
     {
-     "n": "T. Douvikas",
-     "j": "9",
+     "n": "M. Baturina",
+     "j": "20",
      "out": false
     },
     {
-     "n": "N. Paz",
-     "j": "10",
+     "n": "Kaiki",
+     "j": "16",
      "out": false
     },
     {
-     "n": "J. Ramón",
-     "j": "4",
+     "n": "A. Diao",
+     "j": "11",
      "out": false
     },
     {
-     "n": "M. Perrone",
-     "j": "5",
+     "n": "J. Addai",
+     "j": "42",
      "out": false
     }
    ],
    "goals": [
     {
-     "n": "Fellipe Jack",
-     "min": "70'",
+     "n": "Gustavo Varela",
+     "min": "29'",
      "mine": false,
      "og": false,
      "pen": false
     },
     {
-     "n": "Tommaso Berti",
-     "min": "88'",
+     "n": "Ricardo Mangas",
+     "min": "56'",
      "mine": false,
      "og": false,
      "pen": false
@@ -1112,9 +1102,9 @@
    ]
   }
  },
- "updated": "2026-12-05T11:45:29+00:00",
+ "updated": "2026-12-05T19:32:42+00:00",
  "log": [
-  "non finita Monza – Como STATUS_SCHEDULED",
+  "risultato Monza – Como 2-0",
   "classifica milan 4 30",
   "classifica como 5 29",
   "classifica milan_eu 20 6",
@@ -1127,11 +1117,11 @@
   "stampa cantu 8",
   "stampa como 8",
   "calendario milan 25 partite future",
-  "calendario como 25 partite future",
+  "calendario como 24 partite future",
   "ERR logo cantu HTTP Error 403: Forbidden",
   "loghi ['cantu', 'como', 'milan']",
-  "formazione como Como – Cremonese 4-2-3-1",
+  "formazione como Monza – Como 4-2-3-1",
   "formazione milan Cagliari – Milan 3-4-2-1",
-  "quote 6"
+  "quote 5"
  ]
 }
