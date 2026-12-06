@@ -21,13 +21,14 @@
   "2026-11-29|como": "3-0",
   "2026-11-30|milan": "0-1",
   "2026-12-02|como": "0-2",
-  "2026-12-05|como": "2-0"
+  "2026-12-05|como": "2-0",
+  "2026-12-06|milan": "1-0"
  },
  "standings": {
   "milan": {
    "pos": 4,
-   "pts": 30,
-   "g": 13,
+   "pts": 33,
+   "g": 14,
    "up": {
     "n": "Inter",
     "pos": 3,
@@ -46,7 +47,7 @@
    "up": {
     "n": "Milan",
     "pos": 4,
-    "pts": 30
+    "pts": 33
    },
    "dn": {
     "n": "Frosinone",
@@ -325,6 +326,11 @@
   "milan": [
    {
     "d": "2026-12-06",
+    "t": "AC Milan-Parma 1-0, Serie A Enilive 2026/2027: la cronaca | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/serie-a/2026-12-06/magia-di-jashari-milan-parma-1-0"
+   },
+   {
+    "d": "2026-12-06",
     "t": "AC Milan-Parma, Serie A Enilive 2026/2027: statistiche, classifica, arbitro e squalificati | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/serie-a/2026-12-06/milan-parma-match-preview"
    },
@@ -332,28 +338,23 @@
     "d": "2026-12-04",
     "t": "Fabio Pandolfi, rinnovo di contratto con l'AC Milan: il comunicato ufficiale | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/media/2026-12-04/comunicato-ufficiale-fabio-pandolfi"
-   },
-   {
-    "d": "2026-12-04",
-    "t": "Emirates MVP di novembre 2026: Adrien Rabiot | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-04/emirates-mvp-di-novembre-adrien-rabiot"
    }
   ],
   "cantu": [
    {
     "d": "2026-12-06",
+    "t": "Smith DOPO Cantù-Varese: “Sconfitta dura da digerire”",
+    "u": "https://pallacanestrocantu.com/smith-dopo-cantu-varese-sconfitta-dura-da-digerire/"
+   },
+   {
+    "d": "2026-12-06",
+    "t": "Coach Brotto DOPO Cantù-Varese: “I ragazzi hanno giocato con grande Energia”",
+    "u": "https://pallacanestrocantu.com/coach-brotto-dopo-cantu-varese-i-ragazzi-hanno-giocato-con-grande-energia/"
+   },
+   {
+    "d": "2026-12-06",
     "t": "A desio passa Varese",
     "u": "https://pallacanestrocantu.com/a-desio-passa-varese/"
-   },
-   {
-    "d": "2026-12-05",
-    "t": "Gli ex di Cantù-Varese",
-    "u": "https://pallacanestrocantu.com/gli-ex-di-cantu-varese/"
-   },
-   {
-    "d": "2026-12-05",
-    "t": "Il Sant’Elia conquista il girone b del Canturnament",
-    "u": "https://pallacanestrocantu.com/il-santelia-conquista-il-girone-b-del-canturnament/"
    }
   ],
   "como": [
@@ -372,127 +373,141 @@
  "press": {
   "milan": [
    {
-    "d": "2026-12-06",
-    "h": "17:57",
-    "t": "Milan-Parma: probabili formazioni aggiornate, orario e dove vedere in tv e streaming la Serie A",
-    "s": "Tuttosport",
-    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeklUOXFBLVdoRDNzMTFVb1l3MnFnUW05clVBQTFVMVJISnFWMW9Tc2kxMEJlb1pvWEktRVRLOVozci1kVG1PclluckJtZmNVdFE0VllTMnBtVUxIcmhNWU9jUXo5MUFmUU5MTFRaaW1JTzQtSHNOWUZIMVBsSW83MndoWjhTWVdRVHNWRkFITFlyWTdQcEk0MWdCOGw4XzdRd2tidXdmR0ktcGRLY3YybHZPQlRaYzdNZllCbU9fcFhaaWRiQi1ZS3RGMF9pYnRscDlzSi1oMEx6N1ptN2pKTWhvZkU?oc=5"
-   },
-   {
-    "d": "2026-12-06",
-    "h": "16:45",
-    "t": "Milan Parma in tv e streaming: dove vedere la partita",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0RNcXFza0Y4RERmQnVHN3ZfVzFPTWJkNlFoelV5cG9XMHNocGNQWEZMZExBWmF0WEtUMWRtZkRvWlp0RkhLUEJYN3VZSnhfZWgwZFluWlpTMU1qLUJVQ2lwNUtfQW5QWWVrT0FjYS1EWUY5WC0wS1dEc1NHclRxSGZEb1BDZ0puNllF?oc=5"
-   },
-   {
-    "d": "2026-12-06",
-    "h": "15:11",
-    "t": "⚽ LIVE Milan-Parma, serie A: diretta TV streaming 🛑 Calcio Notizie 📆 domenica 6 dicembre 2026",
+    "d": "2026-12-07",
+    "h": "00:07",
+    "t": "⚽ LIVE Milan-Parma, serie A: diretta TV streaming 🛑 Calcio oggi 📆 lunedì 7 dicembre 2026",
     "s": "musicletter",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSFpIdTVveVpUTndfYkFZcVdKdldKeVVhTFBWSGRPMFRTckFCNmk0ZW1YSUgtUkhzRVZiS1NycVRXQkFUOGlRY1NnR2NjaEctNkQxbHQxSGxVYm8zdE01UU9ubDhfUEZrY1hpa2ZWa3AwV2pXT1dHRkVFaE5jc2trek9uQmdTMDFmRlg5d0ZSa256VFRIaExQaVBXSmlaRmNvN3p2M3hXTQ?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXhPMmpibzRSRVliSU1tRE80NWQxS2FvLWJ3LTlrVUgzOEc1eHRNMzdNVGxwUXhjTEc0a0piWGJCb1NpR0hOMFdUQzB3UDgyaDFoQVM3aEctZDRVanlQLU9GS216MjBTOTVsZHFwSlRWSl9ZUjgwX3ZvVnJMaDRBeVg3N3BIVlhhcFY3VW83ODZObHAxUzR1czFmRFg1aS10YnF3?oc=5"
+   },
+   {
+    "d": "2026-12-07",
+    "h": "00:02",
+    "t": "Calcio Serie A – Il Milan vince con una rovesciata di Jashari: successo per 1-0 sul Parma",
+    "s": "Alessandria Oggi",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUUJwdXBvZDRieEd6WHBleVFfWWFST2N5RDlKX1pwaXBQXzVSTDdqcUwzbW1YMGJHWG9yZHlyUkRITkxLUW1pczRCTWZEYkNvdFk3WTg1MUU1bjNJQ2pwVUc4dFdOaDZTcE1zZnZCa0hpWjhQajhjMTZCWXUza3JwcG1NNDZmcXhtWmtIX3p3N0x0N0JUVFQ4dER6TTFXOWN0THJzQWU1NmFUalZoRTJjaEpnWmNZNmprNEtJM1NDeUlKSjJqMi1uaWhiSDk3dTBXZUE?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "14:25",
-    "t": "Milan-Parma, le ultime: Amorim recupera Bartesaghi, Modric e Pavlovic ma perde Gila",
+    "h": "23:55",
+    "t": "Milan-Parma 1-0: gli highlights",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkoyV2szcTJWYktLeW05eXQyZDNEaUNqYjJqQnp3RHBtTmxEZWNuNnlFTHF3dnJxY0x2TWtGdEpIa0VkM01BOVRLdWtZb3BUWDRVOWdicy1LdU0xeFNwdk5aTUNIb2FReEYwUmpUVlRpVzJzZkRLaV8wYmZvanE5dHExR2dnTWZ2dWZEVXhPemlLOEJ5Zmg0YjYwbUE1dDdza01MbThpZVrSAXZBVV95cUxPWmVtRkVQSW5VZEM4aERYWnZlcUZoLW1rd1FER1RmYjI3N2VabnA5anZDNElNZzBBMld5Qmg5R1hOUW1FRUFoWnNSOXhsaFVtZHdtYXhzZHh1ZlhCY3hpM3oxbURLTnpubWpQSWtWTHJmbXBYSmln?oc=5"
+   },
+   {
+    "d": "2026-12-06",
+    "h": "23:39",
+    "t": "Milan, Parma battuto e vetta a -3: Jashari uomo copertina",
+    "s": "Sportitalia",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmRzTU9xRlZmV016OV9LUElNMU82RDR1b0xUR1Izc2Q0S2JxTlkxaW1hazd4c0M0MFhySGZYSUNJM2JINUo0aEJZU1lWUkxBUHRrZDVWNGFOVDFuclZJbmJzM2RsU3JoQUQtMktNTlpjcllfaVphVW9HSjE1aVNiQUpGS0J1R1EtWTJHNjhyNFlEOWY1TzNvWA?oc=5"
+   },
+   {
+    "d": "2026-12-06",
+    "h": "23:33",
+    "t": "Serie A. Milan-Parma 1-0, la sintesi della partita",
+    "s": "RaiNews",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT2t2TGs1LWYwcXlSOWN4MkU5a0pEeVNFRmhLX2tFVmd0SUdmV2VnYnBMeENEQzU0LWFKOFNoemVmWTBMNUE0c0tXTTZqaDE1YWdwcDhiQXU2QzJXd0Uyb1FXczNuRXFDcUozYmlkVWxLV2tpVXNtNzhwWEw0WFpfWWVSX1h5UG5uUThWelJlUFIydlZwNnRXYkxmQ2FURjFORnlYbDZhMDh3VFJzNG5sU3hjQTFUZjQ2WDY5LXRkZVlBRFJpQ1d5SzVGdk4xUnZhc3R5cDR4a0tCWjhEeGlqQk9xMlMzMTVFVTh5N014b1d1Q3V1M0M3ajNR0gH_AUFVX3lxTFA1UzliZzl2b0tSdlQtX1JURGotLUkyb0FZOWdWQXZpWmw2dVlpdDdsWktoenRNVkNoR1hId3R4aVlWRm0tYjR3VmFzWXJoNjB6NzBCcXRCQzJmaHJQcndqdWdqQjB5cmdGYmdZUXhZbV9HM0FFZUgyejgwX2otNUZpaEh6TW92b0ZtUm1penA0YTFTSnZUUTlMTjFObmdfNHloQzBsMnA2WnAwUElTSlFVNktYX1RFV2Z6OUlvTHNrUEJuZ1lFb1dySGw2SWtCdWJFTHpZbFRDOG9LMy12UkEyZUZuTnNoNTlGTmItRlUxVFFCMzU1VnRuRVBkNTd5Yw?oc=5"
+   },
+   {
+    "d": "2026-12-06",
+    "h": "22:58",
+    "t": "Milan-Parma 1-0: Jashari show, una rovesciata da secondo posto",
     "s": "QS Quotidiano Sportivo",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVBnOXEzMG1xV3BKYkpKMkdvZnVRY1NsOGF3RkRMV3RLRGpiY3RQeHBtUmFwZjRBdldQUFVFdHB1VEdIbnRuU2tRc0dMRm4yTEYxUlF6VTFsbHJnQm5EMVRhcFBmX0V1enNWMWFhNlZhMkJZR2VxaFdyTW5rNndtMWxuczVVRmhNeTRLYzV3eXVBaWstV1ZfT2p0dnQxSFR0ZWxqNGp2S1FnVklNMEktQVNMcW9naXh6Z0Y1Vk1qZ2p1dlBqMlRUNVd3aw?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajk3X0s2X2tfZlEwOG5GTkNodmdPT1pkLU1rRVlpZmZsMUFFdnNMY2FhdlIzMmlvaHRTcjU1SnBYT2VtdEQ4dUNIaFNPWnJWOG5uRWpDRzNnRmg5ellNX3lkUDR4NTc0M1QxWm44LXkzSTlMZWlJeXNxYldkT1VzUnV3aFFPbDViUkd2aDJJTlNSTUp6SnVxUE1RSVdfS0NmMnNBcU1GSzd4em03YTZjTQ?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "13:36",
-    "t": "Notizie Milan - Parma: Serie A - Calcio",
-    "s": "www.eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2h1Y2RkYnNicWFyOVhiZVNpZHR2MmdjSjQ2Y1BiV2RrcGo4akdoX2ZfbkxWZ0pFcDBjVzBteTlRclpWVmF0dDZ5VDVXWmFYal90cUhuTTg5OVV5Sllwd1VFQUlCWWg1WHVxM3BnRmMyR2N3eTlTbTJXYWIyTXdTZlNoeXY5RkdPLTFnY1kzdHpNUXc?oc=5"
+    "h": "22:58",
+    "t": "Jashari in rovesciata manda il Parma ko, Milan secondo a -3 dalla Lazio",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVUg4X0xBamF5a1Rjc2hwQ2JZYVFYM0hhZkFMOVZPa3NQSmxFX3gyZ3dxSWtKbWZLZXZET3hUbWJ3VzV2Wk5hSWJlelgtaHc3eGZzU2hHSzZXR1E0alhQd2J6OTNMNHE2VjRQZ1hrRE5weE5BZnpDbTAzUV9ZU0ZWd2MwVl9NMXhmelRwM0ZjNW9aQWx2ZTF4YUk2ZWtfaHdBZ3J2eE1CZ0oyUzl5R1hrMndMVUgzOVBjbVNRVVJrSnpOR2ZpT0xCYTdvVDYwT2hfVFNzNGpLZXF2MXJiN0lLajA2R3l3UWpoVjRrVGRDMXBGTTItdWJ1UTEyNU7SAYICQVVfeXFMTkJJODVyUWZJa1VBbkQtMGJTYXM2eXM1UnA2NU5kZjI5bzBUNC1JY1VyZDZfTld4V3g1RUdLbl9kbFRNQk5qTGtsTl9xMWVPNEpWRHh3TkNadFpWQnkwcDhBQk1hbDhJeDhkSkVIbVZBaXpUTjU4QVFudThucm5zWUFwYUpXQUNmbkpOQnlvYU5mbTBzNWxnLWNwV3JzMVp1WGZxdnVMa2xUYldDYXYwVmtucXgyWWttNnh5Q1pISUx0SlB2ZmcyQTF2cHlSWFdoMF9CYlFuMmUyTEVvRi1QSXdrRzNCTElGMGlNcTVBWFR3UnZnOXJDT0kteTlmY3RRZ1ln?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "12:00",
-    "t": "Milan, Rivera su Paolo Maldini: \"Lo hanno mandato via perchè non capiscono di calcio\"",
-    "s": "Radio Rossonera",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeEVYTy11SnJpRVk2bjNGS1ppNDNqRGxtZXVrYURiR1I0c01uSU9SZ3hKUjlLczFkb1NmUHdidlhtRVZ4UkNqMXdrWmxtZU9DM25MTmtMR3g0dUpPcHlqcFhuTlVxQXZDQXN1Z0RyS0Z4TzFuYUFBTzU5N1c2TnFHTVFWc3hPQ1haUEtVOE5uaWdRdHQ4a09TZmQ1Ml9aeXA1LWpyR1dUN25KdWJSb284MnhMM0F0ckhWenhxQW1NWXZyTlVGMXhQUQ?oc=5"
-   },
-   {
-    "d": "2026-12-06",
-    "h": "11:34",
-    "t": "Moreira, 4 gol e 4 assist in 9 gare di Serie A: al Milan è subito \"Theao\"",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zOUYydUJNdzg4Qmgxd2tPbnJUYzJoRjNmZG1pR2FVU2NmWlhtemtGUHJfN212bjZVTHhWUlY2YjQ4cjlQRXZmSUlGd1hIa1U?oc=5"
-   },
-   {
-    "d": "2026-12-06",
-    "h": "11:10",
-    "t": "PROBABILE FORMAZIONE - Verso Milan-Parma: out Gila, pure Pavlovic che va in panchina. Gioca Modric",
-    "s": "Milan News",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeE1ORHdtSFZ3eEZQX2ktOFRheENaNFB1VWxGQU03Y3VhbTQwWXV3emJwbTIwRmNMLXloYWN6Sm10UkUzaUxvbnRkNTQ1Sm5HVTVKNm1PZ3FPQnIxV1ppMFVXX3pjcEdxM2RIM0ZlX0VkMTZiOWFrOXJnV1N0VG96RzBQTWlUckJlbVdrRlFSa3ljMm5FMng5MGZTSFFyVVhnWkJkd1JDZER2UFBYaHlYUWk0dkpuYlZUQUE?oc=5"
+    "h": "22:52",
+    "t": "VIDEO. Milan-Parma 1-0: gol e highlights",
+    "s": "Sky Sport",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdE00MzFmMDNGelVSR3ZmRWtmc3NzMUV4S0drVnBPRnNhSEFsbVBkcWpjXzRlZFpBWjc0N1lXekdKdUxPY0FzVVR2X3k1QTg2dzlfWm5vbkdzSHY2LUxlNUNkRldFeS1Hb0J3SDRVaGowNUR3eWJfUTFBcmxoaVo3SzZraFl1elRWRk9mbWNTaEM?oc=5"
    }
   ],
   "cantu": [
    {
     "d": "2026-12-06",
-    "h": "18:29",
+    "h": "23:11",
+    "t": "Basket Serie A, Udine e Varese vincono i derby. Napoli torna prima e Cantù rimane a secco",
+    "s": "QS Quotidiano Sportivo",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3FDTm5PVUNJTlpUWDlNN3F5dXFVOGxDQWdBaXhhZXBjT3FIcWZnUUd0Wm1SenY2b2lMTXNzLWJydDg5N2ZGaDlmaFpoeGhiSEFrRDJqQjFfOXVleEtydXpQYmc0NENCVmxNekhPNS1TRFlfb3E2Ym9jeU1renVtd0tpbDZlVWFET1JtdVpwTHVzbWNzZ0tMbkI4ZGVnNTc1N0tRTFBDX20tR1BLanN5Q1AzXzZ3M2FqZUxPTUpad1VLZGRrSzVEcVVPMUg?oc=5"
+   },
+   {
+    "d": "2026-12-06",
+    "h": "21:58",
+    "t": "Basket: Varese lascia ancora a secco Cantù e rimane con Milano e Maxima Roma. Napoli vola sulle ali di Spissu",
+    "s": "OA Sport",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdklyeWpHeEdMNEM2LWtHdGhCQ19od0VET084dzJrekd2cEVSU0ljRWxvLTRTZjlMT1pFWXFwQy04bEpTYUhNQ3pzbVE0OHgzY2lRMGM3QVU2THNZRDFRT19BclJjS3k4blFpam5scEVndWJGX1MtZmJBSU9QZkVIR1JkcllfVklHS3hmNGpvMUphMWxkcVMycVo2STZCMHpEM0RrWHVBbVhqclVFeUY4VzNHNk9yYnNEcXk1Y1B1eHo5Z21WdlZHa2kzTXB6Z1NXRzZqRTk0S0ZIY2vSAdsBQVVfeXFMTXZJcnlqR3hHTDRDNi1rR3RoQkNfaHdFRE9POHcya3pHdnBFUlNJY0Vsby00U2Y5TE9aRVlxcEMtOGxKU2FITUN6c21RNDh4M2NpUTBjN0FVNkxzWUQxUU9fQXJSY0t5OG5RaWpubHBFZ3ViRl9TLWZiQUlPUGZFSEdSZHJZX1ZJR0t4ZjRqbzFKYTFsZHFTMnFaNkk2QjB6RDNEa1h1QW1YanJVRXlGOFczRzZPcmJzRHF5NWNQdXh6OWdtVnZWR2tpM01wemdTV0c2akU5NEtGSGNr?oc=5"
+   },
+   {
+    "d": "2026-12-06",
+    "h": "21:26",
     "t": "Basket: Varese soffre ma vince il derby con Cantù 86-91",
     "s": "Rete55",
     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQemJ0MTF3T3EwMnNLR0lnMkFRR1R4ZUNhUzE1TlZKNWM4Y1k3S3UxZ1N2TUNCTXdUaHR0ZVZQT2llT1VLejBMR3MxUk5HbTgwUHh5WUwyN3MzM3JSQVR2Y1NzY3lOMVNkOTMwNjdIZEMxNVJSYjNQa2xBeVBBdnhwY2xYY2xtaG8yRWxycWJrUExIMnhUeXhaUUNZaw?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "17:58",
-    "t": "Cantù sprofonda anche nel derby con Varese. Decima sconfitta di fila",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkJKaTJzUmpmMzNISG9wT2Z6NUQ5R2dpaVU5dXhvZHNxVFJLaUdwSGx4OFFPSkFVVjFmeEo2QW1YQkJGSWp6Z3h3VklxVklDSXV3TUZrd2RQaXd4QWtlUTBqODdDRDlyUmVRMDU1YXRFQXdvM1B3T0RYUF94b2VuU3MtbDlVdks1WWJYWFJOb2d5U1Y5XzFTSGtyTWNXRVVwbFY3a2J3aFBQckdoYjJqTjk0S3JWdmU3dzlXSXh3?oc=5"
+    "h": "20:23",
+    "t": "La Openjobmetis incenerisce nel finale l’energia di Cantù. Le pagelle",
+    "s": "Backdoorpodcast.com",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcEd5dTh4Nno2RDFrSzV5Rmk2RVZmcEh2NlJVclE0cFhUT3FCYThteFlmUnNhbmd4cHhHR2MtakppSkIzYmU3eEVmWURTOGVISTVMVklwUEotR0IyTjZlbXltM1FaY2VoTlFIeDZFRWVGZmZtc01LU3VCdXNPV1RwNlFPVXBaZFNuUXJ3dEZPRXN1SmFJUUlCdld2Y1o?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "17:58",
-    "t": "La Pallacanestro Varese vince il derby sul campo della Pallacanestro Cantù",
-    "s": "basketmarche.it",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTV83WWNON1pWcExSTTA2ZFhzazRFUFhNM0hKVTk3ZTJwMU5VUHRVWGhmakZ1Y2VBMGlzU2QxRHlIci1KRmdrM3I3MkR2dnhJZDlmNzM2ZmdudzZSamlNcUFNdHpDNjBPYWdDTVlPM1YyLVNyU2g0UWZjbXlfM2xtaUQtb1lVTUtTbElPOE1pT25OWXUyVEtSRElXYTh5Wm1UcEVQNnljN3I5bkVKamxfRXJiOUFEVzEydmxWOFRSUQ?oc=5"
+    "h": "20:14",
+    "t": "Cantù, Brotto dopo il ko nel derby: «Avevamo così tanta voglia di vincere. Ringrazio il pubblico»",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnFRdm9wY1RIb0ZndVNPVC1XRlpVeklUN1Z6cnhZTUlOYzZoSkhDV29qSy1NeGMzMEpEbXRMNVpidW15b2w5enhDbFdkX1I3ekZqaFRjZWdBN3VEUXZGTnRtZTJKS1NxbFhweGJET2Y4MWM4S21jbklZeld5NE5SV21zMXFRYjk3LXFVcEIteURPTnRac3c4M0ZSNVMxNjVOT09PcFNmWnBNdnc1cjhYdldCYVdvTjJ4eTJOeS12NjNhWmQ3Q183Qm4tcnloS21JUGZoQWh3eWw?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "16:27",
-    "t": "Cantù ricorda commossa Sam",
-    "s": "Sportal.it",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQU9FN2ZtRXpyNGJEOE9oeTFmRUt6LXJDTFhZZURULUw1dzk0MUpNRWZ6akxkcWdWSGVCbWd1ZmFvSVY0M0t2c3JPOTJZV2N4Z3lVRllzeWNjYVBrYTNla3ZBOFVvSlQtMW1FRkUtc04zb0VTT2J6Q3BCTmZlckVuX0xR?oc=5"
+    "h": "20:09",
+    "t": "Pallacanestro Serie A – Vittoria di Varese su Cantù: derby lombardo ai varesini",
+    "s": "Alessandria Oggi",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUTkzWVRIUHRxWDlpdFRQWG1IbTVCTEhJczc4MEVtNnFkVzNXVTlpT1k3QV9tckd1VlkxSFNpd2xCT3NRRm8yeVR5T2NUcTdrRGtJeWFOSW9iRUNSNFRWaDd6V2lHZFdURnhPR2syeVFDWUFHWnJzVDVUcU5DLURKVDVoRk1HUmltVFhya0VNVnNDS1J5cEo4ekdTQjlKYlRpTDBMNDJ3MzZoczZBUVA2SkMtekxtcmhXWEJDd291Vy1zWTdH?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "16:25",
-    "t": "LBA Round 10: Pallacanestro Cantù-Openjobmetis Varese (52-45 dopo 20′)",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTGUzRTI4NTA3OHc5aXdHbWZ1N2FYQUpaQVIzQ2YzQnQxbF84anhKQkZyUWNxbDZZS2l2YW11aXpwNFpKWW04M0IwYTdyMFdGNWxWSmg0TkZsMlF5U1JzRVN5UElpTG1qMkdXZjZwcWhKUVVuMlFNSENseXVzSlpOc3ozMUxIbGpGZ0E?oc=5"
+    "h": "19:26",
+    "t": "Cantù subisce la decima sconfitta, Nikolic regala la vittoria a Varese",
+    "s": "NBAPassion",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFFwbm5pY1BHOVNjbHFUQzlzcmtreE9LeDkteFRQTkpOODNHaW1zYjJXM0VtWDZCVmJXWjRoYlBHSWxMTnRuc1lJV2RaMVVHZmtvQ081djBhdHpwa2pQR0VNY2ZoR19IZTZvNWlwRTRkWlZlRFliZWRFWFFCdm9uckY1d0J5OGRDWnU2VDBrbnFSeGhQZjhheVZ1WlE5QklXcksyRVlIWTFiTDdIMDVUOU9mekNrc2prZVE?oc=5"
    },
    {
     "d": "2026-12-06",
-    "h": "15:00",
-    "t": "Cantù - Varese Lega Basket Serie A",
-    "s": "la Repubblica",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb1kxSm5uaEJ0dzY1R0wtMVEwM196V2UxM1NTRW56RDhublBRbXRuSk5XZm5SNjEyemsxUktXQ05uSHBOYU5KU3RfZ0MwNXVaSFlpVWxlOUdfSy1Ia0RNZ1I2bUc2eEgyOUYwYWI2QnBQZlJOZXVJZ081cW8xU2lpenkzWDdKY0hMeHdJU1U5WG9IczhCN3p5NUVXTW9iblZ2cFpwY1ZQQzVCdzQ?oc=5"
-   },
-   {
-    "d": "2026-12-06",
-    "h": "14:57",
-    "t": "Cantù-Varese di Serie A basket: il risultato in diretta live",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbXN1LXEtUFFoblEwT3pOMndzZmNpbXZHVDlRVy1FcVZ2TVVsc0Z6Y3FIZ29mcDgyWHRQOFQ4TlJkTDk0c0U1VlpxN05NLTk2dm1XMFAyZmdqQXZNdllJLW5sczJuTkVJRHByTERIbkNXY2JiYjRZVlBDcy1Hd0s4OWUteFNtQnM?oc=5"
-   },
-   {
-    "d": "2026-12-06",
-    "h": "13:00",
-    "t": "Pallacanestro Cantù-Pallacanestro Varese: dove vedere la partita in tv e streaming | LBA Serie A 2026/27",
-    "s": "Vu Nere Bologna",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQnFmc1JMbS0yRlc1cWFCT0RuWDYtd1dfU0MyYkxKMXdFZTc3RDMtLTV1SG9NaTVIZkNvQkh0alZrLVBsMEkwbjhRaUMwU2dGR3daX0NLSVoxT2VWR3RIUW5HRy03RkpKMURXelRWWTdJakxZWENSM3ZZdGhEZi14SnFsZkQxMGtCYjhlNHBUc01WODE2aDJSM1pFdldMNU5MUE1YOUtSV0ZPVkhfemlGRU1kTEtjRTloc0RhZ0Q4LXlkYTdZMDlTb2NNRGdwemMxOEljOF9BdEN3eWR6c2JUdXFhdk5FekVQQkE?oc=5"
+    "h": "19:26",
+    "t": "Video - Acqua S.Bernardo Cantù - Openjobmetis Varese | Highlights Serie A SisalClub 2026/27",
+    "s": "Lega Basket",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1Fnd0pScFFHT3hlM2lveUlMX3lCVzRFTUxRdVhxYW1HZTU5dmdIaWRnVmlwM2pUdUlNYUdZQTVXa2w0anB4ZWh1XzBIRlB4UjBOWEc2anB6U2xBVGp2YnJMTVYxRmZERVkyMDNvdnA4NlUyY1FBZmRxdERUcE5OQXA4QXd3bkM4bFlnRFNlWURHZExIMkIzbTExeTk0TF9XWEJ0cDA3dFgzeWV2ZE5UNmtNUUdMVjJCb1ZPRGxDSlE?oc=5"
    }
   ],
   "como": [
+   {
+    "d": "2026-12-06",
+    "h": "19:33",
+    "t": "Lombardia - Giovanissimi Provinciali U15 Como C G10 - Virtus Calcio Cermenate vs Rovellasca 1910...",
+    "s": "Tuttocampo",
+    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvZGRVX0l3NXJ3cTZWVjNYazJKaFBpQ2Z2b0RMN3A5ZVRMY0tBWk01cXNkMUtXajB1d1JDUzFBZFpYbHJwSHExWjFEWFVtcGtuM0hHY0JJci1aV1FjeFE?oc=5"
+   },
    {
     "d": "2026-12-06",
     "h": "12:38",
     "t": "Monza-Como 2-0 – La moviola di Calcio Como: Mazzoni promosso all’esordio in Serie A",
     "s": "www.calciocomo.it",
     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeUpzNlBPSWNqSGttbkJEN1NwZkNZa25tUjVOdG9nSUNuSUoyRzVXVm9pNUJBaFpiLTNGUndTSHdUVnVlQmdEdk1MTXZhYndDQTZrQ1pwVUtfWWMyZVQ1MzlKTXZIbVlNNlc4NXZzQVQ1LXFKdy12Vl9UOEtYakJUSXg3Q0ZaZ1ZJZ29SVFg3SnpiV3g5ZFByNzVpeU1tSm5ZZUNLdG9LSGhEdw?oc=5"
+   },
+   {
+    "d": "2026-12-05",
+    "h": "23:05",
+    "t": "Scheda Andratese - Terza Categoria Como - Girone A Lombardia",
+    "s": "Tuttocampo",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUVfZ3hBOXNmdVBpUXlCUEVnSElhMEZPSEc0blJQSUxkVG5xUmcySW1peHljcUNmcGM5eDhiZmJuVnRhWW1nZkZfQjJiWnFFY2JTY3hDR2NhSFdEdlBPNy11QVgwSWdOY0JOUlRKTmpsZGpLT1lSR2otOEdLTXdiaVZKX0ROLXJmQ3FWcmd4SElXWktuNUhsdUZNdw?oc=5"
    },
    {
     "d": "2026-12-05",
@@ -503,10 +518,10 @@
    },
    {
     "d": "2026-12-05",
-    "h": "19:36",
-    "t": "Monza-Como 2-0, Varela e Mangas firmano il derby: Juric sale a 13, Fabregas resta a 29",
-    "s": "Lifestyleblog.it",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0k3QXAzQTlTZ21MNE5VT1hEMm1NZzk1NlpDSDdpYm1WT0NXUWlTMVZoQUxWR2kwU0w5ZEo2X2tXWm1UVmY5LTdkVU8ybnZiY3dxb29KQkZxMVM0TElRV0NsQ2FoLW0yTGVZbEtVcDNuYk9IQ2k2eDhvcVpTTkxQRWM2Tl95WFYwMnQyWQ?oc=5"
+    "h": "23:03",
+    "t": "Scheda Casnatese - Terza Categoria Como - Girone A Lombardia",
+    "s": "Tuttocampo",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0puUk5nc3hsa2JncGNHSXZSaGFnSWpjLWpxZjYwZU40MUZxZnFuRG14bWZUMEFLYm92TkhYVWlPZGlZWVk5ZkY2Ti1jM1dMQ3hSRHZaVkxMZWlkc3Z3ZGV4RjhUN3BVWkVoR1FZSTRES2dpQ2xiaHMxNkQ2bGpONWtjY2RFUDJlSDBpcVRvZXFxVjVyZVIyNV9jUQ?oc=5"
    },
    {
     "d": "2026-12-05",
@@ -528,30 +543,10 @@
     "t": "Juric in estasi dopo la vittoria sul Como: \"Siamo stati perfetti. Varela? Ama migliorarsi e ce lo godiamo\"",
     "s": "DerbyDerbyDerby",
     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYklNVHBpZEgzbU1HQkJpMW9SX2pNOFRJMUVNS2RiRG56N2tRU21DMmdaY3Q1SkdtTnZlRzk1TVhjemtfMEcxVkNuTks4N2JLZ3BhZDlaRk1aT29jWG1yb2JaU3VZUEtrX2Y0TERLTVpleDA4VEc1YnNJMVNEaXNPNjlMWXZycExlNUZvc01ZS1V1R1V6dlZKMlJyR0J1QnVuMXI2UWQ2TVk2ekg5ek56TkMweUJSU0JQWjVfS2trWVdQa2VwQ1o0a0FhaEVNS1ZyMTlBLVM5TTNHb3RvdVJyRDJ3ONIB6AFBVV95cUxONnkxakNVUTZVTlAwOS1vWmpKdFlJYUVFM21aZGlhemo4X2J3OXVObnRMcWdlOGctR0J5UUU3dEtzYTRLMmJJYUswLTNMVlJFOVc5WUZIb2swWGtucEtPdF9xd2NJdzB2WXNfd3VoRUdUSGh5UGtlYXQ3SmN6d3NKS2tYRnlLWS1kYzhrcDU5Z0EyX3lzZ1BKSjdlYldNWVZzci10MnhsQVlqVVdueVZ0TGtKN2sweFhRVWpyOVFienRyUkZUTVpOa0RZZlRyaG45enhoSWdiUUNNNmozWGJtYWlWdEItTnlH?oc=5"
-   },
-   {
-    "d": "2026-12-05",
-    "h": "17:51",
-    "t": "Monza-Como 2-0, Fabregas: \"Oggi ho perso io, mi prendo la responsabilità. Loro sono stati molto più affamati di noi\"",
-    "s": "Eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRnVHMTVJRE1QTUdXWnRaQXg2aEk2M1BRWURrSkhUVE8wb1czcUFoWGNseFRxV1VSbTBJOEluNU5BanZTcmtqQ1ZvOGtkdzZ2WkJNMTFUbHVPRGJ3ZTczRmZucFMxdVlGM21jNnZ0OE13azRqZ3hJMXYtc3VscFlPN1Y2LXN1U2VxU3pTb3EtdnRZM2NHbUxPN2VLVlV6VE9HS1V1c2Z6UGtCeklDNzlFY0Vla01EMUJoTGJaSzJYcWdydm5sUnQzR00wc3ZrazZITzhLUFZSTEc0T2VSeEgzUTNoU2p2X2U2WW94R0JRN2tuQUhmTzdNWlFGYVNmQW9fSDZBWlhzTWJQVjJlZGlENElsWQ?oc=5"
-   },
-   {
-    "d": "2026-12-05",
-    "h": "17:42",
-    "t": "Como, Fabregas: 'Sconfitta solo mia, partita persa nel primo tempo'",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc3B2eXlYcjh5cE5wU2JoSWdqMWVDVTQyUFlUS2lTeGpKem51Qi1BZjlKcG1yVjVSdHlRSVQ1djFwRWVQVjBZc2FWemU1cFJWN2w0cFhySzlKRWNwWVFha0xuNmtVdU5sRDUtRWFiajZrd0VhZi1wY3ZJbGpmalZvUHFVX3ZGMmlkbXVMbEh2UllybTh0NVNDYnAtRTRsMWh1SEczTkNqazRHb1NnZUM4QXdrLVpfR0VOSVNXLVhfOVZOUC1iUHctaHowMWlKSTdWQWJGTU1hQ2x3bkVKMVM5dGF2c2VEMjc2QnJjcVYtR3U5RkHSAfgBQVVfeXFMT2xyUlRZR3AtblRhZ00wMFViOXRocG1UTFFlNFkzUzNaOEFTeVVabWRQaTd2RFc4b00yV3VSdWNPTUlOTi1HdWFfVmRlZ1gzTTBDcDBJbXIweFpBVkdHaVdLN3VLVy1ONFJZN1Fub3g0SGVIVVVZT1MxYlJqbGFsb1pBcjA3Um9rMlpzYmszTHEwZC1IVVhKM1M3RTQ5TzlBamhsNTRIU3NqVVc1NUJOSUhVQTFxSUljRmdaNVo0ZmJhNnJaT1VQQWdPMjVET0cxRHQzal9McE5wUkpGc0w1V3J6eDltalRCeVhoVGxuaGF3UURIeFZ3dnQ?oc=5"
    }
   ]
  },
  "fixtures": [
-  {
-   "date": "2026-12-06",
-   "team": "milan",
-   "match": "Milan – Parma",
-   "time": "20:45"
-  },
   {
    "date": "2026-12-13",
    "team": "milan",
@@ -852,11 +847,6 @@
    "X": 25,
    "2": 22
   },
-  "2026-12-06|Milan – Parma": {
-   "1": 73,
-   "X": 17,
-   "2": 10
-  },
   "2026-12-09|Betis – Como": {
    "1": 36,
    "X": 25,
@@ -992,11 +982,11 @@
    ]
   },
   "milan": {
-   "match": "Cagliari – Milan",
-   "date": "2026-11-30",
-   "comp": "Serie A calcio · 13ª giornata",
+   "match": "Milan – Parma",
+   "date": "2026-12-06",
+   "comp": "Serie A calcio · 14ª giornata",
    "formation": "3-4-2-1",
-   "score": "0-1",
+   "score": "1-0",
    "lines": [
     [
      {
@@ -1009,7 +999,7 @@
      {
       "n": "S. Diawara",
       "j": "13",
-      "out": true
+      "out": false
      },
      {
       "n": "K. De Winter",
@@ -1017,43 +1007,43 @@
       "out": false
      },
      {
-      "n": "M. Gila",
-      "j": "34",
+      "n": "F. Tomori",
+      "j": "23",
       "out": true
      }
     ],
     [
      {
-      "n": "D. Moreira",
-      "j": "22",
-      "out": false
-     },
-     {
-      "n": "A. Jashari",
-      "j": "30",
-      "out": false
+      "n": "D. Bartesaghi",
+      "j": "33",
+      "out": true
      },
      {
       "n": "Y. Musah",
       "j": "80",
+      "out": true
+     },
+     {
+      "n": "L. Modric",
+      "j": "14",
       "out": false
      },
      {
-      "n": "O. Hutchinson",
-      "j": "20",
-      "out": true
+      "n": "D. Moreira",
+      "j": "22",
+      "out": false
      }
     ],
     [
      {
       "n": "G. Ramos",
       "j": "9",
-      "out": true
+      "out": false
      },
      {
       "n": "A. Rabiot",
       "j": "12",
-      "out": false
+      "out": true
      }
     ],
     [
@@ -1066,35 +1056,35 @@
    ],
    "subs": [
     {
+     "n": "S. Pavlovic",
+     "j": "31",
+     "out": false
+    },
+    {
+     "n": "F. Camarda",
+     "j": "73",
+     "out": false
+    },
+    {
      "n": "A. Cissè",
      "j": "70",
      "out": false
     },
     {
-     "n": "F. Tomori",
-     "j": "23",
+     "n": "O. Hutchinson",
+     "j": "20",
      "out": false
     },
     {
-     "n": "C. Comotto",
-     "j": "28",
-     "out": false
-    },
-    {
-     "n": "F. Terracciano",
-     "j": "42",
-     "out": false
-    },
-    {
-     "n": "P. Estupiñán",
-     "j": "2",
+     "n": "A. Jashari",
+     "j": "30",
      "out": false
     }
    ],
    "goals": [
     {
-     "n": "Adrien Rabiot",
-     "min": "8'",
+     "n": "Ardon Jashari",
+     "min": "83'",
      "mine": true,
      "og": false,
      "pen": false
@@ -1102,10 +1092,10 @@
    ]
   }
  },
- "updated": "2026-12-06T17:30:08+00:00",
+ "updated": "2026-12-06T23:35:01+00:00",
  "log": [
-  "non finita Milan – Parma STATUS_SCHEDULED",
-  "classifica milan 4 30",
+  "risultato Milan – Parma 1-0",
+  "classifica milan 4 33",
   "classifica como 5 29",
   "classifica milan_eu 20 6",
   "classifica como_eu 3 12",
@@ -1116,12 +1106,12 @@
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
-  "calendario milan 25 partite future",
+  "calendario milan 24 partite future",
   "calendario como 24 partite future",
   "ERR logo cantu HTTP Error 403: Forbidden",
   "loghi ['cantu', 'como', 'milan']",
   "formazione como Monza – Como 4-2-3-1",
-  "formazione milan Cagliari – Milan 3-4-2-1",
-  "quote 5"
+  "formazione milan Milan – Parma 3-4-2-1",
+  "quote 4"
  ]
 }

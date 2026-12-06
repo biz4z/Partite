@@ -514,15 +514,10 @@ UID:0fa2c2f60d983948@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261206T204500
 DURATION:PT2H
-SUMMARY:⚽ Milan – Parma
-DESCRIPTION:Serie A calcio · 14ª giornata\nTV: DAZN\nhttps://biz4z.githu
- b.io/Partite/
+SUMMARY:⚽ Milan – Parma 1-0
+DESCRIPTION:Serie A calcio · 14ª giornata\nTV: DAZN\nRisultato: 1-0\nhtt
+ ps://biz4z.github.io/Partite/
 LOCATION:DAZN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Milan – Parma tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:18c17eb78fef297d@biz4z.github.io
