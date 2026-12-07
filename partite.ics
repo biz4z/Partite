@@ -499,15 +499,10 @@ UID:4dd8b3d604ef9f5f@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261206T160000
 DURATION:PT2H
-SUMMARY:🏀 Cantù – Varese (derby)
-DESCRIPTION:Serie A basket (LBA) · 10ª giornata\nTV: LBA TV\nhttps://biz
- 4z.github.io/Partite/
+SUMMARY:🏀 Cantù – Varese (derby) 86-91
+DESCRIPTION:Serie A basket (LBA) · 10ª giornata\nTV: LBA TV\nRisultato: 
+ 86-91\nhttps://biz4z.github.io/Partite/
 LOCATION:LBA TV
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cantù – Varese (derby) tra 30 minuti · LBA TV
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0fa2c2f60d983948@biz4z.github.io
