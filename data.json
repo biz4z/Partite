@@ -71,17 +71,17 @@
    }
   },
   "como_eu": {
-   "pos": 3,
+   "pos": 4,
    "pts": 12,
    "g": 5,
    "up": {
     "n": "Paris Saint-Germain",
-    "pos": 2,
-    "pts": 13
+    "pos": 3,
+    "pts": 14
    },
    "dn": {
-    "n": "Barcelona",
-    "pos": 4,
+    "n": "Liverpool",
+    "pos": 5,
     "pts": 12
    }
   },
@@ -369,24 +369,31 @@
   "milan": [
    {
     "d": "2026-12-08",
+    "h": "19:03",
+    "t": "Sheva-Juve alll'austriaco Weinberger, al tedesco Siebert Milan-Sunderland",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWmhfYXo5S1RFd3NXdGVnZHJKdTNkNDZDVzBOY25Rdi1KY1NZODVucmloZWRYc3Nmc25oZFoxdUt1YmRVd1RrRFlHTXhnQVVONGZ6aFd1dDFIZEpUaWtDMTFzX09lX0s5UVVYdjV4UE1EMmtjUjJPeDQtb1BBOE4xbnFPQmRKN0tOcURLdFJXQ1dDbFhBWXVDdzBjVW5fRllSX1hkcW5kQnF2WUhFby1DLXl6RHYtY0FXbnAxOHpra180ZXJJZmlDam81SE1qeG9BV3NleHhCT1NZYlk2dlhscWlDbld1RVhjY0Q5ZmtqU0h5cTgzUGkzWEpwRmwyY3PSAYQCQVVfeXFMTlNXNjN2dmw5REE3dm5xZHFYcmhvSjc4TVp0dE1Zd21Dc3JyV2NkQUlVV3dMLTdKRF9Zb0QtNVlHbmF2QkZUMk1hWlBmeEk0bjFKY3ZOLTZfYzdLQlN4ZmRJTVBZd2hvOHotS2lSQXZ3a0RMUGxRRXNreEtDLUdvLUZHWlVEakdmUGJCT1lUR1pzeW1wUC1IVllLTW1ENEhxRmVMOHRHRjZTY0xnRThUa0hNbHVZMDZ6bEdRblN4emVmQUo0YXpOV1hXV1gxSDBiZjZHSU11dXUtLWh1MVJ4bEJkc3JOVVpWaThsOWpLR1d2blVBNUhXNHNwRFNLam5mRGJ0RGg?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "17:28",
+    "t": "Milan-Parma, BordoCam DAZN: Ancelotti, gol di Jashari, rosso a Fabbian e infortunio Rabiot | DAZN News Italia",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeC1CdHBOVlRkQjJZTDBacnN6cmN3cFVEMGZaRW1TUXJ3N2lIVEZwSWN5ZWpZdjdVT2tfY3h6ci1waDZ4S2JPbE4ydU5YVzFwbTRGMkVrdXRidnZtQnBPZnBJRXA1UW5rc0FXaFQyV0dFb25VSjd6cm4wTVotUjFVcnpPUGRhYldSY1NQTHdaUUFwMkJ2ZEVaRGhiSEw3TzJvbjRremZETE0zRXVBYTNuU29xOC1RQ0FwZWdlSWhENEYwMDZGOUdfS1pTYVZkZGY5Zk1XY0VB?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "16:55",
+    "t": "Sunderland, che invasione! 12.000 tifosi per il Milan e per vendicare un vecchio coro",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOS3JZNk05THJqTFBpMG1jRWlXczdlZVktTGVCdFh5eHZlQW1xM29sVUFFNm5NaVhFN3lKYjFRUGpYUDZjbXkzMGtqei1wbU5Vb20wYjRBS2RKaW1Qand6SW1zUWdzTlZINTZ3dFhPVG95T2ZxRUx6aGV2N2lKZXB5TUt6YkVBRm1rZi1LRzhXeVo2WEJxQm5HaWxhV2tHdFFkTndwdnR1Y05TY05yVDEyRjVKSVpWM2F3R0dqd012Vm43eHNBdDZvS0lLRFk5bDEyNGtwQUFORi1Da1hCQUZDUXhtcU12NlNUR0M5TUVQZG1GcTRMU3o4Q1p3MFRfeXRCZjllXzBQQS0yUk90aW9DNEhaTnREZkRxYUF6ZVhmM3pLZw?oc=5"
+   },
+   {
+    "d": "2026-12-08",
     "h": "15:24",
     "t": "I sette incontri di Luka Modrić con Milan e Croazia: tutti i numeri",
     "s": "Sofascore",
     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3Rvak1YRGJVclFGTFZ3cG1LS0VLZmtXelVRVWk3Mjg4VFJQbXB3OFllM2s2eDMyZ1M3RDVsQk1rM3dLbk1IMGkzdU92Z1ZOMkVET20xMGVzcGpRV3pGdmhyVjByTk1SMnlEZzQ1bW0wMTg4a1oyVm5peERpUzhLVWpha3o2T1FDeEhXajNEVTJHclAtOWVUYWZyc0tVMkZacnc?oc=5"
-   },
-   {
-    "d": "2026-12-08",
-    "h": "12:25",
-    "t": "Albertini e i meriti di Amorim: \"Il suo Milan ha un dna internazionale: non specula,ma gioca un calcio offensivo e propositivo\"",
-    "s": "Milan News",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZFY3T2RoNW9DY213ckdzSTQ5UDB4UUdMXzIzekhqNV9SMjhaTmpSelRGQ0lEcVN0WjVDcmlGQzVFalNZYWtEQjJ5b241aTlFUDhSRjhpSUJnbUFqN0lBbHVqLXl6aFdqX1RpMlhlVzI1cVQxX3AzODB5dVlfTUptUkFneWlvY2psSkVTb0txU1hlNFZHQnNLZkhpc09QMmlfWVExN2tZbWUtN0htbTZ3Z0hvVEZfTDdWZXVnVUJTRUdxc3BLMnBaVENid251OXdweVE?oc=5"
-   },
-   {
-    "d": "2026-12-08",
-    "h": "11:25",
-    "t": "Aït-Nouri al Milan: cifre e condizioni per gennaio",
-    "s": "SetteCalcio",
-    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlpJLTU1Ty1hSzZUaHJBUDZkRGJTcTdGY3ctTTJvbmJzX3NlV1V3dWVQZHdlRV9ldnpRdXl0eE0tLUNwYk5aTzRucWcxUzIzVmFBQzhvMDhRekxHQk11ZEVBUTFPX3R5cXpPaDd1VHI4QU80OHJSMHNuaUpmX0J3czFyVWJwYXRwZ0VlM3JuQktBOVJTZXNF?oc=5"
    },
    {
     "d": "2026-12-08",
@@ -403,28 +410,28 @@
     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nWjZoYmtPRVJQMTVkblN4MG1sOVRVSl9WRWtRcnJEb1ltWHhvNzl0dklvM0ZuMGF1SzlSYTNJS1dJYWJWVGgzUnp6ZnVnbG8?oc=5"
    },
    {
-    "d": "2026-12-07",
-    "h": "17:00",
-    "t": "Pazzini: l'infortunio di Rabiot è un duro colpo per il Milan",
+    "d": "2026-12-08",
+    "h": "00:47",
+    "t": "Trevisani: «Il Milan spenderà tanti soldi a gennaio». E sulla classifica: «Son dolori per le altre»",
     "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WZEprMmR2NTVqQTJyaDlTT240Ti1iUW1kM1U0UjhlZzVUeGxKS082VVVGVHlQejFVTXhuaTVDb3E4aTl2dkdMcG5sUy11WFRKNXBDZ3h0bw?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUQk5yZ0p5MGt6RGdiNVgtYWl3M3RTM21vUmw0Sy1QQUlCUC1uZUVFR19GaWp1R3RFWlZwbEVoS05QM21BTVh0WGRQUjdPU3c?oc=5"
    },
    {
     "d": "2026-12-07",
-    "h": "16:05",
-    "t": "Jashari in rovesciata decide Milan-Parma: quinta vittoria di fila e Diavolo a -3 dalla Lazio",
+    "h": "22:47",
+    "t": "Trevisani su Gonçalo Ramos: «Il Milan non è costruito per dargli la palla»",
     "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03WFRTOVh0azEtVXlrYk1iWElua3BUcHlHb1hhaWVMMzM0ZTI4TmVueWhvcFk5aUZpanJDTl9jYlVpZGVHTndQYXZvU25MM0U?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "14:56",
-    "t": "Milan, c'è lesione per Rabiot: arrivederci al 2027, rientro dopo la sosta",
-    "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd2RSWG5FVFFldmd6R2NIdk1JRlFzMnQwZ0tDVHFwVXZaU0VpS1NHeXVGN0ZidjIzbGlfWldleE4zTmUwVk54SE5PemNHQlFyTGhubi1UY0pOemR1QUk2VWxhZzJROXJZYkVFSmV3YWZKM096VXFqMmprRTNIdW4wM3pyTzBIN01URTRpNmRpYlV5cU1INU9yX19VVWE4UWlVZmFaUjZ6bFFBSVlvZnB3TDJJd2xzcmFRYU5NYmRLNWlBb2k3aTk0OGxfbzRBQ2p5N09FMThqY1JTa0JXREx6Q1lOc2tEVDZoM3ZESWJxdGpKSkRpYWRwZnMzajRtUHlN0gF4QVVfeXFMTktRUVBpd0l2ZHU3VVJTYl9WOWNPUWF4VUNBVkRZYWYzWGszbjFlNktDbC1XSHZfUmtrRmE0S2N2NkRUVzBvWHc3ZjFxQVp4TFg1ZEw5TXVQdWRjYWQ1QTV4a3FYMWdVV0VhMVpKU0xwc3c5V1diNzJu?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQWEF1Y0lrZjY1aktrRDdhLV9TQXl1bUdDVUV5YTVaRzh0VWU5U3BxdWhHdUpJbFd0WXFoZS1UY1hZNncwTzgxNVp6N1lzeTQ?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-08",
+    "h": "17:35",
+    "t": "LBA 2026/2027-Acqua S.Bernardo Cantù - Openjobmetis Varese su Sky Sport Arena",
+    "s": "Quotidiano Nazionale",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGdzQ2RPcnRlTWcwbWZxOVk5V2plUVFSUnBBc1hVd2lzQ2tVaEJQNTZyQVY3ZkpVSVFuTU43NW43RklvanVXb3RMd1R0dDJicUlWVFpVZkwta2IyNnQ3Rll0SlJNTDFMeWVFMFRFV2lRaG9LYUFRSUhKR1dlUllkQ0RibGhqZVNDS0ZJMEdUSUc1NERhV0dKRUZ1SWowRzJ4dG1Ib05QZkQ3cXEzRW9pTGxBXy03Rm9Wa1FXc214Zw?oc=5"
+   },
    {
     "d": "2026-12-08",
     "h": "12:34",
@@ -461,83 +468,76 @@
     "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdV9yMV8xN0dRbUp5bVAxYmN0S3Yzd0NBZ1kxMFBrckhSUU5ZR3lBSTIxQzdDQWdNcGdJeWQyaHRKWjB6NWhlWlBqYmhoRThWMlhUSHlGTFVTajNCNGdnTTYtRHB2X0VjczhjWk1fVlpaZXVfVC1FNnZxV2xQeHIzNWphYkVWeldRWl95alNHOWpTTEhZc2h1czVVX2tRMEcwM3Z4TjRRYUxXTmpHeHpHZGxUQklGY3VfLXpienJRNVUwZFR6d1FwcF9SbnBnSFNzYUQ3YkEtVWdjREpYOHp2WkExQlhIaTNQS1p6V05ud3dCRGRCaXRGSEI2X3o4UkYwM1lFYWpKLVVxQW5ON3BYZTlub1paUF9V?oc=5"
    },
    {
+    "d": "2026-12-08",
+    "h": "01:44",
+    "t": "Video - Giornata 10 | Acqua S.Bernardo Cantù - Openjobmetis Varese",
+    "s": "Lega Basket Serie A",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnpRZXVNWFhfYnVjb0d1bDQ0UEdGNlFUTnhUMURoa0hQOFNVbWIxeHNYUVVHYkNoaHFyMnNsRURHMmplUkoyQmJtYmxQc1ZSSDdlajRzSm04elhVSnBteFByWHFGVXc2WlJrQW94UzdYQ2VpcUFjdVBkc2Q5VkNvUi1vLXFiSnlVSnQxWFZFU1hfT2liaGZZM29wZzF3c28?oc=5"
+   },
+   {
     "d": "2026-12-07",
     "h": "21:27",
     "t": "Cantù e la salvezza: cos’ha detto il derby, cosa dicono i numeri",
     "s": "Backdoorpodcast.com",
     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZk4yTENXM3ZwOUNUdGczVS1YOHVOTG83SEpUU2FaX2VWSmRlRnc1WXVDLVZFemRFUHo3Q2VrQi1GOWs4SVlUU0xkR3JHbVhHQi00eFZWUWtNTFRjRnFvcm1mb0RWQ0ZCN09QaXFUWUtWb1dpRm9sbEZlM05WUWRoTUxzS2l1Y3AtQjEtWGU3MGZLVXJY?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "17:40",
-    "t": "La Pallacanestro Cantù è messa male",
-    "s": "Il Post",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeUhxaGNRd2h0WDdhTzBweU1nNnpyekRnbURsWG44cXFpRXNpUlp4cDFzaU1MWExNb05XWFI1OUFBdWgwZXBQOEVXVnVXak9CVzQtSEtCRlBIeV9PblhIV3NrSkZRQWpQaWpqSFJFM0dlY25KYkZBVmFuVlVsSV8tTkZjNFBYQ0NQbEowOXFuTlBOSG5YVlk5eWNn?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "13:00",
-    "t": "Pallacanestro Cantù, ammenda di 1.333 euro dopo il derby con Varese",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb251dnVkcGFFVks2RHE4WWFlSXg0dkw0WnRVd3RnRmhXYUVDWVp1cWh6NVBqSGxyMWcxd29qZ29RajY1ZGZCdEVkd2FlM25XUDlzWmVWanRxMWRNQ0xHUDBUMmlIVFdNLW5qZjZZbUVVSEhpN0lNRFlFSVoyandERVJBNzBvNjRMYnRURVNyNlJ2bGp5UTJLS0tfa2k?oc=5"
    }
   ],
   "como": [
    {
     "d": "2026-12-08",
-    "h": "09:02",
-    "t": "Domani Real Betis-Como: lettori di Calcio Como votate la vostra formazione titolare",
-    "s": "www.calciocomo.it",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN3dQOEM3cTlyd1dpM1JoYzFob0tXYmk1OXFpMEhhVVdEZEtfSmVlNzVuNXdLaHRXOEpZR242dGtGcHc3Y3NJTnJGdUNkN1pVTzJraGF6T0dPaFJPT1hSN0U4eEItekNJUTRQQ3BMd2tUM2ppUGNWN0FCM09Nbk5ZUWg1b3NfVVViNVdvVXlLOGJvNHRUTzl5Vl94TEswS190TlFxZjR4QThXZEVKNHc?oc=5"
+    "h": "22:40",
+    "t": "Mazzantini esonerata dal Como 1907, via anche la ex viola Panico",
+    "s": "Firenze Viola",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0RZMENkaTU3TFFoTUkybDVIZjBncGs3cVVqb2ZuZENMT0dqYmJxVEIwcFo0S0ZyazNDNmRYVk1ZdkVGRTMtYjlMNmsxZmdDVmJVUHVFTTYzRDFZakpQRXkteC1XRnRCR0xtUHZ2VUpabEJlVWpkNFE2MW9EM2dDaXlDN2RKOC01cUV0b3V1U0RIR1VYSUppeA?oc=5"
    },
    {
-    "d": "2026-12-07",
-    "h": "18:53",
-    "t": "Como 1907 e Acqua San Bernardo, che coppia: dieci anni insieme, dalla Serie D alla Champions League",
-    "s": "ComoZero",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGVsN3cxNUZ3N29oOFZzY1Q2dWI0UzF5ay1Ub18wazZWZURtenNmbUpHUERiSkNjWUZwLXpnSWFWbGZKSUZsMXpEUVk0NF9zOHZ5UlNLd2dVX29Qem5SSHk1NDlRYjIzdzA3QTJ0SExsTDlBbG5WRVZxSmFhdzA2UXc3UjdRTXpkVnZjcEJkTy1KNnBkNUhCb0lTa3lrbDdHcFhYSUFZSEJzdTd4YkxGcHQyMHdHM1ZxV01EOVoyanZ4bUtwMVE?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "18:47",
-    "t": "Como 1907, cambio in panchina: Mazzantini e Panico sollevate dall'incarico",
-    "s": "TUTTOmercatoWEB",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZzBpMnl1VjJVMkZ2SnFrQzJ6cUNpSHozYTVmWjVXZXBPU3RSMU1HaGZWcEFRZVVvVEt2SjJ6Nk1sdVprMkZzSk0ybXh6bmNVUjBJS0lRSERob2FJQ1RlbVFzSVpEUjNhY09XUXFWeUJCalZmX0Z2YVJSTnQ2T1pDZGxuSWVxQ1dRWVRRTHY0ZGtvbGJWQXZtS0dJR043WW5NeUZjd1FxWUU4Z2U3OG9KdFQ0VWpURUE5di1V?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "16:26",
-    "t": "Acqua San Bernardo e Como 1907, una partnership lunga 10 anni:\"E vogliamo proseguire su questa strada...\"",
-    "s": "CiaoComo",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDZ6LWF2bXJxRUhjd1FIZlBnWF9ZN0RKNlhOWmtCZktHNF9FZWI3WjdkcVB6aEhzWFZvTTN5M0NMRmVmemxyVGtONko1MmswOEM3a0huMzhHVUV5aG4zUUpsY1NLaXpZMUJJQThXSzZFak5HUWY3NzNNanFoZzBEaThtU0UtUjlLZzFybjVPY2RaQ2N5bWVNTDRsVnJsUlNPVFJkT1hmYnpNUnF3c1BrUFQ0QkRUWUlLVDZ5NHBvSUQ5a1VMR2lrVmlRWFV3UzB4UjNZYm5rbnE?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "14:40",
-    "t": "Scheda Casnatese - Terza Categoria Como - Girone A Lombardia",
-    "s": "Tuttocampo",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0puUk5nc3hsa2JncGNHSXZSaGFnSWpjLWpxZjYwZU40MUZxZnFuRG14bWZUMEFLYm92TkhYVWlPZGlZWVk5ZkY2Ti1jM1dMQ3hSRHZaVkxMZWlkc3Z3ZGV4RjhUN3BVWkVoR1FZSTRES2dpQ2xiaHMxNkQ2bGpONWtjY2RFUDJlSDBpcVRvZXFxVjVyZVIyNV9jUQ?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "13:41",
-    "t": "Como, altro che piccola: nel 2025-26 conti in rosso di oltre 200 milioni. Il piano di Hartono",
-    "s": "La Gazzetta dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORGpzRFNxMlFyeWZUMU9zaDFZeHp3Y2JUZlhwbkV2UDZlMmI5dVJabUhlaTJOLWp3WWpFbDEzQUxxY2JGNnlRVGxPU3RMXzlJVE9WRkV5NWJ5U1l2N3o3TjBJa2JnbHFhVkh6SVgwd0g1WHZnY2FzUThPM1U3bFd3Mm40R2xmeWE3ZGc3a0VMbll5WGZVWGRoSmtrSUo4NE5ib19IY3luSG9nYWtySWpSNXh4Y2lrOW1lQUF5aVBUM0lvdjhXNlhoTEZtX1M1U3UweDJKYnJ5NnlJbXpaYUHSAeMBQVVfeXFMTUtyWllJNVJvLVRHX3FNWDdiU1BnbS1acGNiNGE5UVJSNnFOZlBsRjhNN0NvYUhid3dzQkJjamQtbjJwaEVwRS1HbVp0U3dIMl8xRnBjQmRfbHUwVnMtNnJlMXVxaHlBbDhnWmRNV01LdDhCdnVSNS1tYmF1OHkzZG40ZnZxLUEzTER0aHp0S0xMNV9DVktvYmpCNk5MdndmeWFXOThZdG80eGRKeGNRVE5qSDdfaEFMa3RuZm9NeUsyaE5sZHlORDdKbGVWZUlocHFxRldaM2l0Sko0TjQySjlpcDg?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "12:50",
-    "t": "Milan, lesione al bicipite femorale per Rabiot: salta Napoli, Sunderland e Como",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aUlNieGkwaGZyeWhKODllTC1NUHpHTGJTTkdWWTZra1JaNmdJSVV1OElpSTlRNTR2cktXc01NdVRQczVBd2FXRmZfYWc4U1k?oc=5"
-   },
-   {
-    "d": "2026-12-07",
-    "h": "11:17",
-    "t": "Champions League: Oliver arbitra Dortmund-Inter, Letexier per Real Betis-Como",
+    "d": "2026-12-08",
+    "h": "20:39",
+    "t": "Champions: Betis-Como DIRETTA e FOTO",
     "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV3huV0VaNlVTSFctdnZrWjkwMDBDcWN6ZEVIOTU3ZmpPR2oxeGw0N2xPNUU4Sm0yWlQ4MThvUURURDVtRDc4N0pNV0hETzBBMXJsVWhuRGRVRTZqSFAtaWlqQWFZVFl5cmFHZ043b3F3c1dwLVNNLThxYmlxd0d6NXRhYlhvR25qSHp2SHZScjh6Rkc3OFFjUjI0N0NWNy11RVgzMW1MMGtXSHFPVUZobkV1Rk1SN2lVV3hORGJqOTNETFJacDl5VnhHQnAzVTY1ZzNJQzQtd2RGRjRUVk5EcE9DTnB6WEplaTRaMnlLOThQVHlPWDhmeDRYQdIBgAJBVV95cUxPWkE1cXhiUHNkbVpUMWdQaGJPVG5ZUFlnOVlLaUdCeUZUMTlwUjlvZUpBQWloLXhTZ1hmeHdsWmxXY0tYZHNIdm9OR09kRGRNM1lEcGpLNHMwaDB6Y05DMWcwNXZScEliU0MwYm16b3UxQWpxOS1VQlVVQjc3ZU1YaWcwa1oweVBsWG9aLUgtT25aOHFRRDctTWRqOWk0LU5XamdCdWZDSnJ0ZVpQWkItMlM5UXNGMlhlR1pUMFV6OE1vU1RoczBlT21QNlVZaHNvRklSZkFibDNkeGVHRVNlNm1qdEV5Zm1yWDdaRFVEUVhGZ0R3U09sT3UzVVhNMjdr?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOazIzM19SMzhIWUlkNWJacmE2Zmc4em51Y2NhbllRcENRZFQ1WFBjd01fV3VfSFhMazhYYU1EdlJQRzVXTmwxNHlRam1PYU1mYjRobUIzM09PaTBUNXZOUm5iU2REbTd5clg4dVYyNk1WVXR1RjZBMjNYRm9EV2pVaml5ck1EVXc2N2d2WVlTT3BoU2MwR0FPem9HcUxHcVdFaEw5SFo0X29NR0lVUVJsaGktSWJGWERuY1Y0ZWE2TjJVZjJIMk05TEo2ajk4QkHSAdQBQVVfeXFMTU5pNC0xMnpkdEc3Rk1XWk5XSFBtS3ZhaWpUWVZNc3RISDI2MXc5YUl2bmVneVlwQmVPMnRsUnRqSEZIZU12bklnOUF1Vll6Mm4wQU53SUcySE9hWjkzcE1qajJBUmo4d3JwNHhvWUo3bzFKbmZfdElGMGRIeUctZWx1T25RaFczUTVHM2FaSGlSQjJaX1MxMHlZeXh6T1R4ZGxWeFpEYUwwbEZSQnhYZzNPRWd1aEs4Q2plVTNTdzFHUHBZaU1kNzlkSnNfVDNuVFRpRXI?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "18:22",
+    "t": "Quando gioca il Como, prossima partita e dove vederla in diretta streaming: al Sinigaglia arriva il Bologna",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0M5YWxkTVU1VHItRDJfdGpTNmVJcWx0VUlwVVRDQ0xUZzZXZ2M3dVl4RTk3YnRtWjJnakV4OGQ5YTJJU0p3Y3NhMGJQNDlpWDVqSktrbnZuM0E3aTFuUjROTnIwd2Z2N3VCSGM4TXkwMVpYNjJQdjFQX09VQ0RWTjFjS1lYRmJqRWltZDM0TTNJekZkOE0wMWF4MFdxRXU2TmNjQmlzUFF0ZHFrTm1NTGtkNk1wdGF4djVHZk1FdVZkVngtWEw0dA?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "17:44",
+    "t": "Calciomercato Como, asse caldo con il Real Madrid! Nel mirino Joan Martinez: chi è il talento classe 2007",
+    "s": "Calcio News 24",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbV9pUGxiblVBRVNibkpSMjlYS0ZTSTlNME1ac0lobWJGRGRnMUtlem1vbmtvd3JkYkhYTU1HbjAtUlpxRklNcGo4VVQwMWZ4TjZGd3FfZlB5ZFcxVUtKaW8zU3NYSmlYTkJfZmkzdDZpQ2xlTnVzWE9oWTgzbmdSekRUWXBGdW9IMzh3NzdxMFJ2ZkUy?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "14:00",
+    "t": "Como-Bologna, confermato il divieto di trasferta: le info sui biglietti",
+    "s": "Calcio Bologna",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3dBREFPMms1VnZEVHBFR1lXVWlhNUFFZUV2V3JudnVEVmV4WHBnYU56WTgyZmxLSzFDa1BDZHpyLUI0SVVQY21XYjBnQWwteXcwMWY5U0xIY3B2TGZsaS0yZ0t6anlHSEgwTnN6M2FMcDZQODJsM3NvSi15WXRJZU9SX08ydnY5dXkxMks2VTFNdU1OR2RKd19DSV8yWHBXMTBRbDNoRm5POFdUNHhR?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "12:35",
+    "t": "Il Betis riceve il Como 1907: Lo Celso e Bellerín out per problemi fisici",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBSXk5QlpkckpPZFlVNnRMU3k4ZUx0VTlHVmJLRUxpMVBMQ1pDbFVkbnNNRU9SX0laWDEzWEEwN2VFZURqWjA5U0NPY1dzSzg?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "12:20",
+    "t": "Cesc Fàbregas e Marc Bartra si ritrovano a Siviglia: il Como sfida il Betis in Champions League",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwODNoT0pwNGkwbWxPME01NmlfVW5OOEVaOEh0bVZwNWgtc3BNcmxOUld2RUVJZHlpWldlTEU1Q0Y4ZWxWVVVKN2ozRW55VFU?oc=5"
+   },
+   {
+    "d": "2026-12-08",
+    "h": "12:20",
+    "t": "Bellerín salta l'allenamento del Betis e non sarà disponibile contro il Como in Champions",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpQ2pidVVsakUyam5oZUUweUg3dFdLZDBTWjFHaTJDTFBDR0E4YjJpYloteGxmY3FxeW0xWmw2OVhRdTdmUTlKbURfZ2dBYXc?oc=5"
    }
   ]
  },
@@ -839,11 +839,11 @@
  "odds": {
   "2026-12-10|Milan – Sunderland": {
    "1": 54,
-   "X": 24,
-   "2": 22
+   "X": 25,
+   "2": 21
   },
   "2026-12-09|Betis – Como": {
-   "1": 37,
+   "1": 38,
    "X": 25,
    "2": 37
   },
@@ -856,6 +856,11 @@
    "1": 41,
    "X": 28,
    "2": 31
+  },
+  "2026-12-19|Milan – Como": {
+   "1": 35,
+   "X": 27,
+   "2": 38
   }
  },
  "lineups": {
@@ -1087,16 +1092,17 @@
    ]
   }
  },
- "updated": "2026-12-08T16:16:02+00:00",
+ "updated": "2026-12-09T01:53:37+00:00",
  "log": [
+  "non finita Betis – Como STATUS_SCHEDULED",
   "classifica milan 4 33",
   "classifica como 5 29",
   "classifica milan_eu 20 6",
-  "classifica como_eu 3 12",
+  "classifica como_eu 4 12",
   "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
   "notizie milan 3",
   "notizie cantu 3",
-  "ERR notizie como HTTP Error 500: Internal Server Error",
+  "notizie como 1",
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
@@ -1106,6 +1112,6 @@
   "loghi ['cantu', 'como', 'milan']",
   "formazione como Monza – Como 4-2-3-1",
   "formazione milan Milan – Parma 3-4-2-1",
-  "quote 4"
+  "quote 5"
  ]
 }
