@@ -229,15 +229,10 @@ UID:18c17eb78fef297d@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261209T184500
 DURATION:PT2H
-SUMMARY:⚽ Betis – Como
+SUMMARY:⚽ Betis – Como 0-0
 DESCRIPTION:UEFA Champions League · fase campionato 6ª giornata\nTV: Sky
-  / NOW\nhttps://biz4z.github.io/Partite/
+  / NOW\nRisultato: 0-0\nhttps://biz4z.github.io/Partite/
 LOCATION:Sky / NOW
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Betis – Como tra 30 minuti · Sky / NOW
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:56a1687444f8a286@biz4z.github.io
