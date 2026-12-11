@@ -23,7 +23,8 @@
   "2026-12-02|como": "0-2",
   "2026-12-05|como": "2-0",
   "2026-12-06|milan": "1-0",
-  "2026-12-09|como": "0-0"
+  "2026-12-09|como": "0-0",
+  "2026-12-10|milan": "3-0"
  },
  "standings": {
   "milan": {
@@ -57,18 +58,18 @@
    }
   },
   "milan_eu": {
-   "pos": 23,
-   "pts": 6,
-   "g": 5,
+   "pos": 14,
+   "pts": 9,
+   "g": 6,
    "up": {
-    "n": "Viktoria Plzen",
-    "pos": 22,
-    "pts": 6
+    "n": "Crystal Palace",
+    "pos": 13,
+    "pts": 9
    },
    "dn": {
-    "n": "OFI Crete",
-    "pos": 24,
-    "pts": 6
+    "n": "Anderlecht",
+    "pos": 15,
+    "pts": 9
    }
   },
   "como_eu": {
@@ -326,22 +327,27 @@
  "news": {
   "milan": [
    {
+    "d": "2026-12-11",
+    "t": "AC Milan-Sunderland 3-0, UEFA Europa League 2026/2027: Francesco Camarda migliore in campo | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-11/camarda-mvp-di-milan-sunderland"
+   },
+   {
+    "d": "2026-12-10",
+    "t": "AC Milan-Sunderland 3-0, UEFA Europa League 2026/2027: la cronaca | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/europa-league/2026-12-10/la-prima-volta-di-camarda-3-0-milan-al-sunderland"
+   },
+   {
     "d": "2026-12-10",
     "t": "AC Milan-Sunderland, UEFA Europa League 2026/2027: statistiche, classifica, arbitro e squalificati | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/europa-league/2026-12-10/milan-sunderland-match-preview"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "AC Milan-Sunderland, UEFA Europa League 2026/2027: la conferenza stampa della vigilia di Rúben Amorim e Omari Hutchinson | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/conferenza-stampa/2026-12-09/amorim-c-e-molto-da-migliorare-ma-siamo-vivi"
-   },
-   {
-    "d": "2026-12-07",
-    "t": "Abdou Samath Seye, primo contratto da professionista con l'AC Milan: il comunicato ufficiale | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/media/2026-12-07/comunicato-ufficiale-abdou-seye"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-11",
+    "t": "Aquadulza e Pallacanestro Cantù ancora insieme",
+    "u": "https://pallacanestrocantu.com/aquadulza-e-pallacanestro-cantu-ancora-insieme/"
+   },
    {
     "d": "2026-12-10",
     "t": "Coach Brotto presenta Verona-Cantù: “Dobbiamo fare dei passi avanti”",
@@ -351,11 +357,6 @@
     "d": "2026-12-09",
     "t": "GLI ex di Verona-Cantù",
     "u": "https://pallacanestrocantu.com/gli-ex-di-verona-cantu/"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "Cantù in trasferta a Verona",
-    "u": "https://pallacanestrocantu.com/cantu-in-trasferta-a-verona/"
    }
   ],
   "como": [
@@ -379,63 +380,98 @@
  "press": {
   "milan": [
    {
-    "d": "2026-12-10",
-    "h": "19:56",
-    "t": "Europa League, Milan-Sunderland: le formazioni ufficiali",
+    "d": "2026-12-11",
+    "h": "11:04",
+    "t": "Calcio Europa League – Il Milan vince 3-0 sul Sunderland: ottavi più vicini",
+    "s": "Alessandria Oggi",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVVrajliUWpXS25oYTJ6LTJKbHVCVVZnZ0lkS2dWbXlOUklReW5tcGFHNEFKMEIyZV9aTnhMZVNpVVgtNWI4cndnRTYxWG8tSzBta21pZHJMRTI3TThvdzJlVE5CeUpoOXBWNEl6YlpNNkE4cjM0aVgxZXljYjh4RFVSb2Jsam9QY3FsTHY3dXBQT180RXVDcHpDbWtiMTc2dmVSdnNYOFNrV0x3NnA2OTlfVnlxTXlCSTlIaVlUVQ?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "08:43",
+    "t": "Ranking Uefa: grazie a Milan, Juventus e Atalanta l’Italia spera in una squadra in più in Champions",
+    "s": "la Repubblica",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFVYZEFBT0dMRGU1MHRJUjhzQjN5VFAzMURwVkhXSzJYZTd0NC1TSlM3eWJWUlNfN0Y1SEgtUmRFNWNZOGhHczNlZUdOZVQ0VEp4RS1Zd0NPSDdIUzFGY29UdVRXSEQyX2ZxVlB5bDVmVVU2aW5tYWhxQzNXM2dlc2Q2U2VoSmNqbmZwRVBwWGtnTGFRU0RTS0dpMUVGWGVSV3NKS2ptM0Y2M0FMX0E?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "08:30",
+    "t": "Europa League, Juventus prima da sola e Milan in rimonta: i conti qualificazione",
     "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkgwYzlQbWQ5cl9FdlpYZ2xsNkdoU0llWG1KamxiUW1EXzI0WlMzX3NjazFaeGxuQVF3RVNrT0pjcnpzb3VxUTllZGZCMHhKMTV2dVNlMU5EUkxQUWFya19QMzZldXY1R2V3RER4dGtuR1RZclNZSm5KQmp6NHFZS24ydm1tdEhpRGRWWWt0YjVsM2lxTEZWVm16blZHLVIwZXk3WnBDSUFFTHZOemQ1ME5HbWFpT0hMOVdmcjhUeHLSAXhBVV95cUxPS05XaGQ5N0stRjJGamF6UGpsX29DSlhKS3NHOGlrTGdQdnBKRldacGx3OXpkdlZSNUtIQlRkcnNVT0NFaFJNMk1sR0pCSTUycWdndEFzVU42b2FYV3ZjWVZNX2J6aVBkWVpwdE1zTkVBQzJVV2ZRMUo?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZi16QTRjdER3SFlXRUhzeVNzc2NNYWMtaE1aWVRteU45N0pEUFRjVFZtdlJtSUxfd1hUWUhWSUZSWjJRV25XdFVfdTJTOU9iRTQ4QklxVG1oVnY4bmZoTWNQeUF2VTBmaW84aE9MTUcyOUgxeUJwVEpzMldRVFhvdFp6dmR4VS16UDhYZnBEX0paeGhGSE12aUU1TUJFai1CZHFKZ0RuRDVqMDlQTkVjRDR4VmtkMHA4T0hyVmdkc19yeUZ2V3gwMXNLeFduWndjZkNMd1RXTkZPMmo5QXfSAXhBVV95cUxPNGZ1V3ppSnBXdHdveXZfLU9wMnZaLV9FVjl3M0k2c1VQdWhxSzQzUVJ6aDVWYkxzQkdKVGRTTFNmNy1ReFBnZ1FnUV9SMmlfTUZDcW84bktpdVB6RkNnXzNZc29uZFZCWmtDZkhjeE9taVhWYlBGb2Q?oc=5"
    },
    {
-    "d": "2026-12-10",
-    "h": "18:33",
-    "t": "De Laurentiis, il Milan, Hojlund, Lang e De Bruyne: tutti i problemi di Allegri",
-    "s": "QS Quotidiano Sportivo",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEItWllIWldkX1hlaEM2SU9VaU5FbGdwZy11b1Y3aTlHdWx1d1hNMlhtMmpYMUNkem5hQ3FOWnI0VEtpaEJTS3dMd01mSWw0UTN4WFZkc3lCc1BCaUc5UWhxeTlIWXQzQVZ2R3RqTkYtbVVXeDhvS1BCZ2tSd1Ffd1lXX1N6ckRZZGZMejNHb2E0MGZQdFBUb2F1TWZwdk1kYng2WmNra1BtNEFkRG9NTEtsdVNNMXF0OVJ1c3ZfTHpDajc3LWc?oc=5"
+    "d": "2026-12-11",
+    "h": "08:22",
+    "t": "Milan, Cardinale celebra il gol di Camarda e lancia la sfida a Napoli-Milan: \"Allegri è il meglio, gli vogliamo bene\"",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONWQ0MUUyX242Q3k2dVhlcW84Y1FlVmtaajFIelhOcTJCZmt5Y0pKRW82Um5XYW9rdkdtcDZWUXB1aGdJN3ByN3pUcWVWM1RhcGlEcnAwNF9sWDR3NnE2RWlzQURHemdHMXF4N0ZuVm45ajdCM2ppYlVNWno5NGRmZ2hFSHVPWDlvcFZ4OEp3Ukt1LWpFa3VNMVFHeTBxVTRmYkVMbzd6ZXRrYUxYcC1EanVQWVgxYWRwQlU1ODNhQUg4aGROSGVUUVNXbHZjRjhKTE9nRFRhYnJ1S1hWYWJtSkxvcTBncnpHZktJaHMteVlhc25sTkdOREln0gF2QVVfeXFMT1ZNUmRlQ1E5SW5ST01FcnVfaDVod0d1WlRNcmlkeVFjYU5MNkExcWJ0Z3dMRVowY0hfWnF3Y2RyZzczTHU3VVBCTngxaVhaSWhJbFdGR0RkRU9fQlppY0hPZ3hoQ1h2OExvdF96NzhwV25CMjctZw?oc=5"
    },
    {
-    "d": "2026-12-10",
-    "h": "18:28",
-    "t": "Milan-Sunderland: formazioni aggiornate, orario e dove vedere in tv e streaming l'Europa League",
-    "s": "Tuttosport",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeDFJWFdCR0NNeWl5aXFKc01mekhsWUR5WXV0U2RHMGtsTDMxSlVCNmVPcm1tckhhbkhlbkFOWEFUQ29EemxEZVotRGlrUDFrQklkYlluUndnekN6WGhWNHVGNVM5RjN5Wmlic01kV2ZGWjBkRm9vRUEwcmJnOGhvcmE0TTBpeTlMbUwyMmhVT0FKWFlTWEVrQllRSGZPR0Jtc0tGdEN5U19YaTQxQktlbWRjRTE2NE5CakRJSFFQQTJZWkRZN0owaFI5NWtJZFlNNHBLNFFQdjdpVDhPZXlfc1A5X0c3MGR1V0d3b9IB7wFBVV95cUxOZ0JiTGZIOUxmWEdkSkhIT1NDUUExRUNJSTRpbVNwX2FJdlhQRWh6Vi12MFlJcWtmMU5Xa0U4dG05S3p3cmEwQUJnaV9wV0pEeDZLa1F6bXgyT2hORVZqTzl3cUpWV1JWWFp1Z1JsTGZQd3lhZENVTDJzY2xBTnNPQTJ4RFdEaWxRSkEtZkdvNVlMN1luQlFQQUIwTDBQUEt6VndoZ1NEelBqRGNoZTE0UUVEMzhYajBrRnBwanU3YjI2RF9UcTh3RmFwS2xCMkZxVkNRWlpOU1JMMC1MVlRYNW5DN29BUktoUW1RZVZXMA?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "18:17",
-    "t": "⚽ Napoli-Milan, serie A: formazioni, diretta TV, live streaming, cronaca e risultato 🛑 Calcio 📆 giovedì 10 dicembre 2026",
-    "s": "Musicletter.it",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObElrRDNDN1N4MzNfX2pNTThjSlBNMzdiVDlHek5kbkRCa0pSQTJFYzRBVkhyc3k1dFhXa2Z5QU1BZ2hPREZMYTVWRUdaeU5TM3pQeTdHbUlrTzR0WTdudDBDVG1DY0FGd2J0d0NsWXhMMWhCNmQtZ2QxZnhJQkJZdEprWFZxUENURXpBRnBUcDhveF9ZTHJJODZYSDk5NnBqSEQ4aGwtR3RWNEFrbExIeWtaMjFzQUZaY0RhRkpUbjdoQVlJMG9R?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "18:15",
-    "t": "Milan, dai ricorsi ai nuovi piani per San Donato: il bilancio 2026 di SportLifeCity",
-    "s": "Calcio e Finanza",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzdpSTRHbTFFaFlBN3MxMktEWHZXNE44WEI5TkhkRW9HNjZOVGJ1Q0tyWVUxMlE1WElJY2pqcmhmaW9obFZFWV9JT2ZZMm5TYTBOZVcwMXpnbnNwMmVoRzB2Q2l0R1RZcFJKU2RzaUJUeFBKWmQ1bWdNYjZqYlQydlFhVjVLTjg?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "17:15",
-    "t": "Inter, Juve, Milan, Napoli, Roma & Italiane in Europa: Calendario e Diretta | All Football",
+    "d": "2026-12-11",
+    "h": "00:32",
+    "t": "Cardinale: il Milan gioca ogni competizione per vincere, Europa League e Serie A comprese",
     "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oNlk4bnhBa0phemt1b3RCaWRSN1d5V2JVMWhqZkgteHBvXzM0Z1BRLWZkMkt5SERGalBLaGNMRWNQVkxFbHdSdkRYRFMtLUR2M2ppUTlTcmg?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WZS1mMkNzMjF3SUxLRDlaVkJWTm1aZ1RWakxwT1FQSVE0bVRQNi1PdzVnRmxJY3FETGJhcmRFZjJ1SDlMalY3U0FUeUdYMkU?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "00:01",
+    "t": "Camarda: \"Segnare un gol col Milan a San Siro era il sogno più grande e l'ho realizzato\"",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPQTJad0dYSnBBMDhubGpyXzZUdE02eDY3Tmd2V0VyTUMxc2JKZHN1R1lVWjBna3B0ZDBua1V2OTRMRXRGdktIYS1XY1BvVkE4YVlNcnFlV0pGeXJlY3lyMjhLbVFTc09GWDZKNklwN2VzOThrUFY4YWd2OWlFbkJxOV9OelFlVEYzbWtMT2JOSDU3YjNLUkR5NGEyRmtlMUtzdXA4QWx0TFpFenV0akZqdkI2MWtINXg5cnh4X3Bab2ExN3pQLVFMU2pJQUd3anpvc00teGZ6MThIRGc4U0N3R05Jdzl2ZS11NWl1LW1oVDhtX3NiWkNwUGxqM25XX0RhR2ZBUDhyVmpxaVloTnFpWTVVczlNclpVOUJpZ0lBTEd5dWNreW1UU2x3RW9nanAxeE9obmlOWEtHX1Z1Z3VwdkdRYk9qZTJh?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "00:00",
+    "t": "Ramos, Jashari e Camarda: 3-0 Milan al Sunderland e sorpasso",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbXVoSnhET3VjeEJMaWEyRVl4d0V5RF9zbGkzaTVvM0lzUmdPUk1XUVJRLWRwRGVsN0U3OThCTU5RRFhWZzlPZHMzUlliTW1hcEk5NnpDYzVOSlFzc1Q0akYwTENBNm1sdkVJNE91VkZ0R2daUVdBVmJINEc0Y0s2S0ltTzFWR1hZWUdtV29BQWJMWVZyb05wM1pFQ0cwWHh2M1JWU1VTdzVfc0FFMVNmMmJ5SnROZkZtS0hHV2U5SC1WTHVIcHBNRjhDaTg1bkFPZHV2al9jTHhYdUFVcE5Wc3VmV0JzR2RIQlZqNTN2elpfRW9TdFVRSXd1bzJBeXQwbWdESHhseFVfbXp5UjRCTlZhTzd5OEwzeEFJM28yQnNjdXRRTlNwTjl1Qk12dExON2xiekZWenFfRGd3Z0hCNnBMOTA?oc=5"
    },
    {
     "d": "2026-12-10",
-    "h": "16:00",
-    "t": "Adesso si può guardare la partita del Milan a pochi metri dalla bandierina del calcio d'angolo, ed è un'esperienza davvero suggestiva",
-    "s": "Rivista Undici",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdVd2Ykt4dmRJVkdSZHZBSVpLMjBxOGpDODczQnVZd3dybVJPZzVKVkVxVGdPSllWeG9SN1ZxbjVyV3NOX2lYQTkxWENqU0FGdzNpbm5JYy1zSzRRdU0tRDVXNU4zdzVORS1fbDlObnJzN0l0WjlOc0lnWVFrdjREUw?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "15:51",
-    "t": "Dove vedere Juventus, Milan e Atalanta oggi: Europa League e Conference League su Sky e NOW, quale partita su TV8 in chiaro",
-    "s": "Goal.com",
-    "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeWdyNUZUWk1CWHhKcVBGODNfX2ZDX2pQV3E5TU1pc0FWSTZMMWpVdjR4Vk5xQ0Z6UmhjQ21OSTYxSnlRWWlyZjdEQXRUTl9JcUJmdXpVZ1R4am1JRzVwbWZTU211UmhFX3JGUWloY3QwUEtSSzlmWFUzaWJvRWRxcUtma2x0WGUtZ3BVOUNrdnpXRWxtMk9yc1pZWDNxR3oyY3JXck03MWZoOW5XbTEtZ3pRd201Q3lGVGw0QjFTSFo3cFNCQk40N0RjYUgycTR4OTdXQlN3aXhiQ2hpT181ZzNUdUFEYmFJNGRuNzJvV2NFeE5QR0xhQmJEZll5am1oTVE?oc=5"
+    "h": "23:42",
+    "t": "Amorim applaude il Milan e sogna Allegri: \"Il Napoli nel mirino e Camarda sta soffrendo...\"",
+    "s": "Corriere dello Sport",
+    "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPNTdIS2ZCbFZ0bE5NYzBRanpVSmRnTEpGTUduMlNWeE1EZWlfOVdONkJFd2VZMUtpbkptSlY1MnZwb1VQNnBmWDVyQk9YYUk1QWxzMkJlV3BUR0JGQ1FURFFWUm52VjZaZ09fWmpsLVlNUXlFVmNuR1JMZ0k0TWt1WTh3VUdHa21xLUhab2pMLTVTeEtuZzMzeFVmVkhPQ3J0d21Nb0FNYmxlcnZCREM5SVZWb2xrLU1CNU1YaHQ2UTRCYmNCLUVPdE5MaFh5T04yVTZGaDcyUVduZEl1Um9ibTJsYnpPaTBtNXVmZTZhcnEyZ04wSUIwVDZiTDllZzI5MjREUjVQNU5GZjBqaG5YM21KMkZZd0nSAZoCQVVfeXFMUDI5a2lma3ZuT0FRVzJPdklJMXpJcFZqOGlBeHhpYWNvellkNDd2T1VIWG1SU1NsRlYwMkVjWlFnZ25wa2RwWThWNlEwR002YWFUbkFVOGk2OFBfVEJST0U3NW5fTmFCRUNxVlFZUlJtOHp3MVhTSE9DOS1LYkxISmNoOXBMbXVWRDRYVDdibUowTnBKWEtiendkdzNtZUZ1aWxsaDZtenlxbDJxeEFuY3FTZ3g4NFVhNm9ubkpDX0hjN3dHdGk1RktTRFhkZ1RXQmdqcTVpWEtjVC03MWVldzIyMlRxcS1hQTV2VnAxRG03XzBDZWNHeXYzVWlFRVV2NlhFQy1jcFd6bGVFejhUMkRyaHB5cE9KV213?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-11",
+    "h": "10:35",
+    "t": "BM ON LBA / IL PUNTO VERONA: TRA CAMPO E MERCATO, PER VERONA C'È L'INSIDIA CANTÙ- DI FILIPPO ANGILIONI",
+    "s": "Basket Magazine",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFg0SW82OTF5RkgyWFQwZlNEcWU5Yzl6TWdzWTdVSF9RY0xaUE52UllXeXhQSjlVbWRaMHM1ZFpNWUF0WEtSZWY2U1BkbmpENG5ZS29FcThvaGhLcXJrTy1TY3kxVjJlZjdCZEJaVjdUOWluQl9uUGRvV3MyUnBwbFd3eEp1Qm45Ung2Rk1Kc1NmNUpwSUcyWjctQmZyTHlqWFhJRktlN0hkWUxHaFFPWnJWSEQ2NTBYNUdWWWlQM3k?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "09:52",
+    "t": "Cantù, Brotto: «Non guardiamo la classifica. Distrutti dopo il derby, ma in palestra questa “scimmia” se la sono tolta subito»",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcWVSVnItZHpJR2tfVEd1eTBZN1VxamZKRDl3bkkzZUd2TUFQRWxYcnBRMjNIYXp1aUg5dWdOTlhmQjhMMnFqcnhlVmo2VDN5amNUcDk0SGg4Wms5SEJKTmN0TElWcWN5Y2w2YVhtb1hLV1ZuMnZKUnAxOEtkU1pFQm4wNkJEQVBsSS1LdmxxMGYtZ19wbGxrVU9oRXZuUUpxaUg0M0FucTR1SUFwVE5HRFR6a0EyQUhBTE5iMVIwTldkRE8xUlpJLTA3YVI1bFptczdrYnVHR0Y0SnEteXBrQU1nWjZXM2QxRG1NZ01MTl9fU2pVZnItSGthOA?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "07:08",
+    "t": "Tezenis Verona - Acqua S.Bernardo Cantù sabato ore 20.30 (live LBATV), torna in Serie A questa sfida dopo 24 anni",
+    "s": "Lega Basket",
+    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84S0hNZHZtdGVoUjBDMTdUNk1oTExPdmVaVzJJbGRTU09Ka2YyRC1NZ0lqNGQ3UXJQN3hqSmNfdGZIcVJ3RUxjeDVZSUlMWlZaZ0UzT0NCbWY4YS1LUFhBOTk3NnJUeWFPS1E?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "03:09",
+    "t": "Banco di Sardegna Sassari vs Acqua S.Bernardo Cantù 6° Giornata",
+    "s": "Lega Basket",
+    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMGJnTEFHMlpiUWhYTGk4bFhYUGlhcWsteld3b3UtUll2M08tNmVuTHZGdkx2QzFVOUNZRTE2eTQyY1VVakpMVEJOcTZWa1NGTEg4T3hOSkU1dUk?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "01:50",
+    "t": "VIDEO | Ramagli: \"Cantù è completamente cambiata, difficile prenderne riferimenti\"",
+    "s": "TgGialloblu",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekVPYV9yM2lCYzJNVnFnMU1qMTUzaHVSX1NlekdwU2FTOUgzRmRUWlBFZ2Z0OEw0TUJRS3ZZeUxsN1QzN2wyVnBPWURTckZuLWVONEtqYklCMkNMMEprR1g5T3Zyc0h1cldtUjZSeFF3djQ3ZVR0Wkc5V0Y3TVJuN19leWluUTJ0NFl2S1pubS1sNU02SWZKMG1fRWx6ckJLaXk3MjAtU0N3a3MtWFdjNVNReFlkbTdsMG0yNmk0RTBFMWhpZWc?oc=5"
+   },
    {
     "d": "2026-12-10",
     "h": "17:35",
@@ -452,61 +488,40 @@
    },
    {
     "d": "2026-12-10",
-    "h": "11:38",
-    "t": "Tezenis Verona - Acqua S.Bernardo Cantù sabato ore 20.30 (live LBATV), torna in Serie A questa sfida dopo 24 anni",
-    "s": "Lega Basket Serie A",
-    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84S0hNZHZtdGVoUjBDMTdUNk1oTExPdmVaVzJJbGRTU09Ka2YyRC1NZ0lqNGQ3UXJQN3hqSmNfdGZIcVJ3RUxjeDVZSUlMWlZaZ0UzT0NCbWY4YS1LUFhBOTk3NnJUeWFPS1E?oc=5"
-   },
-   {
-    "d": "2026-12-10",
     "h": "10:03",
     "t": "Cantù, Coleman crede nella salvezza: «Dobbiamo giocare con energia ogni possesso e lottare su ogni pallone»",
     "s": "Pianeta Basket",
     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOalNMOG1KdDFVLUtvZkEwVG1VUnFkaGVBYWxtZ3BOVk83c20zaWZCdkt0YkFlZXppeF83eUtseE9iaU9mX1ZFRlN4eTh4VHMyX043YWtfV0o0S1gzWnNqeVF6QXVUcmFPeEtDS0xIVHc4dlFLc1YydkZYT1Q4elNBOWNkdEVmTWpJZVc2MThlZllzVUI2aHRORmJ5OUlhYlZqekJoMEkzMmt5SkUxcWJTbmpEWElnLUVDcFR0NjlPX1pLNjhWRGlORmtMWTJvM3U5eFhWbDhOaDIzaTZ4aWIxUlMxZVVsUDA?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "09:45",
-    "t": "Cantù, la cura Brotto per un miracolo chiamato salvezza – Di Martino Cavigioli",
-    "s": "Basket Magazine",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaU1vYjBlT0VrTmc4Zno0UXp1d1RsejhYZ0J4RXdkWTV6QUQxSmdyTG9JZ3czdnJId25qZURDT3FpczNVRW5mQkkzdUVFSjkxTjlwZzhPY19TS29TWHdXUHJ6ZWdicGFpdGVYY3d5V3FtbW5UdkwxQnB1eGhFMnp6bXp3TW11cVIzY3lGckx2dUFsQVBLM2N2QWtQUllobnFlbzlaRGZ3?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "09:22",
-    "t": "Cantù, Coleman suona la carica: «Credo nella salvezza. Dobbiamo lottare su ogni pallone»",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVV84RGNJOXd6YmQtckkybFBhZldiSFctRW9wc2VOVk9vNzZjeVZaWndKU095bXhiRXA0MF9jM1k4X08xNGd3c24zZWdrY09CcEhZa01yMkN0ZEJNRnRscEpwUHVWOHhBLXI3MlB5SUdLdFFSN2lqTXlybEFpdk9kR01ReWtoMzNXd0VkMEJGTEFPQUxtWWxXS0ZxbnAwVEVqXzFlQ2xsQm9XQzBJQzFmME5lZEJDRzJ1NW43dnZRZWVsV1Y3R3dxaEVJY1Q?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "06:27",
-    "t": "Pallacanestro Cantù 26-27: giocatori sotto contratto, durate e mercato",
-    "s": "Backdoorpodcast.com",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMHVIZE5VZm5BQThFdFZ0Skw3bG9GVC1nQTZtT2VieldJU3h3ajVHdWE1blVVM1Q0dWlNd0FwSFItdm9rTmQ2NldDejB2NFhYMGVVRl8xdW5fcjAtY0t3ek5UOG5rVUp1MGc0MHlUTVRnNjF3QjRMekc3NWNLc3BPNQ?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "03:04",
-    "t": "Miglior giocatore Acqua S.Bernardo Cantù vs Openjobmetis Varese 10° Giornata",
-    "s": "Lega Basket Serie A",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVZORXV6dEJUZ0plVFpfOENSRWM2WC02azRJM3lZbEFnU2RCU2plUzlxQnpDYXJ5NFlRLXM5MUJzVkZiN0RLdXRmRDBYTjZKOVZCQzB5bjAtQUxuVnFrMWJLbkdvNjllSEo4c19jY05kaGlmNVFQSW85V2lXa3g1c1NaS3RaR0E0RWlF?oc=5"
    }
   ],
   "como": [
    {
-    "d": "2026-12-10",
-    "h": "20:16",
-    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
-    "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ0NiMWdkWXQ0bTM4RDJ2MlVkNW5vdmE2anFkR3B1VUVYQWJKcWsxdEdfbWRQU0ZUVDdSaWF6ZVdyaUZTU3V2RFBuSW42N3U2MjRwSnFCaWEwbGg2UWZYUEt2clF2bFZwQXNQNTRIUTFyTDRsMlBNV3JKMGdJaUhjTV9DRnlBWjF4R3dORS1iSnZOclZDVUlGN3lJOVg2X1pyWkpaNmtPMjlvRDI3VGtfdHF2VEtodzBoRUdHakpn?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "18:38",
+    "d": "2026-12-11",
+    "h": "09:42",
     "t": "Probabile Formazione Como - Bologna - 15° Giornata",
     "s": "La Gazzetta dello Sport",
     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nc3psdFFiNEQybHJ1R0E3cHVvTzdXbnRZTVl0cXNPbklDWXpXSGUzZ0VxSDdXbE8tN25RNC01d3UxeXVZMlRyajlaRnBxUEx3d3oxSFBGcnctQmFrbnpUZEdYOGsxYmNEYVlwWk5n?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "09:10",
+    "t": "Domani Como-Bologna: lettori di Calcio Como votate la vostra formazione titolare",
+    "s": "www.calciocomo.it",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOek9TQ1FWbjdNdi1qOC1yZWJKd0FmQl9FcE1CX0V4UjVUdjMtUGdtMXVTX1ZWaGUzN0RESGtsY1FNVC12OE5mVVRuTXE4TThTbUU4ZUI1N3BQNFFJVHlaSS1kQm1SSTRRNFotWnBNZjRzbjdFUmdZa3p1cTlFYmZPY1JmMnhzcmtqQ01STU1nc3dhYTREZlBVdkdPX0ZSLWlNN3ViVmluaGZzZw?oc=5"
+   },
+   {
+    "d": "2026-12-11",
+    "h": "08:16",
+    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
+    "s": "La Gazzetta del Mezzogiorno",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVGMzSklmNE51RWZ0aHB4RHRuTGF2d0ZySTZTM2xtejFtYld3VWtQNWNSa2JlTEpEMm5GSjdJQWFDUmFGcnpDYTJNaWJMUE1Ra3lwaHFjMHVTZWRuN2JCRG1wMFJON3oyMWZ4VkpfYkpVV1lJdUNWaUk3R0lDSkFxLUw5aU1VclhVQ0ZIR1B1eWZueFd1bHh4TXNFVkpTanYwUlNIQUVwYWx3dHVhRHFYVl9HVmNBUVBQc2tHdy1B?oc=5"
+   },
+   {
+    "d": "2026-12-10",
+    "h": "22:50",
+    "t": "Live Como - Bologna - Serie A: Punteggi & Highlights Calcio - 12/12/2026",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmZ2TDFXYzFheGlfTFREQW90eWhYR3hDMlNkbjVrV05jMlZFNGRUYlRiX2FBb3hZaVhTZlF6cDJiZGRQY3kydUNsYmdSLTdyWWN0ZEZwZklyOEJpMTNsYjYzUHAyUERxY0cwM0RrcGVfWFB3dmV2Z21GYVY5VUhPaU9JTWNrcVZBMHRxSVZB?oc=5"
    },
    {
     "d": "2026-12-10",
@@ -531,24 +546,10 @@
    },
    {
     "d": "2026-12-10",
-    "h": "16:50",
-    "t": "Live Como - Bologna - Serie A: Punteggi & Highlights Calcio - 12/12/2026",
-    "s": "Eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmZ2TDFXYzFheGlfTFREQW90eWhYR3hDMlNkbjVrV05jMlZFNGRUYlRiX2FBb3hZaVhTZlF6cDJiZGRQY3kydUNsYmdSLTdyWWN0ZEZwZklyOEJpMTNsYjYzUHAyUERxY0cwM0RrcGVfWFB3dmV2Z21GYVY5VUhPaU9JTWNrcVZBMHRxSVZB?oc=5"
-   },
-   {
-    "d": "2026-12-10",
     "h": "15:00",
     "t": "Como-Bologna, scelto l’arbitro della sfida: la sestina completa",
     "s": "Calcio Bologna",
     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWIyeGdkcDBOSEZZMWh5UWRUSjdXWTlJWUR6SmptaUpJNUljYWtxa0w1UHVGaFVhSm1ETHdnX0hJU3FQcE9lQzZHWjA1M3hfRlZtRF9kdDZiSWNfMHN2dDg5TkQ2eFF2YzhBNFZHV3NSR3VqUDlOMjVZRWhCUFhsSTV0Ym9VZi1vaTI4?oc=5"
-   },
-   {
-    "d": "2026-12-10",
-    "h": "14:00",
-    "t": "Qui Casteldebole – Vitik a parte: le ultime verso il Como",
-    "s": "Calcio Bologna",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUhTLW1Ua00zVkYxUFRtaWRTOXRycGZvd01lLUk1Mzh4b3AxbGFlUWlQSEdZcFBNNWVWaDROWDUwYmNjTlB3RzJqNlRYZHJhQzl4cS10Q0FNZUhIUUp1R05Lb2ZYbm9fNWcxVV9QUENCZVNONUwzZk1uRTkybFNoLWlHYXBFYk9sUHlQOVlTZDh6R2VDd2ZHbF8xZw?oc=5"
    }
   ]
  },
@@ -848,20 +849,15 @@
   "cantu": "https://r2.thesportsdb.com/images/media/team/badge/vy599w1784567424.png/small"
  },
  "odds": {
-  "2026-12-10|Milan – Sunderland": {
-   "1": 50,
-   "X": 27,
-   "2": 23
-  },
   "2026-12-12|Como – Bologna": {
    "1": 59,
    "X": 24,
    "2": 17
   },
   "2026-12-13|Napoli – Milan": {
-   "1": 41,
+   "1": 42,
    "X": 28,
-   "2": 31
+   "2": 30
   },
   "2026-12-19|Milan – Como": {
    "1": 36,
@@ -972,7 +968,7 @@
    "date": "2026-12-10",
    "comp": "UEFA Europa League · fase campionato 6ª giornata",
    "formation": "3-4-2-1",
-   "score": "",
+   "score": "3-0",
    "lines": [
     [
      {
@@ -985,7 +981,7 @@
      {
       "n": "S. Pavlovic",
       "j": "31",
-      "out": false
+      "out": true
      },
      {
       "n": "K. De Winter",
@@ -1007,17 +1003,17 @@
      {
       "n": "Y. Musah",
       "j": "80",
-      "out": false
+      "out": true
      },
      {
       "n": "A. Jashari",
       "j": "30",
-      "out": false
+      "out": true
      },
      {
       "n": "O. Hutchinson",
       "j": "20",
-      "out": false
+      "out": true
      }
     ],
     [
@@ -1029,7 +1025,7 @@
      {
       "n": "G. Ramos",
       "j": "9",
-      "out": false
+      "out": true
      }
     ],
     [
@@ -1040,7 +1036,33 @@
      }
     ]
    ],
-   "subs": [],
+   "subs": [
+    {
+     "n": "D. Moreira",
+     "j": "22",
+     "out": false
+    },
+    {
+     "n": "C. Comotto",
+     "j": "28",
+     "out": false
+    },
+    {
+     "n": "C. Pulisic",
+     "j": "11",
+     "out": false
+    },
+    {
+     "n": "L. Modric",
+     "j": "14",
+     "out": false
+    },
+    {
+     "n": "S. Diawara",
+     "j": "13",
+     "out": false
+    }
+   ],
    "goals": [
     {
      "n": "Gonçalo Ramos",
@@ -1048,16 +1070,30 @@
      "mine": true,
      "og": false,
      "pen": false
+    },
+    {
+     "n": "Ardon Jashari",
+     "min": "34'",
+     "mine": true,
+     "og": false,
+     "pen": false
+    },
+    {
+     "n": "Francesco Camarda",
+     "min": "38'",
+     "mine": true,
+     "og": false,
+     "pen": false
     }
    ]
   }
  },
- "updated": "2026-12-10T20:17:25+00:00",
+ "updated": "2026-12-11T10:22:12+00:00",
  "log": [
-  "non finita Milan – Sunderland STATUS_FIRST_HALF",
+  "risultato Milan – Sunderland 3-0",
   "classifica milan 4 33",
   "classifica como 5 29",
-  "classifica milan_eu 23 6",
+  "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
   "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
   "notizie milan 3",
@@ -1072,6 +1108,6 @@
   "loghi ['cantu', 'como', 'milan']",
   "formazione como Betis – Como 4-2-3-1",
   "formazione milan Milan – Sunderland 3-4-2-1",
-  "quote 4"
+  "quote 3"
  ]
 }
