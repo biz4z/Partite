@@ -564,15 +564,10 @@ UID:35ce8a7f201a1698@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261213T204500
 DURATION:PT2H
-SUMMARY:⚽ Napoli – Milan
-DESCRIPTION:Serie A calcio · 15ª giornata\nTV: DAZN\nhttps://biz4z.githu
- b.io/Partite/
+SUMMARY:⚽ Napoli – Milan 1-1
+DESCRIPTION:Serie A calcio · 15ª giornata\nTV: DAZN\nRisultato: 1-1\nhtt
+ ps://biz4z.github.io/Partite/
 LOCATION:DAZN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Napoli – Milan tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2a53f6a754ef3d@biz4z.github.io
