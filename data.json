@@ -24,7 +24,8 @@
   "2026-12-05|como": "2-0",
   "2026-12-06|milan": "1-0",
   "2026-12-09|como": "0-0",
-  "2026-12-10|milan": "3-0"
+  "2026-12-10|milan": "3-0",
+  "2026-12-12|como": "2-1"
  },
  "standings": {
   "milan": {
@@ -39,13 +40,13 @@
    "dn": {
     "n": "Como",
     "pos": 5,
-    "pts": 29
+    "pts": 32
    }
   },
   "como": {
    "pos": 5,
-   "pts": 29,
-   "g": 14,
+   "pts": 32,
+   "g": 15,
    "up": {
     "n": "Milan",
     "pos": 4,
@@ -344,36 +345,59 @@
   ],
   "cantu": [
    {
+    "d": "2026-12-12",
+    "t": "Brotto: “Partita decisa dagli episodi finali”",
+    "u": "https://pallacanestrocantu.com/brotto-partita-decisa-dagli-episodi-finali/"
+   },
+   {
+    "d": "2026-12-12",
+    "t": "A Verona finisce 81-76",
+    "u": "https://pallacanestrocantu.com/a-verona-finisce-81-76/"
+   },
+   {
     "d": "2026-12-11",
     "t": "GLI orari dalla 15A alla 18A Giornata",
     "u": "https://pallacanestrocantu.com/gli-orari-dalla-15a-alla-18a-giornata/"
-   },
-   {
-    "d": "2026-12-11",
-    "t": "Aquadulza e Pallacanestro Cantù ancora insieme",
-    "u": "https://pallacanestrocantu.com/aquadulza-e-pallacanestro-cantu-ancora-insieme/"
-   },
-   {
-    "d": "2026-12-10",
-    "t": "Coach Brotto presenta Verona-Cantù: “Dobbiamo fare dei passi avanti”",
-    "u": "https://pallacanestrocantu.com/coach-brotto-presenta-verona-cantu-dobbiamo-fare-dei-passi-avanti/"
    }
   ],
   "como": [
    {
-    "d": "2026-12-09",
-    "t": "Real Betis Balompié-Como 1907 0-0: la cronaca della partita UCL",
-    "u": "https://comofootball.com/real-betis-balompie-como-1907-0-0-match-report-ucl/"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "UYL | Real Betis Balompiè-Como 1907 4-1: la cronaca della partita",
-    "u": "https://comofootball.com/uyl-real-betis-balompie-como-1907-4-1-match-report/"
+    "d": "2026-12-12",
+    "t": "La presentazione | Como 1907 - Bologna FC",
+    "u": "https://comofootball.com/match-preview-como-1907-bologna-fc/"
    }
   ]
  },
  "press": {
   "milan": [
+   {
+    "d": "2026-12-13",
+    "h": "05:18",
+    "t": "Pierino Prati avrebbe compiuto 80 anni: la tripletta in finale di Coppa dei Campioni con il Milan",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YLWtpZURKcHh0eEdORWxYek9zNDZLRThVNmxwZndRZTQ5OUFBeTlraF82RkhrdGlrbWZzMUtwWHRXMzF2ZXNiNkYyVHlLbFU?oc=5"
+   },
+   {
+    "d": "2026-12-12",
+    "h": "23:57",
+    "t": "Napoli-Milan, le probabili formazioni della partita di Serie A",
+    "s": "Sky Sport",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEdxN0ZpX1laa1c1Nkw4cUtBZjBtWWlYcVBfem1fLTAzNmRPbEllY242cHlmbThfSlE1eGg2S1FZWmRvVHVRSUlkMV9oMTVlelBDSGlrWVotR1loSG9hY1ByZ1otZGJaV1N3cEc2cl9heTJ3WURoSnJlcTZ4N3dGbEFFMGo2ck1ZakdRNi1iTm5KNjM5dk5B?oc=5"
+   },
+   {
+    "d": "2026-12-12",
+    "h": "19:24",
+    "t": "Napoli-Milan, per Allegri due ballottaggi in difesa",
+    "s": "RaiNews",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVldNVnlmN04tZ05vdnNyWUdiODFWdm4xY2FzUGItN3EwalE3b19MRkJkbmVMTm5pQmxneUMzUWpGaGFpTktwaHdSdlZYdVNBSkFEcEhTTmk1VFFyRDFoNkp1SHVHWEhQcHNKRzhIMlZNREZkWW1PcjEwQ3RvQmx6N0VHTXZkWFluU1VtS2NjMXM2UFVGZ2ljQTJ5NmRnLTlNUDNSVkJ3bXF3X0EtT2NwS2lIUWlCeXFLUEZxMVNRYm5ZTkdZMngyRnpvMjFsS2RsbE84LV85M2dLcElELVHSAeMBQVVfeXFMUFFxcy1ZV19zMFpHVU9ZTEdfS0R3VFNPdFc5VDRZX0lCeEltek1vNTRKLWU5ZndMc1pVbkV6Wk4yM21ZTVVENy1KVGd1VEUxTFBGZ01LOURvYkU0SVJMT1gtdC11SnZMZUxLdVhYNjFGNTR0UHU2c1NmeUxrN3Q0ZzFrWWVGdll4dEc0TE1Hak43UHgycjZPRmtyOFlxbUgzbjNDQVJmNHFPcV85a0FfWm9Bc3JWNmJIZkVpY2JrVmlfazZhMHlZdzB5UzZmeXJsWjd3TGlKODBUMFJWSF82UW83NEU?oc=5"
+   },
+   {
+    "d": "2026-12-12",
+    "h": "19:07",
+    "t": "Il Napoli di Allegri sfida il Milan di Amorim per allontanare la crisi in Serie A",
+    "s": "VAVEL Italia",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYkdFNnFITEpSY0QzTXVZbm13WGIyMjBsYy03aGg0RXVRS3JHT2RMNF93ZS1LTlVjS0JQRm5lRzlSTmViMWlvT0FSbk9yUFlIMmZ2Wk91cUdrWF9mNVd1Smc1Y1k1bUowQldtWm9Qem44cTY5aGFZMmYyVDVGRldBag?oc=5"
+   },
    {
     "d": "2026-12-12",
     "h": "18:37",
@@ -401,150 +425,122 @@
     "t": "Calciomercato di gennaio, Fabrizio Romano a DAZN: cosa faranno Milan, Napoli, Juventus e Roma",
     "s": "DAZN",
     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX2FNMVcyWmZTMWJ1QlF5VkhKV1dwRE1rN2Eyc3AydzBEU2RCOVpHNTE3NEJoNldCaEoySG1yWU9IRzVGZHlyYlVrVC1XSmdFRXdlNm4xQXNwSW5iRENLMTZyOXpET2xXeHNqNWE1cTBOaDMxRXVDNnNaOGVCenA0UFVfOEdOMEJBcmNNUWd2WnYzTnNrajd1S1Z1T2JnVGxTZzl4TWgwY3hMZEdHVDhYQ28zeWd5NU0zVUdhZ1dTc2tDQ3B3YzFnb3BYQ3JNYlJvdk5VZ0pJTDN1MlRLUFJ1NDkzUVZiUQ?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "16:46",
-    "t": "Endrick o Tresoldi? Il Milan sceglie: il punto sul mercato a Fantacalcio Night",
-    "s": "DAZN",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeVp6SnYxWmhlVjluNU5kT2NLWWNjcWJMNmQwSXAwaDJmRkZGTGpPczhjMGRoRE15YW9waFhSajJaSXh2b1dtV29GVTIzUDN0bV8tLWI2eFNWcGJsME1nZERvWDRPWHM3bV96SU9URUh6djZicE56VjdMZXhueWd1clhldG1RUWVKbTRvX1pUcmhqWjVRRWRnRTZyUXB2Mlk0NW9lTGlJWTZGbUZ4enRMZ21QQzA4VXVlczlfaUdRY2x1TVozeWRYXzVhdndrQ0dWWUYxX2p1TXpydw?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "14:23",
-    "t": "Serie A: domenica alle 20,45 in campo Napoli-Milan DIRETTA",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSVlHS0I5ZEh6dlpNTWdneFNRVV9TcXhZalBhRDdieEZaZThMMEdKc1hxTmdtb2x4NHV6cnJ4NGJ0SWFQdFNFTHo1Mzhhek9UdHBmMlVxemFRLWNTQXczZHVuS2RvRXdkOEJYUk1VWmdpTFpwZjFfbW5QcDhTNFFvVXdYb0QxTmdZaGNacXp4WGwtZXNyTGdIcV9FVzZGdExCejJKYmxaMGdBU2d5VWt2dmVPZFNoOEgzVS13N3VqSG0wRFlvbHVuRFo4SmpaQmp6NXF1UFJXMDJJNWpFSlZFUWpiTmNhZzNUSzBB?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "14:15",
-    "t": "Napoli-Milan, vigilia al Maradona: orario, classifica e ultime notizie",
-    "s": "Quotidiano Napoli",
-    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZlpNRFdMNVFWZ0NoMGhVUEtnQkdvVy1iU1dtQ09WdURCTUR0SldwSURPYnU2OG15UjhvWXo4TjMzT1JENENHWG1SWmtSNUxNN0phTXZMb3RfU0JMSF9ISnJUOFFxNHhzQnUyNWZIT014TmxyWkt3bmRXNmhfQ1JxWHo0cHVXU1BLcVhOUjZuNU5BZEc3YmNjOA?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "14:08",
-    "t": "Milan, Gila recuperato per Napoli: torna a disposizione. Allegri e Amorim scelgono il silenzio",
-    "s": "DAZN",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVlRHc1IyZkJSRHRSMGpQQ1pUUzZVWC12aXg0WDhuODVXX2s0ckVLU0tKWWx5YkZzNkxrZG5DN29sUVRTUnlJekEwT1dfdHdJbzc0cEtUZUU0SzdmMS1KQ0NwRFR3RXIweC1GR1l0MFpISS04Ul9GaHJOMWxmeGJ1eHRvYTJMMHVRalJXazdWMzlpaDh6UFA4UEliN19kSFFDakxJTnNMd29UVGZZUEVJVFUzdUVHZGVRYjlzalR2bFZKRHZQclUtUVFNeTVOeHdueFFreW1iRUtzbGtXVExWNDUwQ2tVN1FtblM4Tktn?oc=5"
    }
   ],
   "cantu": [
    {
+    "d": "2026-12-13",
+    "h": "06:01",
+    "t": "Tezenis Verona - Acqua S.Bernardo Cantù | Highlights Serie A SisalClub 2026/27",
+    "s": "Tuttosport",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSC03TEhaTkV6WXR4bzQ2dVhFaWlBWmE4ZDJERUJjMEpNODFTMW13OVpzUVZ6UHU1ZkN5TUZrS2d3SjMzbk5GenNqZEZiMGt1NkROeFh0RUx6cVJUOXZFblFSNmc0dHFQSXJqbzhmalNhSVRYRGxTb1RybGlQbTlWS1otYlFoYjlYMFRKUGpBWHdFY1pLaWdkYXA1S1kwWXRyZ1hOUG1lTFlfdWQ5bDdQSVJMTld2azAtNmlvbHBKekZNR1FnREVNd0hqb1NXVTR1RXlQLU1Cc3VfTVVkZmc?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "02:42",
+    "t": "A 11^A: NA co-capolista VR affonda Cantù Scafati risucchia Bc RM",
+    "s": "Vale Tal Gei",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamZ0T2xPZDJrVEdtRzd0bEw1YllCVkxibXFud3RLX3RIYzJib0NWZHEwcTA3Q2QyMGhsamROam1EYVJ5a1JwRnM4cWpBY2hfZVh5R3E2cWh2WVFFZ0g3U2xjYW5qRTVPUzF5bzM1cHdaVmM2RG1XQkdDZkVWa0ZXVUU0c202YzBZUFlPZVVnb0R1TXNU?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "00:47",
+    "t": "Basket, Serie A 2026-2027: l’Aquila Trento piega Tortona al fotofinish, blitz esterno di Napoli sul parquet della BC Roma, Verona batte Cantù con 32 punti di Melendez e Scafati beffa la Reyer Venezia",
+    "s": "sport2u.tv",
+    "u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNaDY3QmY0OUlicTNMMjVQcFNsb1BILW5Jdk1TNjBCdkpwcFBSbFRDU25oYllpMnNOdmljSXNyaXU2bHZKUEpTM2ZMRVhJa3Nld003bDRwVkE1Y05HbURabW9TMmVIOHlCb0hmVTNibU1SX3ROdU14RHhtSTFVLVZiUnJZOWFOZlUwYjVTcHkwZVZyMHhrVEE4WGh0Ylh0NzRnWGxkQWgwNnI4bE5Xd2dhUlpMbk9RT3Q4ZlN3SjJldTBCSUFLV2JUT1YwR3k3T2RMcjJvZGdFN2NmcWlkODE0N09adGVwbmNUYzJLS0hVeHc0M252T1pudm5GazhiNmdfWmM0RlNiN1llS2sxb05hU0FpaVozWTV2NE9PZ3JtR2VrWWlLa2wyTzRVRV9lMnpIYlo0UnliNmZMdw?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "00:05",
+    "t": "I 32 punti di Melendez guidano la Tezenis Verona nel successo contro l'Acqua S.Bernardo Cantù (81-76)",
+    "s": "Lega Basket",
+    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdzVCT0hRcTYxRGVmSDFoVWJ3a1dMd1Bla2pNTklHSkNpZ0NjakVidHNWbFlfUE5FeGRXNXR5NUtCazlUcFU2RzV3cWpGQ2VtZnpzT2FCTzVoZVJuLTUtNE53SVFIaHp1Uzdyc0Z3?oc=5"
+   },
+   {
     "d": "2026-12-12",
-    "h": "19:00",
-    "t": "LIVE- Verona vs Cantù: preview, dove in TV, diretta 20:30",
+    "h": "23:47",
+    "t": "Napoli batte la Bc Roma e aggancia la Virtus Cantù crolla anche con Verona Ok Trento e Scafati",
+    "s": "Zazoom Social News",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDBYc1ltTE9pemcxZ1RfWThpOFVtbnUwX1gtUDQ4SEx0STZaWVg2MkZWT2RpYy1qTTQ1TVJPS2tSVzlXV2ZJdUtVVEhlSjA1X2ZYNWNPMGJzeWpmN3BZeTJhX3pzRUdHWWYtSG1vVGxVbGZEbVNMZlhHTnprYWR3a1JWNEZ6eWZlcGkxbG1BUjBHTnFSQThxajhkZ1dqbXJzdHpZUVhIT2hRdnc1WkZRZDNRd1JfWGJxd0hFMVJvcTJCVERieDFtNThMUml0VnkyLV9r?oc=5"
+   },
+   {
+    "d": "2026-12-12",
+    "h": "23:46",
+    "t": "Cantù va 0-11, Brotto: «La squadra ha qualcosa dentro, mancano le letture nei momenti decisivi»",
     "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMk9lRjNSWjNfSU5yNXJpcFJnY3Q4SVVycF9IeVl5RC1wbDVmRU9NY3lHMGJMMGRRcUtJU0pvbzJ6ZHhZdVpYYjN0VEN6Rnp2WmZLNWtfQm9fNzFpY3JwTktEYTMyaWZ3RXpfcXpXQ1ZFVmdJbHJ5SEZEWDB3b1ZWUHprN3J0OUp2aldxWk5FZjJmSl9yZ1QwNnJoajBicWRSeXhn?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0hLUHpKTExZV0M4cWJWYi1OeHBSeFN4eVltNW1hT2dkanBMNk8wWmxkajJtdUMwaVIwTG54dlJ0RGlOdVVXeTJEcnQyak9BZndfN2pRblNFUFZLYzV5YnNaZWZ2MWNSU0prLTR2TVp4N1lQa2NFQUhBaXpwUVJHY2sxcHFrU1hfUTQyYVlRTDR0NmJMVDdCa01VS3o1VmZjN3hSTUozbjFic255SXhmQmF1Y0F3bG1lYUVFTmFzRU5YRDVZU0RCeDhYcTlyUnQteUxJZ3Z3?oc=5"
    },
    {
     "d": "2026-12-12",
-    "h": "17:55",
-    "t": "LBA Round 11 | Tezenis Verona-Pallacanestro Cantù: la diretta testuale",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXRrbG9zUHJaUHZvRXpBbHhjbktOZWZSTFllZVBuLThhX3Fpa293UWl0cmJuRGhjcWRJbWUwbU56TE0tRHh3a3U4UUJmYlpMRlNZLUUzRlpWWUo3SUkyWjNxQlJ5a2lvN0Jjb1dsd3hyMlNmcjVJU296LTMtWmdZYVBNbnJxYzVSSVNzUTM2d2FuTHlmLXhGTFFGbndZdw?oc=5"
+    "h": "23:28",
+    "t": "Cantù ko, Brotto si rammarica per il finale",
+    "s": "Sportal.it",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVVBCUUVRMlowMFhod2JULURrN3VJTmVIXzlPNGdialdoUmZsSlh5eUtXTncwWFFkSUU3aENvUy1MZDVvQ21uRmlCdTNUd2ZvZDNZeHRFM2lDWGotellOUW1XZ3lhNW4zczFVQzdZNk5pQUVwTWkzU3BsVzhKSURJZkRNcUZlaFFpRGRaWEc5MzdyTEF6MWFv?oc=5"
    },
    {
     "d": "2026-12-12",
-    "h": "17:31",
-    "t": "Scaligera Basket Verona-Pallacanestro Cantù: dove vedere la partita in tv e streaming | LBA Serie A 2026/27",
-    "s": "Vu Nere Bologna",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM3gzVU1DclJMVUtXcnJ6RTZhNWZmX0JRWklZN1IxNkJTWU1OTWxOZUZ3OVFyOTF1MVA1cWNnUzRxbkdnZG9BSUZaQkt0Z2taVVNHOUs3cmttVU1TcjlFNElNV0d4QmlzYjJBXzBKR29NajQyeEV0bGRNLS01RzRScnhxQXM0ZUh4N2VsSFdZc282OFpUdnJ2RU9BclVHSWJ4T0cxVHNzQlRTNjlOX2lKX3Jydk10T3VGMEpQanRSYW5TOG1GSEdFQzNhTXR4eTJ2NXVDQlkxTkFRbDdrQVJ6bmtPWnFIN0ZPbzBLYlN3?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "13:14",
-    "t": "BASKET – Stasera Verona-Cantù, coach Brotto: “Dobbiamo fare dei passi avanti”",
-    "s": "Il Canturino news",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNEhPZldpUFhuelZVbEhnWHFkQzdPRm9TV05lck40dEdZMzRoR3pweENrd1ZEazRkbHlqbEdSNVN0aktmRjFqMnlqQ1g0Nk9Xb3F2cTl2c1p1VjRnMWc4YWEwNlFTTm1KRlo3M2ZoRUliR3RjMTF5NGg0ZnI5RkRSbTJodXd6d1Q5eGUtdkFMWU1hUTNzR2Rvdy1BZ0VxODFvbko1aURR?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "13:01",
-    "t": "Cantù cerca i primi punti a Verona: Brotto chiede energia",
-    "s": "Backdoor Podcast",
-    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VVmk1V3c5MnlQUzlmRE9jbVIxcXppcllvY3hqR2d5bVIyamdyMjQ3WFc3ckdYUWdfNTY2MkdTVkNLdDA1Qnh6bVVMdW9lYVNqZ1dWMVNuZFdFSXFLdFl4Y2NnZE44Zw?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "09:39",
-    "t": "Verona-Cantù: la Tezenis recupera Massinburg, ma resta il nodo Mike Tobey",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdEhkMnVZRExHZ2J6UHJ1ZzJnaV9OQnZ3LUhjb2RDQUVCR2JZUnBYZ055MXgyTXFhc2dpbU9yTmhId2tBZThLTWI0bmZvMlVrUjhWNHY5LWNmSnhTS2FFLUZieFltWnRWVHlURTVJN0RucW56VVJMaW5OTENxb3ROdUYzSDhaWGU5V2dmS0lRdUxDb0pEWG9SZjNPdW5Ycm1yNTY1bXVDd0pqeUdCc1E?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "08:30",
-    "t": "Basket: l’anticipo di serie A. Cantù disperata. Coach Brotto chiede \"energia» stasera a Verona per i primi punti",
-    "s": "QS Quotidiano Sportivo",
-    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92dEhyMGQ4ZnpSRU1VZFlDUjVzSWF5bWZCWkJDVGE2WVFTUGVWOVdsS0pXR2xuUEI2YmpNVHJuN1lHMVNXVjRwUEJuS25rdUVNUHJWYnlIaGZHSUNmaWdFVHplQjdqOG9vbHV3YjJTZVJ5Ym13MGloaWZPVUQ?oc=5"
-   },
-   {
-    "d": "2026-12-11",
-    "h": "22:00",
-    "t": "Ramagli: \"Cantù in grande crescita, noi dobbiamo alzare il livello rispetto a Napoli\"",
-    "s": "TgGialloblu",
-    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHJzUnVZNDVteHoxb0JTcHNna0lSVG5OSi1TLWZNTEROMjg3R09vMVp3d0NTSE1sdlRVV09sUDNlR1FhT3NNa1poVE92TXc5VFdaMnpmR1d4X2xqV1VFc2JVS1doYW5iaHQ5dlBLTXozMjdOSVZDdUVMdDNXV2lsUkMySjJDZnRDTGFnMExiSVVaVUhtT1c0N0VvakU4eXkwbmVVQVhFeFF6TFFpX05EWFl5NVg4eE9CRUFGRlV1anIwNVlDeXlDaVpSdDU?oc=5"
+    "h": "23:28",
+    "t": "Basket, Serie A: Napoli batte la Bc Roma, Cantù crolla anche con Verona. Ok Trento e Scafati",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMHExek0yNmVfTFQtd3gwX2lrWVFLWEY4VzBjQmMxeFFvQmkwV3dXcDlrV3lMLUFhQ3FldFFzbElob2tWSmpMcUNqWUsyMmMwcFBOSlRQZTU5Ni1iWHJ3WmI2U29hdlJUZjROMzVuOEdrSk9jZjBpRmt4WFQtWFBRWU1PT3RMakFYSTZ1UXVwMGlrenZmSFhabjZ6bWFEZE13OVlONF9kSE5rY0U5SmNGOW1jRVY0V0ktNXpXaG9TQ2tXRzljUkZYb1k5QTU5bUxUdHRWMmlyMldSRjRtS211ZnhvMWpuWmhxZUYyOER30gF4QVVfeXFMT3V6Wkh0ZEJaS2J5VWtpNVhKMXBBNHJZMDc2V1dhRFpHUi04VEJHRUQyMmJIRzFhc2JIcks1NllkVFpRYW1iZXpBR2R5bDlGbXBKQzBrZjlGNzMwX2NPQXd1SXVObFdJT2cwaDJadC0tZnphRFZMUVho?oc=5"
    }
   ],
   "como": [
    {
-    "d": "2026-12-12",
-    "h": "18:48",
-    "t": "Formazioni Como-Bologna: le ultime e dove vedere la partita in TV e streaming",
-    "s": "Goal.com",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGJucmJBYUQwbndGemRHQjFMbmFHVWx6UV9KQlBjWFVsb21vQXVZQmtmWHhsd0VvbkM3ZHJwOUlJWnVyYjVUWE5teDRKZWNBSHZPVEtucHMyOG9MNU1ZQVREUkZlV2JpbjBiTTFRYVVaQ09ublNRQ2d5VGpVdmRQZnhEX2MwR1VLSTZ2eHlSQTl2dHZ0ZVpOQXpUV0x2LUU1YUFoWTczWTV3R2tRR1RpNHpHaTM0ampzUG1uRFFHZXNFRkpidGNR?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "18:05",
-    "t": "⚽ Como-Bologna, serie A: formazioni, diretta TV, live streaming, cronaca e risultato 🛑Calcio 📆 sabato 12 dicembre 2026",
-    "s": "Musicletter.it",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1Q3TXdOdERmMU9yUjlKWm8xOUwxM0YzaGhZNEVnT1JaVlhVMUF0YWFYNHA5US1HQ00wZFdGcDR6N3RqaE03eWMtRDdjaUU2MF9YSEV0aS14TDBabVpkTW5zU1JjUGk1alB4dThEbmw4MTY4RHd0UU5tQ0FScEZRX2V3NkhUNzBkMnJXLUJEZm9PYW1oT3pwZ3NBelRENlNsc0FjQjZ6Y01scGpROVF6bkQ4VXAweTdfNXVpaUpXMzFxdjVaaVpn?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "16:57",
-    "t": "Probabile Formazione Como - Bologna - 15° Giornata",
-    "s": "La Gazzetta dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nc3psdFFiNEQybHJ1R0E3cHVvTzdXbnRZTVl0cXNPbklDWXpXSGUzZ0VxSDdXbE8tN25RNC01d3UxeXVZMlRyajlaRnBxUEx3d3oxSFBGcnctQmFrbnpUZEdYOGsxYmNEYVlwWk5n?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "16:45",
-    "t": "Como-Bologna, dove vedere la partita in tv: gli orari",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHBqRkpwQ3plN3p0bFMtRFZUT1pCdTBUMGhvb2pEcXZyVHhsdjFmVUpnZGQ5Y2x1RU1tZlNTWTdycnI4RVpkV3RVcGI5R3U4TVJoVGMxZXJocEU2SWZiQmlMNVIteENPbmV5M1BYbmNIWGI5VF9Uampvc2lrY0tZaFAxUUM5SzBpenFaYg?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "16:34",
-    "t": "Como vs Bologna in diretta streaming: dove vederla gratis in HD (Serie A) | All Football",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZTR2Qm5vZlB3V3NMZmYxcS1mVWN1OUlVbVpMZndVd0dFYmN6dGo4bmJzdWxKZi15bFN4UFhjQjFLWElfTmM4QUVHX082RHgy?oc=5"
-   },
-   {
-    "d": "2026-12-12",
-    "h": "16:16",
+    "d": "2026-12-13",
+    "h": "08:17",
     "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
     "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekw5c05hUXo3LWxBY2pBSkdJSGZXUDc0cU12aDkxdVhaR3ZtS2xCRXNUTVJKZ1F3OTkyOUw0QlJQcmV5QnNoZW1yQm1kSUItcjltaERseGhwTjhudndmeG9VcDhLbXBJZlpYY2VzdU9zVkRjM1ZpS2pBZXlMZjBMS2lTNkpuMGxyTjJCRHBFejRYNGZILWFEbG9pZ3FfaXBic1FSNF9YOFc1QXFUbUJhT1gzMl9zNElqNUNlU05n?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSlZRODFQOUxIcXZOSzlhVWtRUHBYc245ZFEtYXFoeGVqN2hDbGJLTTlQbm55VS00NkdXcF9OaW5DbWNoOC15M1E5YUs4YlNhcEYyXy1DQ090YlpzX0sxcjUxSE1hd0ZhZWNUSWRNczlvekFTVUZhZE9wRExoSGtJWlJjSExFQlNSc3VzaXlmWUtfYmctNmM1QXowNEpQekVMLW9FRVRkd0R1M1dCaWs0YVNZNGhtT3laYUdCQldB?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "07:34",
+    "t": "Betis - Como: 0-0 | Champions League - Risultati | Corriere della Sera",
+    "s": "Corriere della Sera",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjllWXMxeEwzY25pNDd6bW1ROHpNR3dEeXp5d0pVWkkzcVBTU29Yc2FHcVdnVzZzNjViUzQ5M3QtbElwdnJoTGVaOURULTVqTVJEdjdZUk1FbDJ5QWUzNlRJZmtvTEFaUGx0TjJWWElpVlFPY1I5N2xZbXRaSXU0TmprOXQxajY4eER6WjJBN0NxOWs?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "01:40",
+    "t": "Le pagelle di Como-Bologna 2-1: Fabregas la vince con i cambi, il Como da 'grande squadra'",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTUFUMVV0ZXNiZklpUUd6X1czWWVOMnZ6NUNvMjFyYjNWbWdsOXd2MlhFbHo4cmJNWjlhb3VRZWYtZzVRRWdHX3pURmRJanF2SVE5Y1I1ZnBnR3FUNE5tcllSRGpTOS1fcFJGd1FCTzc2bjctT0FqcTBhYTN5bXlNMWQtY3NWaVJCbUx2R2p1RkFPRmhXbzMyRUtFbXhsUUUyN2huZ2NlTEliZHhVcmJxSnZDbDRoeHREeEJxdUdDMEFqbWowV2xtbGJHQndwTVpUS2ZtUDdFS1hZUURSSFp2TXJZNUhTZVlPNGFrb2NEby1EQQ?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "00:37",
+    "t": "Calcio Serie A - Il Como batte in rimonta il Bologna: aggancia così le zone alte della classifica",
+    "s": "Alessandria Oggi",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU0xmdmxpbm1Dc1JHTXk2eEZYbTVmWjNrdng2ZUZKVUVObnk3OGJYM1hjZmZwX3A3WmdEbXlkUzZtR0VUQnIzLXNyR1pHTDM5amV1anlxNVFFdXJheXNzenNYQkk0dUx5TUI1NFRDTWJLZmNuektuRjFYLU5MYUEwYjdaejBzWGNmSkh4R1laWXNYN0lBNVJzaFZGOUtXeFFraHhiYkhoZFNEWkt4MHBXZ0pNeHRYWl9FVkkyeVN0azZOU0tGLVhWMmw1eVQxVEw0b0k1akkwV3pxZ21x?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "00:26",
+    "t": "Formazioni Como - Bologna: Serie A Calcio",
+    "s": "www.eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTNLU0RuTloySFpHN1RWSW1jSzVuazY1Z2FIWHZKZm1sZkMwemFQaldhejk2bjFXTXlzRlpfV0ttQnBfMXRaQXh0akxuVGJmSFJ0bFJLVjFrSTdqY3VjRTlmYWlkU1hhV3o2UGkzWkxTUkpWZ3JIX09Hc1FyU0VOaG5Jai16Ql9KUzF0Z2NzaFQ0a3FNSDhZ?oc=5"
+   },
+   {
+    "d": "2026-12-13",
+    "h": "00:10",
+    "t": "Notizie Como - Bologna: Serie A - Calcio",
+    "s": "www.eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEZiLWh4VFFQS1ZFUUdHd25MRkRneElIUEhtMTZ5T3J3bjdNd05WcGZZMDZUMlhHS0JyZ0NUY0lFQ0xudGlQTnRKNlg2RXY5NnAzMkc3X3ZFZTljcXRkTkc4UXlpRzZ6MmszTlY0Y05JeDVDcmlPUGxxX1M5aUFYdktEUXNhWUtlLXlpcTBCamlEREFO?oc=5"
    },
    {
     "d": "2026-12-12",
-    "h": "13:59",
-    "t": "Il calcio in TV oggi: la programmazione di sabato 12 dicembre 2026, da Como-Bologna a Manchester City-Chelsea",
-    "s": "Libero",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDZqRTNqaW9SLUswQkVod2M2SE1ScXJzWld4QVgwUjdjYVZyWC1RMVFoZkNQa0ZlbGRqX2Z4bEw5WEp5bkd0cHRwSGItVXVWWklvVGZwVE41elNad01nSHZzV1czTTQ4LUhJbnBteGFZemRIb3doMnhLd1RtODVGZUdIYjFQVE5vNDR5RE9XRkRiaUV2RHdNVVRZX1lLQWFLaTNqb1BqNHBaYXVWajBTUko3ME8wSVUwTHJR0gHAAUFVX3lxTE0tcUlfejIzZXlXLU5iaUNPQTZ0RC1EX0ZSNEFEejYwb19YNzVjM25ZN3FxbTdTYUlmZVZydkN6V3dvUFhOZ1loUHFEb2lWbFltN3hQNHNzdHJSVkJuT2xGbVBkakM2ZlhwLWpqUkp1RDZuUGpEOWFackl2ZmszVW5WNVRhTmxMWGxIQ2tTU2JPLXNEM2NmczZidjN4R3pQQlVrY25uTWJ1MmFrZjJpWnZfTWpiWW91OFlIUnNOekJvRw?oc=5"
+    "h": "23:55",
+    "t": "Calcio, Como e Sassuolo vittoriosi negli anticipi di Serie A. Reti inviolate tra Cagliari e Venezia",
+    "s": "OA Sport",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGRYWEZ6eEpBTFhFRS1nT2p5UXhDVXBsSVFOU2xsRGQtcGRJRm1MQkdNSlB6dlByVkN1dWlsdGtlMDBROWZEczhpOXFvaWdzRThOT2VXNkxwWVhlMGJuWVBPak42bVVCOVFLbVE2dUp1TGRIMEl6a3RPenZEZTdORGFJRkc5amRMbEt5WGY2RHZsaE5yNkVUcWpVUl85Mi15WDZFSnlTYTJZS2VzVDhWTExVd2VObjhJeFZxOHR0OUU2X0dRVW45ctIBzgFBVV95cUxPbVlpWWpCWHp5YzYwc1BCVVdEd3dUUjhqdDk4Vm9icVh3eEx2dDlZOXo4eExxeFJqZTQ4NUJzbkIxOHFiaTY0LXMtSGJxbE5RTUU1SXVkdzdEQk1GRVFha25ueWFkN1BxMDlRbGNaRkFUSmJBT3hJSTN5dzJ2S2N5SGdYU1d5SHlHd1FfZ0lvemVORDRGUFU0UnF4Mi1XZ1ZId3g3akFwSHhaYkxsOWlBbUtxYkV4d2pTVW00UFp6OTNJemFzbHBHZXZNS0tqZw?oc=5"
    },
    {
     "d": "2026-12-12",
-    "h": "13:52",
-    "t": "Como-Bologna, i convocati di Palladino: out Vitik",
-    "s": "Calcio Bologna",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJhTTVpYndFU2FZUl9xbmJ6T0ZZWjdyamFUUWxSdEdRSHNWNngtT1VZZmljUHhaaUZnVm9TcTJTa2M5SndwalhLY2lCYWVKOWYxM2tRM19uTFcxa0tRNk1WYU1LcnlHRWdBcFRoTkxNbnVUS3FCMUxNalVDbVZxV1M3SzFNU1daa21PWHNuNk0ydWc?oc=5"
+    "h": "23:38",
+    "t": "Serie A, Como-Bologna 2-1: i lariani ribaltano il risultato in 5’",
+    "s": "RaiNews",
+    "u": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcEdGbERJOEthZkplTzRNc1JTMUpHSmx5d2dCZlNxUVREY0xFWjJ2ZkRST2lBS2xkdUhKcTN0MnpuRkJXbE11MmROa2JoWVlaSGszbzNVa29yZWRvcF9nUDdaWEVtV0pKUVotMWp2aFFCbmItWlVUa3Jxd001eHo2MS03TXRaaHFFdzMyREhaaU03eVJlUGtJcVhfZmtGbnpEMlU4WEl1SGZPcGJKczBDc3lST0V1NG9mM3lTck9QSXJEQmFYamR2Z2E3a1M3bnZia2Jsam1VcU96Yk1Xcy1XcjZlLWdvOU81SU9sdjljeVRWaS1FR0JzMDE0YW5uTUFTNDhsbkF2QXQtNTFPbXBBdklxRnp5Vm51M0FUS2ZQTzlQMnlIUzNtd1VHU0Z6U0FpNHhZZ2lTOVA2NWVBemFGcXo3LVV4X3pMeGhkbVlsVWxrenpWMzg40gHcAkFVX3lxTE1KMVk1V0YxX1hNUmY0TC1wektXenlaQWtTeC1JQVhNV0RpTlJjX1hIZWwxc2lIQkxTVmhSLXZRRmVVWk1rS0k3VWt0cmh4NW5TcUJLMjhfLXQ4UEJvQm53cW5heW84MHNLblY2UUs1dWE5YWpJM29GdWRLWjk5UmlDRWZwZ0VFekhmclJnZkVReGZ4Qm9ZUzJWMktXSm5Vcnp5OWZ3MGktc241cGQyWVVTNnphV3phNnZHTVFQcElXQjB1Nlo3Y0ZKS0JzdEdfR0hyYXJzLWxUX0dCUzM0TVJ6bWhQMjFvZkdNaU01WXNRclZVbnA1anlEbXg1V2RhcnFWVlRneVpYRlpwZ2ZkY2owQzVYZEM0ZFB1bUg1cHJCQ3BpU1daTE1YQ3Z4S0dSM3dHUHRpcExRbHU3ckFqTVlwSmh1R2xkaWJ2VEdFZ3RybTJwSjJISHNQb3JrRw?oc=5"
    }
   ]
  },
@@ -694,12 +690,6 @@
    "time": ""
   },
   {
-   "date": "2026-12-12",
-   "team": "como",
-   "match": "Como – Bologna",
-   "time": "20:45"
-  },
-  {
    "date": "2026-12-19",
    "team": "como",
    "match": "Milan – Como",
@@ -844,29 +834,24 @@
   "cantu": "https://r2.thesportsdb.com/images/media/team/badge/vy599w1784567424.png/small"
  },
  "odds": {
-  "2026-12-12|Como – Bologna": {
-   "1": 60,
-   "X": 24,
-   "2": 17
-  },
   "2026-12-13|Napoli – Milan": {
-   "1": 41,
+   "1": 42,
    "X": 28,
-   "2": 31
+   "2": 30
   },
   "2026-12-19|Milan – Como": {
-   "1": 37,
+   "1": 38,
    "X": 27,
-   "2": 37
+   "2": 35
   }
  },
  "lineups": {
   "como": {
-   "match": "Betis – Como",
-   "date": "2026-12-09",
-   "comp": "UEFA Champions League · fase campionato 6ª giornata",
+   "match": "Como – Bologna",
+   "date": "2026-12-12",
+   "comp": "Serie A calcio · 15ª giornata",
    "formation": "4-2-3-1",
-   "score": "0-0",
+   "score": "2-1",
    "lines": [
     [
      {
@@ -877,9 +862,9 @@
     ],
     [
      {
-      "n": "Á. Valle",
-      "j": "3",
-      "out": false
+      "n": "Kaiki",
+      "j": "16",
+      "out": true
      },
      {
       "n": "M. Kempf",
@@ -899,64 +884,91 @@
     ],
     [
      {
+      "n": "S. Ricci",
+      "j": "21",
+      "out": true
+     },
+     {
       "n": "L. Da Cunha",
       "j": "7",
       "out": false
-     },
-     {
-      "n": "M. Perrone",
-      "j": "5",
-      "out": true
      }
     ],
     [
      {
-      "n": "M. Caqueret",
-      "j": "8",
+      "n": "M. Baturina",
+      "j": "20",
       "out": true
      },
      {
       "n": "N. Paz",
       "j": "10",
-      "out": false
+      "out": true
      },
      {
-      "n": "Y. Couto",
-      "j": "27",
+      "n": "J. Addai",
+      "j": "42",
       "out": true
      }
     ],
     [
      {
-      "n": "A. Diao",
-      "j": "11",
-      "out": true
+      "n": "T. Douvikas",
+      "j": "9",
+      "out": false
      }
     ]
    ],
    "subs": [
     {
+     "n": "Y. Couto",
+     "j": "27",
+     "out": false
+    },
+    {
+     "n": "A. Diao",
+     "j": "11",
+     "out": false
+    },
+    {
+     "n": "Á. Valle",
+     "j": "3",
+     "out": false
+    },
+    {
+     "n": "M. Perrone",
+     "j": "5",
+     "out": false
+    },
+    {
      "n": "I. Smolcic",
      "j": "28",
      "out": false
-    },
-    {
-     "n": "S. Ricci",
-     "j": "21",
-     "out": false
-    },
-    {
-     "n": "T. Douvikas",
-     "j": "9",
-     "out": false
-    },
-    {
-     "n": "M. Baturina",
-     "j": "20",
-     "out": false
     }
    ],
-   "goals": []
+   "goals": [
+    {
+     "n": "Lewis Ferguson",
+     "min": "31'",
+     "mine": false,
+     "og": false,
+     "pen": false
+    },
+    {
+     "n": "Jacobo Ramón",
+     "min": "70'",
+     "mine": true,
+     "og": false,
+     "pen": false
+    },
+    {
+     "n": "Álex Valle",
+     "min": "76'",
+     "mine": true,
+     "og": false,
+     "pen": false
+    }
+   ]
   },
   "milan": {
    "match": "Milan – Sunderland",
@@ -1083,26 +1095,27 @@
    ]
   }
  },
- "updated": "2026-12-12T18:50:08+00:00",
+ "updated": "2026-12-13T07:46:53+00:00",
  "log": [
-  "non finita Como – Bologna STATUS_SCHEDULED",
+  "risultato Como – Bologna 2-1",
+  "non finita Napoli – Milan STATUS_SCHEDULED",
   "classifica milan 4 33",
-  "classifica como 5 29",
+  "classifica como 5 32",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
   "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
   "notizie milan 3",
   "notizie cantu 3",
-  "notizie como 2",
+  "notizie como 1",
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
   "calendario milan 24 partite future",
-  "calendario como 24 partite future",
+  "calendario como 23 partite future",
   "ERR logo cantu HTTP Error 403: Forbidden",
   "loghi ['cantu', 'como', 'milan']",
-  "formazione como Betis – Como 4-2-3-1",
+  "formazione como Como – Bologna 4-2-3-1",
   "formazione milan Milan – Sunderland 3-4-2-1",
-  "quote 3"
+  "quote 2"
  ]
 }
