@@ -329,6 +329,11 @@
  "news": {
   "milan": [
    {
+    "d": "2026-12-14",
+    "t": "Napoli-AC Milan 1-1, Serie A Enilive 2026/2027: Christian Pulisic MVP | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-14/pulisic-mvp-di-napoli-milan"
+   },
+   {
     "d": "2026-12-13",
     "t": "Napoli-AC Milan 1-1, Serie A Enilive 2026/2027: il report | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/serie-a/2026-12-13/pareggio-esterno-contro-il-napoli-1-1-al-maradona"
@@ -337,11 +342,6 @@
     "d": "2026-12-13",
     "t": "Napoli-AC Milan, Serie A Enilive 2026/2027: statistiche, classifica, arbitro e squalificati | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/serie-a/2026-12-13/napoli-milan-match-preview"
-   },
-   {
-    "d": "2026-12-11",
-    "t": "AC Milan-Sunderland 3-0, UEFA Europa League 2026/2027: Francesco Camarda migliore in campo | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-11/camarda-mvp-di-milan-sunderland"
    }
   ],
   "cantu": [
@@ -372,63 +372,84 @@
  "press": {
   "milan": [
    {
-    "d": "2026-12-13",
-    "h": "23:47",
-    "t": "Napoli-Milan 1-1: Pulisic e McTominay, i due 3-4-2-1 si annullano al Maradona",
+    "d": "2026-12-14",
+    "h": "10:59",
+    "t": "Formazioni ufficiali Napoli-Milan: le ultime sulla partita e dove vederla in tv e streaming",
+    "s": "Goal.com",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTd3Z2hDVXJfVTRMb2tnTkkzQm12YkRoQmJ4UXJ3WkxyQjhfNUphT2ZiNXUxMHdYT0tyZVk3YnV5RVlyTGh2X1FiOHNJUTJxZkZfcTQ1NEo5Wl9UUXFUMzhGd2lzY0M2akdUd0s0NnRCQTlZUTFuVVMwM1lwN05KekRCaS0ySVFnTmFHSGpidHdXVUxjeFhsMWpkVzIydnJ5cHhjZ0JrY1c0M0ZyaHBFVkVpdURVaDI0bklLYlRaUkprNzZJbFhFaUxJTmo?oc=5"
+   },
+   {
+    "d": "2026-12-14",
+    "h": "10:49",
+    "t": "Milan-Napoli 1-1, Moreira il migliore nelle pagelle della Gazzetta: 7 per lui",
     "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fY0h5em9yVW0xUUlhUmxVc3gwNXpuaUhsdVVhbUVQbEp3VlNDNjVBSURteU92cFVDTmgwRnNJMG1YVjdnWm5XLUF5S3hvdXc?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyUkZIeUhTeDNUX2NmWnR3MWNDaEZicDdhU24zdFYwVFcwQmdSOExDcXJ4TTBocE8zMUpHMUZjdUtwTk0tMk5ucURKal82UXc?oc=5"
    },
    {
-    "d": "2026-12-13",
-    "h": "23:42",
-    "t": "Le pagelle di Napoli-Milan 1-1 rassegnazione al Maradona",
-    "s": "Quotidiano Napoli",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGJQWlpLMndQM1VjRWppXzJoN3BEUzk4UGJlMXhWWEN2TlVhT05mSllkM3Vud3VjTF9mY0NXbGN1dHFIZ080QVloNzFhQzlfQ1Fjc1RSZThjN2FQOEtkQU1zM3IzM1Z1VU1neGswX1hMaU1rdTZvVjRBaVpJazJIWGxWYThadmZHRXJwMF9EOWl6T0dGVDVRWk9uMGh0NUFrak93TGFB?oc=5"
+    "d": "2026-12-14",
+    "h": "10:34",
+    "t": "Milan, pari a Napoli: finisce la striscia di sei vittorie, rossoneri secondi",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MNVMyRkJEdFlpUkYzeWlHcWwwQnFEUjh2Zm55bHowbnlESVF5eTdxMjQ2WWJ6M0VjQWNpd3c0UU5SbmtrYkNfNEp5UkxfNmc?oc=5"
    },
    {
-    "d": "2026-12-13",
-    "h": "23:40",
-    "t": "Serie A, Napoli-Milan Napoli-Milan 1-1: un pari che favorisce la capolista Lazio",
-    "s": "RaiNews",
-    "u": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcEdGbERJOEthZkplTzRNc1JTMUpHSmx5d2dCZlNxUVREY0xFWjJ2ZkRST2lBS2xkdUhKcTN0MnpuRkJXbE11MmROa2JoWVlaSGszbzNVa29yZWRvcF9nUDdaWEVtV0pKUVotMWp2aFFCbmItWlVUa3Jxd001eHo2MS03TXRaaHFFdzMyREhaaU03eVJlUGtJcVhfZmtGbnpEMlU4WEl1SGZPcGJKczBDc3lST0V1NG9mM3lTck9QSXJEQmFYamR2Z2E3a1M3bnZia2Jsam1VcU96Yk1Xcy1XcjZlLWdvOU81SU9sdjljeVRWaS1FR0JzMDE0YW5uTUFTNDhsbkF2QXQtNTFPbXBBdklxRnp5Vm51M0FUS2ZQTzlQMnlIUzNtd1VHU0Z6U0FpNHhZZ2lTOVA2NWVBemFGcXo3LVV4X3pMeGhkbVlsVWxrenpWMzg40gHcAkFVX3lxTE1KMVk1V0YxX1hNUmY0TC1wektXenlaQWtTeC1JQVhNV0RpTlJjX1hIZWwxc2lIQkxTVmhSLXZRRmVVWk1rS0k3VWt0cmh4NW5TcUJLMjhfLXQ4UEJvQm53cW5heW84MHNLblY2UUs1dWE5YWpJM29GdWRLWjk5UmlDRWZwZ0VFekhmclJnZkVReGZ4Qm9ZUzJWMktXSm5Vcnp5OWZ3MGktc241cGQyWVVTNnphV3phNnZHTVFQcElXQjB1Nlo3Y0ZKS0JzdEdfR0hyYXJzLWxUX0dCUzM0TVJ6bWhQMjFvZkdNaU01WXNRclZVbnA1anlEbXg1V2RhcnFWVlRneVpYRlpwZ2ZkY2owQzVYZEM0ZFB1bUg1cHJCQ3BpU1daTE1YQ3Z4S0dSM3dHUHRpcExRbHU3ckFqTVlwSmh1R2xkaWJ2VEdFZ3RybTJwSjJISHNQb3JrRw?oc=5"
+    "d": "2026-12-14",
+    "h": "10:05",
+    "t": "Napoli-Milan 1-1, Hojlund in ombra e Gonçalo Ramos delude: le pagelle",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nWHBrTndTd0p5S3pndlN0dmRSdnBGcEFYdFZBTXJmOEpNNFNyaHg5WjBsY3l0UkdvYUxrdVI4SW1TZkhSZzcwLWk0MGNnUVE?oc=5"
    },
    {
-    "d": "2026-12-13",
-    "h": "23:38",
-    "t": "Amorim: \"Se il Milan fosse da scudetto avrebbe vinto questa partita. La classifica cambierà molto\"",
+    "d": "2026-12-14",
+    "h": "10:04",
+    "t": "Napoli-Milan 1-1, Amorim difende Gonçalo Ramos: «Sente la pressione»",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HNnVYV1FHY2NYSHA1UlJwTVFYV0g1N3hFbVNSTWc4Y1FKVWk3MHA2OXB5WDdhc0NOMEhpQWJ0cGNDbFU1aUh6c3RCem9tMm8?oc=5"
+   },
+   {
+    "d": "2026-12-14",
+    "h": "10:00",
+    "t": "Milan, Amorim non si accontenta: avvisa i tifosi sullo scudetto dopo Napoli e stimola Ramos",
     "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSTRQSXpRZGM1WDBWdU43Tk00R1VsZVdPNUVqUkEyNVd6M25JTzdocmU3SUs4MS1icjBweUpab0QxSGx0ZTdLQlJ2VlBHekRIX1VNeDV0ZC10bWtxVl9GQS10UjFiLW5ETjJqdWhwOWRGOWNYVUppR0Z3QVFhbXZfYXRUMzAtZzhEMjhndFl0NXVtVVprWmV4TTc1SUF0VDQ0cEktdFBMOGFhMVZDUWZ4OTZzT1FfS19IbXN5Yzk4R0hubnAyUDl5WWpObVhhYXF1MlV5clFDelNXdVlZd0pFa1RvUEZXNkc4RkZmWGE3Uy10cDJxMWJ2TjBMdG5QQdIBeEFVX3lxTE5lR01ZZUJ2ZFRPSUF6U2xCcmhWMWtlY0JfR1ZfS3BRMGNoTEhYNkZicXdnOTE4MVNpV0sxZjN3UWlTRXVNNmZEb05fZ3h4VXJqTXhBdnBPd2QzdEVLNi1HWGNNUHhXYjUtRmY5aERnbkFrUXJXam1WUQ?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTmI1b2s4NFY2djlQMThhZXVaTnRwN3c4MWFodzFybG1XWF81ZGd0Y3E0RElYeXZ6dG9idW9FVURHMFJlMjFRa2RxSVpZeWdMdU9HUUZFa0lzakhUSnI0aXRibFpQMTJSNFJkUHF6UHZ6WV9hUFJsanNXQ01MZWdrZXB1eXF4cE9JWk1Bd3NvV2NtVXBSS2lTbTBydjdtWEZWUENUZGxObzkxVGx1WHJnVmhzRHRSZTJ2X0RFd0NnbmJoOWpBMUJYX08tNXhwRDlzeWd3QmN3Y0pYZ1dEcWxYYi1fcDhoc0FucXdURGstUlRRSGk2LURz0gF4QVVfeXFMTWxkSlROTXptek1obXBBaDdCYUU5Rll1a2txQmFyX25RSC1VRW9INzlnYUpkNENIQi1PWXJjMVIwM2RfS3NNUnVJRFlOaTBxX3diM20wRkdLQm85NzRVOXRPbktqWndkVmI5OWl2RXJsVEhIYmhoMUQ1?oc=5"
    },
    {
-    "d": "2026-12-13",
-    "h": "23:35",
-    "t": "Napoli-Milan 1-1, Allegri: «Dispiace non aver vinto, ma ai ragazzi non rimprovero nulla»",
-    "s": "Quotidiano Napoli",
-    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMnZod0tXM1RYZjFUVS1xUVNySGx2dG9wdXVldDFMY0lXN1g0amRwcm9JOF9sb21nRzFKRHZvR0ZWamhWTllILXdQcm04SGEwWHNoUFpTWVNXOUVJdWdxaThLSElNWFFnWDM3Q2NubjJUMkc0SU5ockZwMDBvc084S2Rta0EwSjNqZ3VJTzhkRm1zM0ZNQ3o1a3NFM25zSVJTRUZrNWNFU1RiZ01WSjd2OWZadm9kWm5zU0xQenE0SXIydm1OT0tNX3Nn?oc=5"
+    "d": "2026-12-14",
+    "h": "09:37",
+    "t": "Le urla di Allegri fuorionda, il gelo con Diletta Leotta su Danz dopo lo sfogo: «Non me ne frega un ca***». La sfuriata dopo Napoli-Milan - Il video",
+    "s": "Open",
+    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQW5Cc1FVTUd5bEM1N1J5VHF0d1Jsc2NPLVFLZ2FCVzBydXJ0Vmw2eVJobnRKcU1oeDlUR05NUlpNTDZDMDE0RkVZakNsaGZuOHotQW51QUlpclJqcDV4Y0MzdXJUZ2RvZUIwbVNpSkZURlZCUkN0RlQ4ODVKaEd2emJ0WEF3d2NNRXU1dHBR?oc=5"
    },
    {
-    "d": "2026-12-13",
-    "h": "23:32",
-    "t": "Amorim: il Milan da scudetto avrebbe vinto a Napoli, ma De Bruyne merita i complimenti",
+    "d": "2026-12-14",
+    "h": "08:20",
+    "t": "Allegri ancora a rischio esonero dopo il pareggio con il Milan",
     "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYejdlVjlncFh4d1NmRzBaX0tkTHgxS2UwMVFhb1Rfb01ZMEtyUndhX1ltMjU3Qnl3b3l5cjZCcFBXNEZ0dUpSY2dsaTNQc0E?oc=5"
-   },
-   {
-    "d": "2026-12-13",
-    "h": "23:32",
-    "t": "Amorim: il pari di Napoli mostra che il Milan non è un vero contendente per lo Scudetto",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HWjlvQ1lteGVkbDdrb042emNadEEtRXI3TEdkU2NUZU5OSm9wMUtRcjg5Wk1ZSExUWldidGZ0M2duQkhvTHRKODBJYll3Sjg?oc=5"
-   },
-   {
-    "d": "2026-12-13",
-    "h": "23:28",
-    "t": "Serie A, Napoli-Milan 1-1: la sintesi della partita",
-    "s": "RaiNews",
-    "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdTM2QmRMaG4xZS1HQl8yQmdwdXVxNTFfQXVtMWtSOWlNdzMtc2Zhc0pRTS1UU2szQlM3cFY2ak5HdEhfQ2xacWlxTjVYVmZ0d1lYbE52QjdHdlF6N0YzUmpHMHExbDhhQVZCd1VkMWJrSUh2eUphWlZCbUZjc3dTSF9YX0dDc212d0EzZnFhWHRvVmZvWUZMWEJmNl9NU0V3cGNmWW83OUl3enVKQVAxUi1KTnZXaVFxdGtuZHE5QUNHb0lBV0J3Vy1WYV9tRjg2MWNtWlN4WEl1SFkzUW85eHc3Z25qSXlpM3Q2ZHpCVWlybkg2RGxqbjh3VGs1V01sdktmc9IBigJBVV95cUxOR2VFRjNNRUlvMDdYZWVaQ01TOHFxa0h1UEVJRlJnSHIxUTcxbnNpSHhCMkQ3a05KdHA2RW5KMFlGeVRkTWZJeU9IWFF5aENOU3hTV0VZcE1sTGpVZ0d1N3Nxcll4MFhqREstOWlwczNnUWthSjJ4ZzhWODl5WnFJSDJnM042RTFSejlkYlFBX1JiUGZZc2ZMaFotaWs2NXBuRUJ0Rjl3Nktvd05FY2JKOWQ1blhoVElaYWV6aV9HdFdZSDBJM0hJSVdEbHhlYXRmNTR1clBHOG1BcEg4RUxCek5oZGJKZ0pOLUZNcmV6LV9FWXFhVEFDQUZPS3g2TU9xbFhPZnVLN3dOUQ?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnZmhyR09ZWDlzLXNvVHlIQTg3dUY3Y2lrLThZdDdBNmlmVFBOZjZjckdPc1A0T2IwbV9Ic0RKYWlpS1ZvZEM3T0FkcDN5TmZBX3lyM19pSQ?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-14",
+    "h": "10:35",
+    "t": "Cantù, escluso il ritorno sul mercato? Brotto punta a coinvolgere tutto il roster",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVGhpZmZhS3NhWlY5NE5MWFh1ZDdfX25wWU16Z0tRTFkzbkpWaHRyTEdWUjE2a29jT2VkS2hqak8xYzRGR0YzOHk1YVRYRTNRbXVJcGlzSFQtV2NSdmtxQmZ1SXBiWVFucTllZ2NoNzdLamtyUmg5SE1DWWd1S1hiTzh1Z1RWbURlZVM2TTlTOUxfeUxIcDlRV080YmpPRUxpUHE4NXI3SDk4ejRBRkhrUnNlM1hrTVNE?oc=5"
+   },
+   {
+    "d": "2026-12-14",
+    "h": "07:21",
+    "t": "Cantù, la mossa di Brotto: tenere “vivo” tutto il roster",
+    "s": "La Provincia di Como",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXZFV011anBRaXc3V2NuMjJZa2lLQXRKTWsteDRMS29FQS02bHB1QjNUV1kxWUl6TDlKSUM1VFVHMUtscUdkSTM0cVR0bnowZTRzUHFkUDdVamc4SVhiRUxMMTNLNEpEc1cyaF9ZOGJsekRUbjhRUDBXZlY1ZklQRGFzS2tfdFZacUlDZnY4YVJKR1M3TEkxYmhSR0JRdw?oc=5"
+   },
+   {
+    "d": "2026-12-14",
+    "h": "06:25",
+    "t": "Basket, Serie A 2026-2027: l’Aquila Trento piega Tortona al fotofinish, blitz esterno di Napoli sul parquet della BC Roma, Verona batte Cantù con 32 punti di Melendez e Scafati beffa la Reyer Venezia",
+    "s": "sport2u.tv",
+    "u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNaDY3QmY0OUlicTNMMjVQcFNsb1BILW5Jdk1TNjBCdkpwcFBSbFRDU25oYllpMnNOdmljSXNyaXU2bHZKUEpTM2ZMRVhJa3Nld003bDRwVkE1Y05HbURabW9TMmVIOHlCb0hmVTNibU1SX3ROdU14RHhtSTFVLVZiUnJZOWFOZlUwYjVTcHkwZVZyMHhrVEE4WGh0Ylh0NzRnWGxkQWgwNnI4bE5Xd2dhUlpMbk9RT3Q4ZlN3SjJldTBCSUFLV2JUT1YwR3k3T2RMcjJvZGdFN2NmcWlkODE0N09adGVwbmNUYzJLS0hVeHc0M252T1pudm5GazhiNmdfWmM0RlNiN1llS2sxb05hU0FpaVozWTV2NE9PZ3JtR2VrWWlLa2wyTzRVRV9lMnpIYlo0UnliNmZMdw?oc=5"
+   },
    {
     "d": "2026-12-13",
     "h": "21:39",
@@ -438,10 +459,10 @@
    },
    {
     "d": "2026-12-13",
-    "h": "20:51",
+    "h": "21:00",
     "t": "Tezenis Verona vs Acqua S.Bernardo Cantù 11° Giornata",
     "s": "Lega Basket",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeENJSHd5U0ZOVTFuNkUzaVhGd0dOaXA3eWZEYVJubnNQTkh3b3hnZ1ZGdXhOaVp6ZkZkemtlcnd2MGNrMnpvN0FXSDhKS1ZoQnNwMW1Sb01GTVd3Zl92dkZvYWNzekw5dDkyY1lpX1dhV2FJTTZZSVp1WHNmYURqXzNsekg3Nk13MDlWcGd3?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnF2RXNWdEM4amx1cGxwa3RRMldqOFgyZmlUNG5zTnlIVUprN0wwNnZyNU9OTFZfTkE1TklYNGlkdjZXVW12QWpoZGxFZEh0Mlp3cndQWlRpZ010U1FMcFJfMmtUelJLd3RuLTZKQ2FkbEVVSm9HQi00QjhyTWJyTk16YWhQSjdCR2QtVFlpMktQME9ZZjBILTBHU3JrUUJ3R3pDcUZrWlRmVFBJdWotaERn?oc=5"
    },
    {
     "d": "2026-12-13",
@@ -463,36 +484,22 @@
     "t": "Pallacanestro Cantù: il CdA mette sotto esame il GM Simone Giofrè",
     "s": "Backdoor Podcast",
     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVzlaRHhjNVh0b3VPS2JyMHQ2eG0wMU9NY21KLWgxci1iYVR5MUhHSkthWEpUcUdQNjZqT3d5MkFqMnFfRHJwNS1pTHp4bTZxV3FJZFc0OTdpOW0tNXZKSU4xMXNDcDdIckpLSFBrZDVTMlgyVEE?oc=5"
-   },
-   {
-    "d": "2026-12-13",
-    "h": "13:27",
-    "t": "Cantù cade anche a Verona: \"Undicesimo KO, salvezza sempre più dura\"",
-    "s": "Backdoor Podcast",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lLTRBMTFZS0gyVUVKTGxaTjBqbjJ1elNZbVZ4azBFSzJWSGIySi1KeEJEYmJhd0RYbXpIZzFTZjVxRURpMWxPbE9yTTRPZDZEQVhnbXVNZ3d1ZFVad1c3WkJnYlRvNmFJN0R2Znh0SEpUM2FXVGxBckRLdm5jd0E?oc=5"
-   },
-   {
-    "d": "2026-12-13",
-    "h": "09:54",
-    "t": "Cantù disperata, i tifosi di Verona consolano quelli brianzoli: \"Non tutto è perduto\"",
-    "s": "Sportal.it",
-    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEE3QmxmZ05yVTIwaUhMUEk0Q0phT2FrOWszamstUXRqN0MtMng0ZXNEQjRiU0hvQmdfWEVRNFNvWGI0aFU5LU9zeTZ1UW1zcVBWYVVBUTlodDAxWFN6X0pGVThxZVpLS1RHVURWRmZuQmwyWC1yUUhOVTJBbGhPUUc5R3BmYjk4S1VtbDk5eml4VjFSN1pBSzZHZmlmWHBFVXlhQTZQbzNYSmFhZEtPQXRXTnlCMUhBUWVCRWUyb1dxcXg0ZG1sQVk4Yw?oc=5"
-   },
-   {
-    "d": "2026-12-13",
-    "h": "09:45",
-    "t": "Cantù va 0-11, Simone Giofrè in discussione: rischia di saltare subito",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVZ1ZDNjRXE2aHBkaUwxbjBNY3VQaF9DQ3FOcTRpWWtjOS1IN1hsbXItSGNtRmRrTnNvODFyQl94UXI3OXpIWXNSWHV2TVJVRTU0MlVubno1RE52MFY3anJwRTJwV3RFT3ZzSGpyb3JMbXBYSlVKQTF2VWxmS19QcXN0ekFLSHVZN0FIRzd0ZUcweTZwVmw1Tmd4Vk05ZGFISEFLaGlWRW1lQQ?oc=5"
    }
   ],
   "como": [
    {
-    "d": "2026-12-13",
-    "h": "16:16",
+    "d": "2026-12-14",
+    "h": "05:25",
+    "t": "Betis - Como: 0-0 | Champions League - Risultati | Corriere della Sera",
+    "s": "Corriere della Sera",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjllWXMxeEwzY25pNDd6bW1ROHpNR3dEeXp5d0pVWkkzcVBTU29Yc2FHcVdnVzZzNjViUzQ5M3QtbElwdnJoTGVaOURULTVqTVJEdjdZUk1FbDJ5QWUzNlRJZmtvTEFaUGx0TjJWWElpVlFPY1I5N2xZbXRaSXU0TmprOXQxajY4eER6WjJBN0NxOWs?oc=5"
+   },
+   {
+    "d": "2026-12-14",
+    "h": "04:17",
     "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
     "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalExWXNrbzBmbmFua3gxUmZ6c1pkMHMya1ZRYU42VkljVi1Fd0FmUzdJQ2c1OFh6VXp3d2lfVXRudGI3TXptR0RRUDlKeW9pSERfTGN3OE4yN0dsbXVhUGZ2YmJUVGxjNDZkUEtlODRkR1YwU3N4aFlsQkhXdEJQZnZ2bFl3Y1QxUU5yWWY1a3E3ZHVrWUZIY0wzZTFhdDVDMXdoQnRGck15RHY5dXg3aGk3ZUtPajVBOTc2Zy1B?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQemhhQk94b0NFLXJzUEpLRTYxc1czRWlhU3V5eDhEdFRPRm04WWZYUVEtLXNJYlRtVl9VLWhTYUdfeWx5NmdRZE84cXl6ck5kM2VjUzRpNlpESVpoakM0Q0FxV0c5TTk2S0Y4SlhCZFlxTXhLWkNScGFzNXpoZmRXdFFmeEcyQ0QwRHFpTDZNdGc5dWkyMjFmS0JXNE9iWVNXZmtrSzJ1UmpmZmRaSXRlbmFFdnRXMUVuZVpuX2dR?oc=5"
    },
    {
     "d": "2026-12-13",
@@ -531,17 +538,10 @@
    },
    {
     "d": "2026-12-13",
-    "h": "09:00",
-    "t": "Tre pareggi chiudono il 2026: 0-0 tra Sassuolo e Lazio, 2-2 tra Ternana e Napoli, 1-1 tra Como 1907 Parma",
-    "s": "FIGC",
-    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUVFaek1NVlZGaXhXd1VCbXVJN2VxRmg1WTJRQnE0WmhpRHhNNXpGdnhmS0hRYlFTSGdGVmx0ZFUyM0dlRGljVDN6SjhNR0s1OWZvcFEtMmJmcHlvRF9tNHhWTWhnNERWZUdFamhlcXIwbGM2VXB1MmtNRm1oR0RrNlpoWVFTUkhfMWJpdWhFTTFtQ1d4RTRiQ2ZCaWl5T1QyeDB4R0lUNndoM3NGMVV5Vy1TLXdDa2hNN015bm0tUnpQNnhHUWE4ZGI3ZjJkcW82ZkNnZVY3LTFxTWMtTGN6RzJfNkN4SXFu?oc=5"
-   },
-   {
-    "d": "2026-12-13",
-    "h": "07:34",
-    "t": "Betis - Como: 0-0 | Champions League - Risultati | Corriere della Sera",
-    "s": "Corriere della Sera",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjllWXMxeEwzY25pNDd6bW1ROHpNR3dEeXp5d0pVWkkzcVBTU29Yc2FHcVdnVzZzNjViUzQ5M3QtbElwdnJoTGVaOURULTVqTVJEdjdZUk1FbDJ5QWUzNlRJZmtvTEFaUGx0TjJWWElpVlFPY1I5N2xZbXRaSXU0TmprOXQxajY4eER6WjJBN0NxOWs?oc=5"
+    "h": "09:25",
+    "t": "Palladino preoccupato dopo Como Bologna: «L'aspetto peggiore è l'infortunio di Ferguson. Ecco per quanto potremmo perderlo»",
+    "s": "Calcio News 24",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3prWnRVUXpoTFVaRnNKdVJrS2hlc1hiWmtmT3lweDF2QWIza2RiQzR0SlVUdWRBWlFUdEFHTzQwMzJIdDJubTBWZnZyNmhKR3VwdGpvVDAzSnhWMjljTXg5OUdmcFNFMWRTZ2ROcVFHZ3JFZXFqeWZyUGhuby1GZFR3UkhrRW8?oc=5"
    }
   ]
  },
@@ -1073,9 +1073,8 @@
    ]
   }
  },
- "updated": "2026-12-13T23:12:47+00:00",
+ "updated": "2026-12-14T10:45:30+00:00",
  "log": [
-  "risultato Napoli – Milan 1-1",
   "classifica milan 3 34",
   "classifica como 5 32",
   "classifica milan_eu 14 9",
