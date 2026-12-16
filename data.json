@@ -102,229 +102,8 @@
   }
  },
  "cantu": {
-  "games": [
-   {
-    "date": "2026-09-26",
-    "time": "20:00",
-    "home": "Venezia",
-    "away": "Cantù",
-    "score": "85-73"
-   },
-   {
-    "date": "2026-10-05",
-    "time": "20:00",
-    "home": "Cantù",
-    "away": "Udine",
-    "score": "84-85"
-   },
-   {
-    "date": "2026-10-11",
-    "time": "17:00",
-    "home": "Cantù",
-    "away": "Napoli",
-    "score": "80-99"
-   },
-   {
-    "date": "2026-10-18",
-    "time": "18:00",
-    "home": "Trieste",
-    "away": "Cantù",
-    "score": "92-72"
-   },
-   {
-    "date": "2026-10-25",
-    "time": "18:30",
-    "home": "Reggio Emilia",
-    "away": "Cantù",
-    "score": "81-60"
-   },
-   {
-    "date": "2026-11-02",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Olimpia Milano",
-    "score": "82-95"
-   },
-   {
-    "date": "2026-11-08",
-    "time": "16:00",
-    "home": "Maxima Roma",
-    "away": "Cantù",
-    "score": "99-87"
-   },
-   {
-    "date": "2026-11-15",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Tortona",
-    "score": "92-106"
-   },
-   {
-    "date": "2026-11-22",
-    "time": "17:30",
-    "home": "Scafati",
-    "away": "Cantù",
-    "score": "83-67"
-   },
-   {
-    "date": "2026-12-06",
-    "time": "16:00",
-    "home": "Cantù",
-    "away": "Varese",
-    "score": "86-91"
-   },
-   {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "home": "Verona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2026-12-19",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Trento",
-    "score": ""
-   },
-   {
-    "date": "2026-12-27",
-    "time": "12:00",
-    "home": "BC Roma",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-03",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Treviso",
-    "score": ""
-   },
-   {
-    "date": "2027-01-10",
-    "time": "",
-    "home": "Virtus Bologna",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-17",
-    "time": "",
-    "home": "Cantù",
-    "away": "Trieste",
-    "score": ""
-   },
-   {
-    "date": "2027-01-24",
-    "time": "",
-    "home": "Udine",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-31",
-    "time": "",
-    "home": "Cantù",
-    "away": "Verona",
-    "score": ""
-   },
-   {
-    "date": "2027-02-07",
-    "time": "",
-    "home": "Varese",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-02-14",
-    "time": "",
-    "home": "Cantù",
-    "away": "BC Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-07",
-    "time": "",
-    "home": "Cantù",
-    "away": "Maxima Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-14",
-    "time": "",
-    "home": "Treviso",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-03-21",
-    "time": "",
-    "home": "Cantù",
-    "away": "Scafati",
-    "score": ""
-   },
-   {
-    "date": "2027-03-27",
-    "time": "",
-    "home": "Trento",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-04",
-    "time": "",
-    "home": "Cantù",
-    "away": "Reggio Emilia",
-    "score": ""
-   },
-   {
-    "date": "2027-04-11",
-    "time": "",
-    "home": "Tortona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-18",
-    "time": "",
-    "home": "Cantù",
-    "away": "Virtus Bologna",
-    "score": ""
-   },
-   {
-    "date": "2027-04-25",
-    "time": "",
-    "home": "Olimpia Milano",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-05-02",
-    "time": "",
-    "home": "Cantù",
-    "away": "Venezia",
-    "score": ""
-   },
-   {
-    "date": "2027-05-09",
-    "time": "",
-    "home": "Napoli",
-    "away": "Cantù",
-    "score": ""
-   }
-  ],
-  "standing": {
-   "pos": 16,
-   "pts": 0,
-   "g": 10,
-   "up": {
-    "n": "Scafati",
-    "pos": 15,
-    "pts": 4
-   },
-   "dn": null
-  }
+  "games": [],
+  "standing": null
  },
  "news": {
   "milan": [
@@ -371,11 +150,6 @@
     "d": "2026-12-16",
     "t": "Como 1907 - Lecce | Info e modalità di vendita",
     "u": "https://comofootball.com/como-1907-lecce-info-e-modalita-di-vendita/"
-   },
-   {
-    "d": "2026-12-15",
-    "t": "Como 1907 e RHUDE presentano la Collegiate Collection",
-    "u": "https://comofootball.com/como-1907-e-rhude-presentano-la-collegiate-collection/"
    }
   ]
  },
@@ -383,62 +157,69 @@
   "milan": [
    {
     "d": "2026-12-16",
-    "h": "14:00",
-    "t": "Ronaldinho e gli auguri a tinte rossonere: \"Forza Milan sempre\"",
+    "h": "20:39",
+    "t": "Napoli-Milan, rissa finale e retroscena BordoCam: Ramos, Allegri, Amorim e De Bruyne | DAZN News Italia",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSl8ySDlqa0NWSDlKbVlsNmFMSFRIVHBOMnUzSXo3M0hfU1FUM2RsQTNKbE5vdjNvZzZXdjRIMlF4NjJpbFVDaDFRMFA3OE9RMm1zbjJsN3lvTDNfbHBwZUtXMXRGRi1IWGRZTWM5MWhQRW1RZzBfNWcwbmtIQVR1Qi1qaVVpLVc3Vnp3VEU3RUJLODVKYV9DT3MwUnJSa3RpR0U4dXBIUE9ZalY3TzhaVTFzN25RZElKdXdDQ0FB?oc=5"
+   },
+   {
+    "d": "2026-12-16",
+    "h": "19:13",
+    "t": "Milan, primo giorno di lavoro per Krosche a Milanello",
+    "s": "Sky Sport",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CRlZpbHZTbC1HdVRWaUFLYU56UE9SZGFzRGV6eDAwVHpvQlVjSzFud0N3X3A3XzRXRzc2emZBWE5yeG1OUk4zZ0lDMVlhMlVLRWQzTkdESnJKN2ljM29BRmVTSDNXN2x4c01WODZjOGk0VklRQllzT2E3TGNxQQ?oc=5"
+   },
+   {
+    "d": "2026-12-16",
+    "h": "18:39",
+    "t": "127 anni di Milan: il regalo dal mercato",
     "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVUpBNFNtR3UtdFREZFhfZ05TZXMtZS11azFJZFM5em1rZkhzeWFBRXRBT3FJYU9ORWxfVlNUQWpRa01NOVU3YkFVMXlERElQM0hMRmU5alpuamRDQ0EwakVKT01mRUV6d3o2ZC1YbmdwRFJhVmRSWnU5V2d4aHhLN2ozWjZYWGx0ejdLcl85ZVktbjBXNmlrT0VPdG1GNnFaU292ZUVEVTNxLUVkMWZiUEtmd3FtalU0ZTVTM1JwZ0x0WjFTbm1jQ9IBeEFVX3lxTE1YcThJdDdiRFFsVmVVNFk0aGN6d2dLNU51RXZLdTZpRDJXMTlNaVA2ZjZYbEZ2TDZZdXZYZkg4U3A3M2JtZnVia0dHcWY0TXhwbWRoLTdMMFo0VHFlcUQtMktGTVVwMGhUMG9vR2RIU3hOUmdkQkhuYg?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjl6bFJNaHBwY2Jub2NhOXMxYjRoT2MwbTVFS1NCNjRINzA4aTFUbGJ4N3hhcHZOa0dpMnhSOThzTmxObkZmMDlkaXJaeVpGTUJheXRoT3UteE95UmRCUHRMeHJYcnZuaXBxc3JzSjBKLWg3UVdRQ3JSd1JFSHNfNzRnVGlRenBuMmNSQjRqLU5xNFBLSGRmY0RWWWlJS29ra3Q3VVZaVU9EeEM2Y2FXRU9EeUPSAXZBVV95cUxPQk5LUy1sZFc4WXRlQVpoVlBBX2JkaURuMktKa2JFdjJqM0N6QlMtRmRndF9oMUpIemw1ekJqYUdHZzB2WGV0bDR5bWhubGx4MFVHZzlwR3pGM3BVQTBYdEpaaTlEQWZPZVpudXZ2Y25ieXA2Zk5B?oc=5"
    },
    {
     "d": "2026-12-16",
-    "h": "13:08",
-    "t": "Serie A: c'è Colombo per Roma-Juventus, Marinelli arbitrerà Milan-Como",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSEVBWmRaQzdTTDAzZldKLVdXTTNUNlJ4eXVpaldtWW85OXJoSjJwMjBvbDZuS2xkcTBmMllqZmljaHFreF83dmRadHRYb2VuRXZPbjBOZ0xEdDREQm5jYlhLWnZvVUxEMTNYM0g2R2tGZHluaGw0N0xkRlNBaGtfd0VtQ2hWUzhyN2tHS2hBSk8zRmtIeW5NRFl4dnotcWZCS1hXNmxyZzl6Q21CU2Z2ME0wV3BDUXZIT3h4VGJOU0tvcFZiVXplSU93dEV6bEN5Uy1WZWJTRmcwOHhUbWRNVndhaFZfeXNsV0lYcU9XZTMzalY5MFRkdDd30gH_AUFVX3lxTE9QaVRQcXk5N0laOWRxYkRKSHMzNTNZcXJBWDhDa1NnRVpWYU82dmtyZ2JKaFNPU1p6UjZ4WlFwTWpsaGlkMUxEUFFmd2xGMERtdFNtaUV1YzFQWEN3UWNDa2pkWlJLLUNWejFEUEE3UHFQMmlaNzZSZGxUaXE4SW8zaE41eWZaWjFxaEtISW5MbkthMVNZQ3JLQmNkNUo2YlI3elJOaXpKOWRnbGhGYnBWQWVVRWdiYjJRTU5JdkdZVXNONWEwSVN3dWM5VjhfNWpiR1dHODJ5TDJxektSZ0lRQUMwQ2JNeHNCRE9NdUpNMzB6Zjh6bUJIN1gwT2VZRQ?oc=5"
+    "h": "17:36",
+    "t": "Milan, Mourinho chiude le porte a Endrick: \"Non andrà via dal Real Madrid\". La risposta agli agenti",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVHJTRXcyYUlJSW1jaHJoNGJuVHdHSFhDVkRuZDcyX2xaZFlsbFdCWFFRc3VnNFA1Tl8yRTJwZXRXUFkzZ193REx0WjVjbHY3OGU5azRQUWVncTdfc2ctamd5NGZzSVBoV3c4QTIzby04ZlBIV3BKXzRsUlBHVnFDbHZFY1lMR3hoLWRNeTNQSjNsLUV4QWRfVm5CbWhXMkYzZ21XT2FWNmJkcXVhTWM5X3l3N0xYekhYZEtzSXNua0VITlotam5KY0V1NUdoejh5bkROejFvdE5mVU02V3I2WDdhUk5qSFVkVUYyQWIxelNZdw?oc=5"
    },
    {
     "d": "2026-12-16",
-    "h": "11:23",
-    "t": "Allegri furioso dopo Napoli-Milan: «Ho aspettato 16 minuti». E niente intervista a Dazn, poi le urla in sottofondo: ho vinto scudetti",
-    "s": "Il Messaggero",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeW5JTlJWc0JoRUFXaWw1dVJDdl9zNzlTYV9BOWJKQ3B5VEhIUE1xbGZodWJXMWgxRlI4WTBvWDc0cGl5aVRaQjhxd2YyVjU0VUg3QW9ZeXNORTVQYzdyUERseWJJbzhRZ1lzNlIwczNjM19zYmZUdnJEeWVZcy1sNFlLeXRGb3N0QUhhaHRVZ0JldnJxMmRVekRpaG55N2p5VHNiZFQ1VGTSAaQBQVVfeXFMTm1YcHVSYWQtRGJySHNlQVhBajJ4M2s5MWJwc3dBMlVhRDFpaXlPQ3JGMmt6aHdsVDBmemREVkZMTTN4SVhfd190MXhlWmxJOEd4cFFXTHBhR1pmY1k3WFZ2M3NrRlRQY2trcXo4MUREWmwzLWNDZW5iWmpra0EtczNCaks0czY5cVdRdEl5VndQTTV3UDljTjljcmtjSURTWHZwc1o?oc=5"
+    "h": "17:00",
+    "t": "Milan, l'agente di Jashari in sede: il punto dopo l'incontro con la dirigenza",
+    "s": "Gianluca Di Marzio",
+    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUZ0bE90NG83R192Z3dwWkJXa0NqZ3JGUzdEdnUxSFhFanRJY1ZFQndsSmdJVmhOUWdRQmZ6dDBpU0tjWlBiSzloU1FLSlRFMnF5VkRXR1lyTDdZR3hqeFFWTFNhNTN0enFOdjFHZ2toaEhYa1gyZ2Z5akw2Uk9LaVhybWZwYXBj?oc=5"
    },
    {
     "d": "2026-12-16",
-    "h": "09:34",
-    "t": "Romano: Tresoldi tifoso sfegatato del Milan, ma a gennaio la pista è fredda",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zRGhlQUFORWlpT2xMLVdZdmZ2SUtrdmc2bHVGZ29YQWhZbDVKc28tdE9KeEJpMmtqMGZyem9OZ1lVeFZ1NHl4elNKVzZ3eDg4cVoybzljcw?oc=5"
+    "h": "15:30",
+    "t": "Milan, chi si rivede: Loftus-Cheek è tornato in gruppo, ok per il Como",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd0tpTnQteWRfSm1YTFFCUkxfNXoyN3lmSFRHZW9aekJOUVFWcVVPN016QU5zc005Mk1LVEVEQUtFTFpVMzFCRTh3V2xfRkZhRnlJamd2VFB2SVBLaVIyVy1BcnV1Y0NxaEtNSktHZnlaZXZFNXNISEpjcVlPRUJtMm8zbkJXUHUyUzdyT0pEWDhhcTdQMnRrRlI4Y2dWZUhRcmFsOS1vMUM2S19CT1FkS2hheC1xaVlaV2Z0YU9GNmRaOVBfWUNfVmpKU3BFWHNTNXfSAXhBVV95cUxOTXgxcGZNbkJUX1RYS0FDOVhzNlFvYzlGTk1Wc0VzNDRfTm1vaUxDU0JFTGNCOWhIWGlzMEI1anZfLVZxb040U0R6VDB6S18tRjVONjEzMWYwelM0Y2k2WUw0YWxtX1ItUmJwTHdKcThJaW1hNDhWZ2k?oc=5"
    },
    {
     "d": "2026-12-16",
-    "h": "08:43",
-    "t": "Per il Milan si fa strada l’ipotesi Kalimuendo",
-    "s": "Corriere dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVJNdTQ4bVk0bDFIZ094cTUxTlg1RmIwNnNTS3dtLWZLeGFXZWZPOXl0MEt4eWItejdQUjdIVDQ0bzhyWjMtNWxXbEtkQkxLelVxOWZTZG1aVWJVNWVoTUNZRURhRkh6N1FqcHNuUFBmRGhraHpPdFdjMGN3dkkxOEszaHRiamhsWktyRV81cWNaTjN4SHRZUTdaTC1KM0t1UFlJdUF1N3E0OUtGT3dnVG5kMlcyNGZkdkV6Z0V0OU5tbXN6ZEpTWkdzUkVxQdIB0AFBVV95cUxON1R0TjVnckxiX0xIc3lBNk04eDJKMWVQMlptNERya2EtX1d0ZzBLSWlNaVZSY3JtVi1VOW1ZVFc5dzh2NGphcXduVzVCcXlvQ2NGYjlyOWhMMEM2UnFXRFVaem84aU5DcW9NMldLbkd5UEZldlR2dEQ2d1hlUlNCRmtpdzhvOUR0U3ZjUXFPWVdJcDg1bjR3LWk2WkpwZ19MWXlaelM5ekowRnZES3N3WUl2dVFPZGZYeWRTbkJhSFpScWpBcjJCLUZkRDk1dmEw?oc=5"
+    "h": "14:14",
+    "t": "Milan, i numeri della difesa sono record",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM09fTHc0QmhXajhiTTFpZEJYcXJaQjRPY3NXUUxaZDhYcEd2RVdaaXYzOWZpQkxIS0pTWV8yQ0hxemZzNU1UeGN6Z201SjNQNktWeldNeHRsZldLcjdTdU03M1daTVB1VDBEZGhDV3FKQUYzUTZMOHBtTklBNERsdXgyVHFnX1BJRlAwMDZSbEc5WFRLd3pteWRoeGkzMXp3UVQxRnF4VklJR2wtZ0Y1XzFFZjDSAXZBVV95cUxOV1hTX05wWlZudkh2d0UwNEwwdThRbEIwdjh4SmVqYzl0MkVCNFdsOFppT3BHZE9XVnEwRFZSWEJrXzJGZ2hTWjVyMERZTkJaeG9fUG84bjVhcmp4ZFJibU9td3hGQzRycEQ1Z24xcW1rOWNieVZ3?oc=5"
    },
    {
     "d": "2026-12-16",
-    "h": "06:00",
-    "t": "Milan, 127 anni di storia: da Herbert Kilpin alla leggenda rossonera",
-    "s": "Mi-Tomorrow",
-    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51WU5sM3ZYWU5PZldMbUpPUUFpRlYxZlA0QVNTX29lOVhpaG1zNGpPXzVtdjdsZ2tJRkFrQzZkMmQ4X2MtOGVCUlpuOUxubDktaE9mUk9ZWmx2MjhFRElVMjVIcnlOTXA5?oc=5"
-   },
-   {
-    "d": "2026-12-16",
-    "h": "02:18",
-    "t": "Allegri urla in diretta a DAZN dopo Milan-Napoli: \"Me ne frego!\"",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05NFRWWEVxRVVIWlFHWTFTLW9pQm9UNkdMYzhtR2hzZnNSakZabTM5UUdxdmV6emFQM0x1LWFaa25GTmF3ZVRiTXNpbkl3cnc?oc=5"
-   },
-   {
-    "d": "2026-12-16",
-    "h": "01:02",
-    "t": "Milan, Krosche al lavoro: Scaroni gli dà pieni poteri da CEO of Football",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sTk9YQmVNWnlFczdfLWg5ZU1MbGRTbGwyNkw4dmlDbEtTVUcybldUX2xmb0hQNzRHTkhqbVJMTERwYVB0cXZCYnRwNGJxZkk?oc=5"
+    "h": "14:01",
+    "t": "Milan, Loftus-Cheek ci sarà col Como. Anche Krösche a Milanello per assistere all'allenamento",
+    "s": "Gianluca Di Marzio",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR1J2YkZJZG51WTc2dENBUkI3U2NYR05JSjBsMDVudjl2WlVMMWZycGZPZVlwdGthVDJmM195NzVLeEdzWmp4Y2tpQVMyNGh0dHIzS3cwSGNaVkpWUXJqZ0JrUU9XT3JzbjUxVWVBQWJmWkNIWHA2X21EcHdNUjlyQzQtRjhTc2t3ZlA2NzVEMkNubHZDZUI2cmxscw?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-16",
+    "h": "21:30",
+    "t": "Blitz animalista al Paladesio per l’orso Papillon: appello all’Aquila Trento, in Brianza per il match con Cantù",
+    "s": "Il Cittadino di Monza e Brianza",
+    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORmtoNHk5TUhLdGZ4UXpHY2pCZ3hEb0hSQzB3aU1uMDBVbXpkQVhoQkROWnJsSjlrdTQ1aHhRR2FaN3p6MXQxb25XVnRzdVJING5zbm9wZlo1T0dsdWRvaUFGVm5zalFuYXBCdWRpVzVlb0Q0azQxRE5MN2xCNmp4bWJlQVBEVFVYOEQwQlh0eVBKLURJWXMtODM5RTBfaV92alRIZmI2RVJBVnRZcmdyU3c2eVpMQ2lUYm9lSC1MWjlXWWx6VFlLMGpiejFDWFkzWlRRQjdZUG5KaV9sUjMzeWgyc3c?oc=5"
+   },
    {
     "d": "2026-12-16",
     "h": "11:01",
@@ -487,16 +268,30 @@
     "t": "Pallacanestro Cantù, Simone Giofrè verso l’addio: Gracis e Portaluppi tra i nomi per la successione",
     "s": "Sportando",
     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2dfSzlNc0hTRFlxc3JqR2h5ZlpCejdMZjBHckZ5eTV6cXFvSVNud1lEbFFoTHhTb3I4dmxuSGNjaWF4U2ZpdkFKS2xCaXB6UlpSSTRzckVzRzQzZ2kyaDJUTGIxbUNxTmVhSjlsSjdxSlFIODhoSVJoMnlCMDd0SWlnTmpScTR5SmgtOTJMaFNQYVotU1NFNFNFMHY0dTZQak1vb0xHYlRFNEstQ2xnZGpZVzdKS2d2UDdJRkVUODlIYTZs?oc=5"
-   },
-   {
-    "d": "2026-12-15",
-    "h": "09:29",
-    "t": "Cantù e Giofrè separati in casa, si cerca un accordo. Due nomi per la successione",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdTlsMUszbDQ1Zno1UzJWRW0zMzJLWXBmN0JhVGF0MjRIQmoxNU41dVdfT3NUQm1fVF9WT3BEd3l1Tk1nX3BGeVpMTW1SNjBGcTI1SEUxbk9PVUFOTEx6T2tES2dzS2FqR1VEQkFLTWd4ODJ1YlIzYUR2US0xSE9FSklVVC0yVjhvS0IxcUVWU0dOcU00dkpkUTFsLW1SVDMzSml4NmVXOEhlZG1fc0JKZ0poWUlteFls?oc=5"
    }
   ],
   "como": [
+   {
+    "d": "2026-12-16",
+    "h": "18:41",
+    "t": "Como si fa ad odiarti?",
+    "s": "Rivista Contrasti",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MNjc1SjZybThPanJsYVF4LWNLMTlpWllxbDRHV3huc1VpWkVxd0FqelZ0QThqYWsteFhQenprVDRoUE1scnQyWkdoSW9YMXZtbXZCM2hjQl92OWlMcWNwMGxhanc0RXluM1dHUUFTWmdBaHpvWlQwb2FaUkM?oc=5"
+   },
+   {
+    "d": "2026-12-16",
+    "h": "18:18",
+    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
+    "s": "La Gazzetta del Mezzogiorno",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObTQ4MjlsYks3TEdYZHZYcFJrTVZMUnhQaDRLMHQ5UWVTZWdsTm9Qd3Q4SFRxY0lhcHlCWXAtX0kxSUxfZTVOQ2VqUHJKWEtEQlFUbUNzdUdibE9sUUN2WHdNQTlLb0pOQ2lkU3h3NnhhQTVmby1hd29ZOFBUTEZBQVFrRThKaXAyWDlZYzJtLXA2ekxNelM4WE01RTZwRW1iN2kyWEZRN0NnaHZXY3lqV2lZZ1hyVlQtTjR2Y293?oc=5"
+   },
+   {
+    "d": "2026-12-16",
+    "h": "15:49",
+    "t": "Como 1907, grave infortunio per Giacinti: operata per la rottura del legamento crociato",
+    "s": "TUTTOmercatoWEB",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSi1UM05aYjBZcVloc0p2WXdXQk0zV0FDbWNaTTFlcHVPRTktNjd2WkpIN2xwMnlfX1lFTk5KOW5sbnA0VVctWGZBd0RjWGxHazZpQ2lqblhBQ3E2dll0aEVPUmNybm52WUtwc2FEYUYtSmV6N1E5ZExtTkJpUzlrcGRkMUJVcDc1UlpYYVY2cmEtTlZXQS1OajY1YzI2cDJRS1pfTHk0S2tXLUV2bFp6UDVja0ZvdFRKb3cwNzdPRVlZd1ZnMmVr?oc=5"
+   },
    {
     "d": "2026-12-16",
     "h": "14:19",
@@ -510,20 +305,6 @@
     "t": "Serie A: c'è Colombo per Roma-Juventus, Marinelli arbitrerà Milan-Como",
     "s": "ANSA",
     "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSEVBWmRaQzdTTDAzZldKLVdXTTNUNlJ4eXVpaldtWW85OXJoSjJwMjBvbDZuS2xkcTBmMllqZmljaHFreF83dmRadHRYb2VuRXZPbjBOZ0xEdDREQm5jYlhLWnZvVUxEMTNYM0g2R2tGZHluaGw0N0xkRlNBaGtfd0VtQ2hWUzhyN2tHS2hBSk8zRmtIeW5NRFl4dnotcWZCS1hXNmxyZzl6Q21CU2Z2ME0wV3BDUXZIT3h4VGJOU0tvcFZiVXplSU93dEV6bEN5Uy1WZWJTRmcwOHhUbWRNVndhaFZfeXNsV0lYcU9XZTMzalY5MFRkdDd30gH_AUFVX3lxTE9QaVRQcXk5N0laOWRxYkRKSHMzNTNZcXJBWDhDa1NnRVpWYU82dmtyZ2JKaFNPU1p6UjZ4WlFwTWpsaGlkMUxEUFFmd2xGMERtdFNtaUV1YzFQWEN3UWNDa2pkWlJLLUNWejFEUEE3UHFQMmlaNzZSZGxUaXE4SW8zaE41eWZaWjFxaEtISW5MbkthMVNZQ3JLQmNkNUo2YlI3elJOaXpKOWRnbGhGYnBWQWVVRWdiYjJRTU5JdkdZVXNONWEwSVN3dWM5VjhfNWpiR1dHODJ5TDJxektSZ0lRQUMwQ2JNeHNCRE9NdUpNMzB6Zjh6bUJIN1gwT2VZRQ?oc=5"
-   },
-   {
-    "d": "2026-12-16",
-    "h": "12:25",
-    "t": "Scheda squadra Como U20",
-    "s": "Tuttocampo",
-    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnVIU05lbVhHMDdoM2VieVFtaHFlWjJhaWJubm9WVEJGcEVnWURqRGxQREx4MU5sSGpRODNhYTBGWmRCSmJKUUFvRktKVUhGWkN6VEJ5RzhleHE0VURKd3VzYTVmTExOWXM3bVZmZXpxa2NwNGpEZ2pPd2x1VTdseDR4MmdSV2h1?oc=5"
-   },
-   {
-    "d": "2026-12-16",
-    "h": "12:17",
-    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
-    "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1lfSjRPLWVMY3p6Q0U2TGFkRHlfSVQ0eGRLLW1QdUdzN2NyNmlqdXFGRnlPSEdpcjk5N3o4cEpoZnZubC1HQ25VNVY2anl3enFGTjlCbVBnZlF3MHZKRjZBRzZxZmlyejE0WVY2QmxOdHhSVXBrMWkwczdUSUNlUTYtMXFQRVNzLTR3V2VNOEVnX19ZNWlGNk96MER1em5GY096NVdydHV4NWpxUHNjdi1JanZEckNIbTRVNFJn?oc=5"
    },
    {
     "d": "2026-12-16",
@@ -541,17 +322,10 @@
    },
    {
     "d": "2026-12-15",
-    "h": "22:01",
-    "t": "Como, anticipi e posticipi del mese di gennaio",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRUhqUWNkbXNDWVBrVzVZMGMyanBMX09EVm45S01QbnF0ZG9IcGc2MTJuZ3AySFZPZUdsRktJcDBZcEs4NXBmQk5maEJfUnJIa2dUYWxqMExKZ1dSNFpxUGdYdHFEd203NUIyMmNLVE9SS19TMnZHNXZmSDFlcWNvS3BTd1dyZlNLMHBBM0JvYk9TSEVHY3lRcVkweTlYQVh6LXVzVjBzbmFNTTFEcFVOZW0yc3dJNlZ0cGZpeXJpX2RiX2ZvNHlZM0d2c1Ixdw?oc=5"
-   },
-   {
-    "d": "2026-12-15",
-    "h": "19:14",
-    "t": "Como - Juventus: 3-0 | Serie A - Risultati | Corriere della Sera",
-    "s": "Corriere della Sera",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRW45U0E4LTNDMHhmNVpPRy0zM0d0WWlYVXN5amhrUHRJSkU5SlFUS0VGbFFqa2stZ1M2cEo1YzlCekJqNWJ5T3NKMUowd0ZnN014NUNfa0l4RXZrVFo2dW4zeVBJcDk0aVhfUnptNTJNNVJENzN4QUR0cnNpR01TOHNsMmM2Mm1IUlhJ?oc=5"
+    "h": "23:12",
+    "t": "Zirkzee al Como, occhio al clamoroso ritorno: apertura del Manchester United!",
+    "s": "Football Addict",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPS2VFX0p4VWFLUDJBVHFYZ0c3UDcybTdOODY3OFgxdS10RnBmRjZTMTd1SjBjN1RidWFaNC1Pa0lnUndmZXRrTzFtOTBXVE1jSHdNZUxSWFc4WnZlYVJPTHFzaFdNV1BrdWh5NWtHUVV0YjdCeEhtWTV4Z2FvY3RZLUFzRDBnRllXbDFtX0dyQ2ItbUJHcUNnMUtXUWxJOE90RlU3bzVGdXNTenpHN2cwTnJXRmJNSWRuMm9tV1NUUWpfXzJZLUU3WkU3ZUxaY0FZWjAzQWFlLTFxVHZjYkE4WmpUNGgyTTZmM2c?oc=5"
    }
   ]
  },
@@ -842,7 +616,7 @@
   "2026-12-19|Milan – Como": {
    "1": 37,
    "X": 27,
-   "2": 37
+   "2": 36
   }
  },
  "lineups": {
@@ -1083,16 +857,16 @@
    ]
   }
  },
- "updated": "2026-12-16T14:50:04+00:00",
+ "updated": "2026-12-16T22:24:35+00:00",
  "log": [
   "classifica milan 3 34",
   "classifica como 5 32",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
+  "cantu 0 partite None",
   "notizie milan 3",
-  "notizie cantu 3",
-  "notizie como 3",
+  "notizie cantu 0",
+  "notizie como 2",
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
