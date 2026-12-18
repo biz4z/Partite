@@ -102,229 +102,8 @@
   }
  },
  "cantu": {
-  "games": [
-   {
-    "date": "2026-09-26",
-    "time": "20:00",
-    "home": "Venezia",
-    "away": "Cantù",
-    "score": "85-73"
-   },
-   {
-    "date": "2026-10-05",
-    "time": "20:00",
-    "home": "Cantù",
-    "away": "Udine",
-    "score": "84-85"
-   },
-   {
-    "date": "2026-10-11",
-    "time": "17:00",
-    "home": "Cantù",
-    "away": "Napoli",
-    "score": "80-99"
-   },
-   {
-    "date": "2026-10-18",
-    "time": "18:00",
-    "home": "Trieste",
-    "away": "Cantù",
-    "score": "92-72"
-   },
-   {
-    "date": "2026-10-25",
-    "time": "18:30",
-    "home": "Reggio Emilia",
-    "away": "Cantù",
-    "score": "81-60"
-   },
-   {
-    "date": "2026-11-02",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Olimpia Milano",
-    "score": "82-95"
-   },
-   {
-    "date": "2026-11-08",
-    "time": "16:00",
-    "home": "Maxima Roma",
-    "away": "Cantù",
-    "score": "99-87"
-   },
-   {
-    "date": "2026-11-15",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Tortona",
-    "score": "92-106"
-   },
-   {
-    "date": "2026-11-22",
-    "time": "17:30",
-    "home": "Scafati",
-    "away": "Cantù",
-    "score": "83-67"
-   },
-   {
-    "date": "2026-12-06",
-    "time": "16:00",
-    "home": "Cantù",
-    "away": "Varese",
-    "score": "86-91"
-   },
-   {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "home": "Verona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2026-12-19",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Trento",
-    "score": ""
-   },
-   {
-    "date": "2026-12-27",
-    "time": "12:00",
-    "home": "BC Roma",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-03",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Treviso",
-    "score": ""
-   },
-   {
-    "date": "2027-01-10",
-    "time": "",
-    "home": "Virtus Bologna",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-17",
-    "time": "",
-    "home": "Cantù",
-    "away": "Trieste",
-    "score": ""
-   },
-   {
-    "date": "2027-01-24",
-    "time": "",
-    "home": "Udine",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-31",
-    "time": "",
-    "home": "Cantù",
-    "away": "Verona",
-    "score": ""
-   },
-   {
-    "date": "2027-02-07",
-    "time": "",
-    "home": "Varese",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-02-14",
-    "time": "",
-    "home": "Cantù",
-    "away": "BC Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-07",
-    "time": "",
-    "home": "Cantù",
-    "away": "Maxima Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-14",
-    "time": "",
-    "home": "Treviso",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-03-21",
-    "time": "",
-    "home": "Cantù",
-    "away": "Scafati",
-    "score": ""
-   },
-   {
-    "date": "2027-03-27",
-    "time": "",
-    "home": "Trento",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-04",
-    "time": "",
-    "home": "Cantù",
-    "away": "Reggio Emilia",
-    "score": ""
-   },
-   {
-    "date": "2027-04-11",
-    "time": "",
-    "home": "Tortona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-18",
-    "time": "",
-    "home": "Cantù",
-    "away": "Virtus Bologna",
-    "score": ""
-   },
-   {
-    "date": "2027-04-25",
-    "time": "",
-    "home": "Olimpia Milano",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-05-02",
-    "time": "",
-    "home": "Cantù",
-    "away": "Venezia",
-    "score": ""
-   },
-   {
-    "date": "2027-05-09",
-    "time": "",
-    "home": "Napoli",
-    "away": "Cantù",
-    "score": ""
-   }
-  ],
-  "standing": {
-   "pos": 16,
-   "pts": 0,
-   "g": 10,
-   "up": {
-    "n": "Scafati",
-    "pos": 15,
-    "pts": 4
-   },
-   "dn": null
-  }
+  "games": [],
+  "standing": null
  },
  "news": {
   "milan": [
@@ -372,18 +151,46 @@
  "press": {
   "milan": [
    {
-    "d": "2026-12-17",
-    "h": "23:54",
+    "d": "2026-12-18",
+    "h": "08:12",
+    "t": "Le probabili formazioni di Milan–Como",
+    "s": "Sky Sport",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWdueFlHdFpoVFZtZTFLdEt6OE5JczNqbXpmRUNsRXpMWTZhbWlsZWJCZ2tBOWd0OG1JVDRpSng4c29IbUllNC1RVExxb1p5dU5kbmp1NlBsTDVqSTZsQlg2Wm1uR1hvU3BWM01ocXR1TDhsQWdDRlZuSzVBXzA0SjhBUXlnRXl6R0E?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "07:04",
+    "t": "⚽ Milan-Como: dove vedere la partita in diretta TV e live streaming, orario e news in tempo reale 🛑 Calcio Serie A 📆",
+    "s": "Musicletter.it",
+    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOelJzYTFBUGk5amxKc094Qm9Zem9PS0oyTnIxeW1aX3dncjBHb0VtQnBKQkVyS2RZUFpwU2dZc0tMajFsMGgxSGI4RXpuSUxYU3lvcU5WVXB2WkE0ZFd4bV9VSEFfdzNjcWhZT1dnNEdsMDkzMXp5cFV4RF9KZFFSZEd6VXYtcUhrLWlaNDcyU0tndmdHbGpsam1mLW5udjkwVHZWQm91TEwtaVhGVDdHSWZsSU04Vmd6UmNvcTBEeFZtUnItS3JTeHc5ZmFNM0pvTi05Q0VRa0dBTkF1My1WSXRyN0ZFSXM?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "04:23",
+    "t": "Live Milan - Como - Serie A: Punteggi & Highlights Calcio - 19/12/2026",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORW1mbkNzUG0yYVlaWDV2QmR6UnpHWWk1cFlRUXVydWxKY2xWZE5LczRFMTljSk5QSi1jaWNxanhaZk5CTHRUNEgwT25BZ1RQSmpLLXRBVEd2b05zVnA1SkdoTHk2Q1JVM0xmS3B1TmRLc3JJTTA0WFBiTGhxdXdkUmMybjZPSzhkTFg0?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "00:02",
     "t": "Endrick, assist al Milan: \"Basta. Voglio andarmene dal Real Madrid e tornare a giocare\"",
     "s": "Eurosport.it",
     "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPOXl5al9xNHpVcjFSVHVrYlN3RU1RWlJoVjF5ZFdST2FUZzI2N09iV2stQWxuemtqcmYyMkQ0UjdiZGlIX1pJU2FZSlJ2X1ZTOE1TMHRneWUyWTBLajVmUmpkOU5XYmhJM3huUXZ0MWFqQTg4STV0d2pxMlFUSnJMT3h2UWtBWHl4elVDVFRIa1BGdU9wWDRTVTd4WUlCNVJDcjY3ajJvbGM4Q1ZtaXk3Z0twRG9fMEdzLXN5NkVTT1p2MVhTYzBJMGhnRFJSVGhZTy1lWFNQN08xemMxWW93YTRZanpxbTd4M1JodzQtckxoMms3UGdNNDhCdl9qc3RHVlNKVnVmQnRrVHlGS2syQm9ld05KNU5abTJQUXJXcmxYY2FLRnFaRlpBTXFVTVJGcUl6OU9ZVQ?oc=5"
    },
    {
     "d": "2026-12-17",
-    "h": "22:23",
-    "t": "Live Milan - Como - Serie A: Punteggi & Highlights Calcio - 19/12/2026",
-    "s": "Eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORW1mbkNzUG0yYVlaWDV2QmR6UnpHWWk1cFlRUXVydWxKY2xWZE5LczRFMTljSk5QSi1jaWNxanhaZk5CTHRUNEgwT25BZ1RQSmpLLXRBVEd2b05zVnA1SkdoTHk2Q1JVM0xmS3B1TmRLc3JJTTA0WFBiTGhxdXdkUmMybjZPSzhkTFg0?oc=5"
+    "h": "22:58",
+    "t": "Locatelli si confessa: gli errori al Milan e il recupero",
+    "s": "Notizie.it",
+    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VWF9iUHNaNmp4eDRIbzNwOXZkX0hjWjIwWDh2VTNmaGtsSk5ZWGJqaEI3eTM0c2FIeVdzbktMU0pVUlNsWE9MQVI0LS1JNzg2SGFuNE9LWG8zZ3FPdXVYUE8yZWIya3c4X2NIYzNMaEhOSUVqQWtXc0Nn?oc=5"
+   },
+   {
+    "d": "2026-12-17",
+    "h": "22:05",
+    "t": "Milan, Cardinale racconta il colloquio con Maldini: «Rappresenta l’AC Milan»",
+    "s": "Golssip",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWElGR3QxeVM4ZDcxVC12Mlc1c3otWklEZ2Q5c1lnRHVEdlY1Z096WTBTVS16Tk12UTdsdkRXS2prakVJbFRBUG5hS0FtVFJCTFhvX0puTkFCTjFkdGJZWURuWl9CU19SeU43a1dEMDRIZUluVjk0bUNJb1BwMW5tVWJyMjdjdFZmNTlkNF9mWjZEYm4yazVJOTJUc1FLUdIBowFBVV95cUxNVHdmZFVvaGVROTg1WlNzaFVXa2Eyc21hRDJjRll2SnZTTWZFTkZ1ekdFN0RWYnhXOUFqaWJHcnROX1d2RjE0X3dtNExHdEJqcC1yWEszaGdETW5UZkxVMDU5a0MyZzFQQXJzNlVLNElaSDdOdXJjcFA2NlQ5Wl8xZXc0Uld6NlJVTmZOUmJjOE9DODdhQjVHT2ZWTDlzNGhDekZJ?oc=5"
    },
    {
     "d": "2026-12-17",
@@ -398,37 +205,23 @@
     "t": "Milan, Cardinale: \"Nel 2027 voglio vincere scudetto ed Europa League\"",
     "s": "Sportmediaset",
     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObE1yNzQ1MGVTVFczQ1ZBVUtjZEt2a0dhMUt1b1RUS1MwRW9xeG5GMHJGVGNCaEZPUUVTOEV0ZzFzNjV6M2pxYnVsLU9UWHZPOW11aFJ1WWZzd3VsTENoZFJDeUtzU3pvT00yc1pVZFRzUEFsOFg5OVZINnJCQUNKd1otVFdqd0llY3RzN3ZfOHdFM1VZUTJYMktrdE95aUgtTGZEcHhjcVl4QU5mNHU4cHVkUm9qYU9RT1pqanlGbzJwOHJ5eUZjaUQzdjg5Sk3SAXhBVV95cUxQLTFaRzFWMXRQSkVLOXRaQjRsS3JWaVJ4aExDYllVQjBvTkJLUHdLV2Q1by0xaUVBdjRzeVkzR2pkZm14bVhGZGJZN1FtR2dCSUc1N2NVV3h4RlFaYWJBdmVQYjZTanpvQkswZDAtMU5ScVVhdUt5UVc?oc=5"
-   },
-   {
-    "d": "2026-12-17",
-    "h": "21:35",
-    "t": "Cardinale tende la mano a Maldini dopo la rottura con il Milan: \"Ho parlato con Paolo, ci incontreremo\"",
-    "s": "Fanpage",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT3ZGTy1ZSzdPMmlkZjhVU1g1RWphZTNHOG41bmg3U3M3U19JeTdKSHRkdGZ6a1liYmJGY2hhbHJYV3RGWlB3SXo3ZTZCbHl0emRrTmtGNFNpNGJtSU1tN1RFTWFpZThRWXhBQUdyYWQtSGRoZTNjZ0FzNk5hSTdSYmlHN3pZbnVUY21VYkxhUDc1X20zU3lVbjBGQnJnY0hCSWg0dUxRbDFxWDdoa20tUHdIUmthMTZiRTdDOG1OSFQ4cW81QWJTZXA2VU01MWpEcnc?oc=5"
-   },
-   {
-    "d": "2026-12-17",
-    "h": "21:09",
-    "t": "Serie A: Amorim, 'Il Milan ha la responsabilità di vincere per restare in cima'",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSVVsT0xUSTRyNm5RWGd2UUN3MFBCM2ZKbjItTkxXbklRUHdHek5veGRoSWtHWDZHNTA5STJDSzh4OXJYNy1Jd0RCcU9GY3U5dTM0YU5XaExzaWRGTVlUUlZENHRmQzgyTm1lLU5mQ1VET19nZ0hJUlpjaTZDaWtaaGl0eURQWkJQTmc0djY0U092bm0wbllHV25qY1BZeWgxX0djcEhndVp3X0JOeDROZXMyNzNKSzM4VDlhZjYxMVFVeTg3OHZiQXBOdTFWeFZYbUp1X0g2ZWhDVklMcWY4LUpJREJyZmt0cGp0UDl2NGk4UlZSQ3NuNnR0alBsaUc4V0ZnZ9IBigJBVV95cUxQbWo0bS1fMFE0cER5U2MwUVN5SjZfYnJKZXBaTTJQUkt6V3h4N19GYVU0NlYxcWVhNDRtdnFQeUMwWlBQX3NkT3QwbnIyOEZabmJEb1FaYU1rVllORi00U1paS1RadWdqS3JCeExJODhOSlhFc2h4NXhQMzd2bE4tZGZYMTE4S1dlMEtqQUMzRFZDeVI2cFo3TTY1bjZEeDFqa1dYdWJ4ODdZbHdXeUl6RF9wNWN3aENOR0UzYTl2Nm8xbUJwc2FnaDlxamN6VGNuZ1otU1BJQ3NwX095UjcxYjFJbnpnSmlDeHBiamRUUE5GTktjSWl5Rzh2dWhKeUVVdVdsNU11RE5NQQ?oc=5"
-   },
-   {
-    "d": "2026-12-17",
-    "h": "20:35",
-    "t": "Milan, Cardinale celebra Maldini: \"È il Milan, lo onoriamo. Obiettivi? Scudetto ed Europa League\"",
-    "s": "Gianluca Di Marzio",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUU1hNzNjcWdOSmNPT0pIQ3UtZ0pkOXFGTmNSQlp6a3ZRbVBzdDdadlBfT0M1M1JCVVVsWUNueTJHaldjaS1pWnd0SmZ5R01iQ1VWbWpxUTU2Um5KT3Mzejl5ZUZTREMyZW5fZDhDemJvdG9SUW9uTFlQMExya0hxU2YyM19XRF9ROUZnY1dURDdrVmZ1Y0k3LTJTaTNyeTFNYUxyQlZ0LUV5THJ1RVE?oc=5"
-   },
-   {
-    "d": "2026-12-17",
-    "h": "20:27",
-    "t": "Cardinale-Maldini, è scoppiata la pace. Il patron: \"Lui è il Milan, lo adoro. Non vedo l'ora di incontrarlo\"",
-    "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcWEwRlJxTFRsakUyNmZpTlVoc3FhRTRkQjNLaTJ2Q1BYLUp3aDJkUXJ0UUhpTTVUTjZaSGVCY0VXRTJOeXpXWVJabnNCZXlObFF2TE1wVElBVExTT3VQQ3VFTTJsLWNRc05DTE53VjQ0azhFZWVSMmFOVk9Nb0NQbXluZWNVdndHRGkzaHVBem9iM1lLUTB2d0VJamRhdlhCa2NEM0lCLWdSUl9KSVNuUTBPZ2FhVVp0VXNIUldDNV90QUVhT2s0X2d1czBKTEUzZWctaE9IRk5wNV8xa1RPcU9hTEF5TGE1VEhjLXFPdENXbTdmNUVsSkVtTkZESTjSAXhBVV95cUxONWE3V1FWT0Z5WnB1UDhyN1hfTWdDYzlMelJzeElZNlhpUDJ1N1NaUExhczNPYkREejJSdU95V015dWl3SC16RGV6MlBJcjFTOGhkdjVsWG4tdmpFV0d6Sld1MHg2NFBiQ01iTFZ6UmxzY3NxUGtqc0g?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-18",
+    "h": "08:42",
+    "t": "Pallacanestro Cantù, Simone Ventura verso il forfait contro Trento: risentimento muscolare",
+    "s": "Sportando",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2lFbTQ1RTliTUMtSVdoVkVxWkExbW9DT283NEZRWkZ2cWtEdDh3NTg1V0FwSVp1WUZxaUliZjlUSldidF9MWVhJUWswSkpBQUdvWm1SOWxsR0xRTnFPbUZ3d1FqMTdHcnBaV0JKZi03SFplMzJiSkp2cVdNaGgtajNLVlFtSmdpd0RzdEN5SFhXMDNlLVFJWWE3dU9ucnNHaUtmTjJvVHo1TWZ1QW5ZNEVNbnBLcHdjVHc?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "07:00",
+    "t": "Cantù, domani c’è Trento. Brotto: «Lottiamo fino in fondo»",
+    "s": "La Provincia di Como",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVS1VVnQwU1F6LXY3SFRoOExodE9RLTc0V25mY1BUU1FOQUZfbF83ZGFGblhLRmZnUTZmRjc4M3JiT0pSbEtpa2dhUUY2SnBWNVhqeUlVeFIydkFub1MwSkFEY1VJY1dwQTZtRGdMS24tQXAxVjhsSXE5aks3LXBYNjFXZi1rSlYtYm1aR0ZKRlZXSGpwZ0p3ZVhnWVFOZ2s0SG5WbUM4em5uUm10QzljUU1qNWRMWDZxblBvVEVrNA?oc=5"
+   },
    {
     "d": "2026-12-17",
     "h": "18:29",
@@ -470,36 +263,43 @@
     "t": "BASKET – L’Acqua S.Bernardo Cantù cede 81-76 sul parquet di Verona",
     "s": "Il Canturino news",
     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDNoVnFTRnB0LXAzU2piZEdQQ2ctT3J0dVdHTUhrd3ZEWjRnSHA3UkRLcHFIcFdLSGNjekxVSzY3ekRsc3NPQ2pGZUhueEI3eUdSbEtnYUhVY1ZMRlZKQ2w0SzFOWnhYMjl3cVhuOXRNUGR2MEoxUFlpalppMGpla3Zsc3VHUzBxTWhhMzNoQlJSd3lnTk1TVThyMA?oc=5"
-   },
-   {
-    "d": "2026-12-16",
-    "h": "11:01",
-    "t": "Cantù-Giofrè, tutti i retroscena della rottura: dal \"caso Zdovc\" alle scelte di mercato",
-    "s": "Backdoor Podcast",
-    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95TURGc3AtSk9jYUlZRS1kZ1dBYndET1FSaTU4bkI5TkE4cWtfamhwd0E5YWRxTHVxeFhVOW9YN2dXNEF6SWt2OFk1OTBxdW5kVVJSWmRJbDBGdGNXeVRHdzJFZFphZ29WdnlYT3R3?oc=5"
-   },
-   {
-    "d": "2026-12-16",
-    "h": "09:56",
-    "t": "Cantù, sfiduciato Giofrè: «Si cerca accordo per evitare che la questione si sposti alle aule del tribunale»",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWdhNkFEdkZEd2ZFejZxZm9zN2pISDlTeHJ3aWdGUEtLOUlWYWdndHB1UHI5SGRpbTFpaG85NzlWWk90MjJsSVk5UnJLSWZzLXlrN3NkWUhpSWxiMGUydVdMME1BUjFUUi1pVXotbWtZQkM5NEtpb0xEMlVMLWV3eGFzQWhWczllSGhmOEJpeE9Yb0xYdHJseGdkS0QtLWFOTDNwM2pnMTZEV3Jvc2dsbVF1YXhpd2ZiQ3VtenIzYVE0Z19zVWo3MXZJZDAzX2MzZDhBclFjUjJKODhqVjZTaWQ1Qjg1OU0?oc=5"
    }
   ],
   "como": [
    {
-    "d": "2026-12-17",
-    "h": "22:23",
+    "d": "2026-12-18",
+    "h": "09:07",
+    "t": "Calciatori italiani del Como: i profili per la Nazionale",
+    "s": "TuttoCalciatori.Net",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ2drZzZ6OEdoS3lPLU5SN1Bmek9VQkJjazN2WklvOXctb3J2V0hNVnE1ZmVncGFObXhFUGp5RlZldEh3bHhlZ3J3Yl9Ndk9mMmxMQVM5akdBb3BpMjNPOTNnSkFvUWp6VDdhNVhFdmdSMHlvaGRLVGdDeXJISEp5d0E0WmZtQ1BvLWJkRC1TZWE?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "08:17",
+    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
+    "s": "La Gazzetta del Mezzogiorno",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUl9iQ2dGT2VqUnhKbFRaUUFEcnlEOThrVTNSQ2RObHZaX2I0VFRFbGpScFZuNUMya0ZuVEJrTEQ2TkxSQ085d2NlV2pZSzJRcEdkZVBKR0QtcFpuVWlwRFM4bW41aFNvRlN4Q09zQjVOWGZXa2MxUW95djR4cVdOZG51SnRMWnNlMW1yWUZGbEdtZ3VPMmVnYWNrS3U3NjlfcTBwdWE5SW1fSXN5d29ieno0QVlzTFB0TGl3eG9R?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "06:30",
+    "t": "Domani c’è Milan-Como. Partita-romanzo tra Neve, carneadi, bisce e rigori",
+    "s": "La Provincia di Como",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUUyV19Na0Y0Z05jcnRIam05T0lZb0FVM242TXdXbnh3bWcxOGZHNk1qVS1DUVFST19nWnFhZ3YyLUdzWnRQR3NuTGJXaDMzRDhUb2NEQU43TU1kS0lnMEpFT2VrN1hWalJhQUZaRWRKa182RFNZczVnZGlmaE9vY0RxNzJkclZHSDU4R1RoRjZhcDQ0aWJyT25yV3hVVk9xUWN5ZjJBbHpZMll6WnZOc2ozT1F5WVhU?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "04:23",
     "t": "Live Milan - Como - Serie A: Punteggi & Highlights Calcio - 19/12/2026",
     "s": "Eurosport.it",
     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORW1mbkNzUG0yYVlaWDV2QmR6UnpHWWk1cFlRUXVydWxKY2xWZE5LczRFMTljSk5QSi1jaWNxanhaZk5CTHRUNEgwT25BZ1RQSmpLLXRBVEd2b05zVnA1SkdoTHk2Q1JVM0xmS3B1TmRLc3JJTTA0WFBiTGhxdXdkUmMybjZPSzhkTFg0?oc=5"
    },
    {
-    "d": "2026-12-17",
-    "h": "22:18",
-    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
-    "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2ZYdml1a3VGSVQtalRRN0FKMVpjb3E5YWpGbEZ6T2FaZXlEczlXNlRreTFMR0pMTDZwSVVPU1Yzb2VXOFdxdHp1X3hMdkxIaW0zQVRlR3owbDBNUGx1Qk1WTDVoUVRTajdvTVpWcGtqd001OXRmYUFzd0NZb3dfTllSdGxqZGdwYS11akJyVmt0N1pRZ1BFU25rMGtsWVczcG1EX2oyc3FhbWVqN2pabnVuNUxOajMxc2hGUFZR?oc=5"
+    "d": "2026-12-18",
+    "h": "02:59",
+    "t": "Como - Cremonese: 0-2 | Coppa Italia - Risultati | Corriere della Sera",
+    "s": "Corriere della Sera",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNakVWdjdITkV1ZXk4Nk1EYWNLRXZhQU9vMXg2ajE4dkNaQ0ZxRHU5Ql9RQlNEdUJ5d1RxSHREV0JQTnNkczVfT1JFVFJUdGhYWmtyNnUtNUpzX01WMFB5YU9WakFZSE9PUnMtekFCb29FeTFXYzlUZ0ZTRFgtNUs4N1VNMWFoY19UbWFRbTZLR1pjYWc?oc=5"
    },
    {
     "d": "2026-12-17",
@@ -521,27 +321,6 @@
     "t": "Milan-Como: anteprima, probabili formazioni e consigli fantacalcio",
     "s": "Calciodangolo",
     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQai16d2EzQUxDLThHdnIzb1FOM1h3dTdlbGdfZW4teEtISVdMNUNZTVFlOXcySGVtQnA1NC1nZThRd2Q3b2dNc1gwYXRVa3ZTblpYNU5LYkFONzkwZ1ZSdUxoUWhGVkN3N0t4R1hDZklQRXl2MVpKMHJjeUZDV0pBMGRJQ3ZtaDdtVUlOaDdZUlJrSm8?oc=5"
-   },
-   {
-    "d": "2026-12-17",
-    "h": "12:31",
-    "t": "Lombardia - Amatori CSI Calcio a 7 Serie C Open Como D G11 - Fecchio Calcio Next Gen vs Time To...",
-    "s": "Tuttocampo",
-    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05YXdfd2Z6ajNpWWdEV1gycXFsQ2JKVDMyVGY2SWl5TF95QWdQNXR2YUNaQmhYc0c1eUlEV2gxNmxRbmkzcUh1SVpmaEFuVGJGTUZzc2VLenpqY0RPZEFWV3ZB?oc=5"
-   },
-   {
-    "d": "2026-12-17",
-    "h": "08:11",
-    "t": "Partite ogni tre giorni? Meglio: il Como è a +8",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGkxSllzNmJNUVJqSGNBRWYyNGtmQzhfSWF2UnhTNGNkdXhfVFNqaFU0bHlVT2Nodzl3Y1pYUnNLdmxDRlN4dDVmck9ia0lyeXRZeHRWNFJOUzA1X1U0Q1RWZzNYNzA4VmxkYmZiUmRRT2JvT2NUSlpKcnQ5cEp4U195N1FyeWpjaHR3cmh3RXVLMWxyUERValpBQXFhWWdPNmVPMC11UTY4QUdn?oc=5"
-   },
-   {
-    "d": "2026-12-17",
-    "h": "08:09",
-    "t": "Striscia lo striscione a Como. Militello e i suoi amici azzurri",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVZFYThDQVQ0eWU1d2JMazdDV3dFdmpVZ3NIdWU1cjJxbzEzdmNqb3o3ZWtjOGtFMlNreUlXOVNCTGFXSlVsWUcyUHVHVDJrN1VFNFctNnVwTmVTS2NVTTRkV0ZWdTIwQjlmdWJFeTVlcllwUWhSa3l3cm92T1JUSGpjTnc0Nmk0aHdlMGY3OXptSlM0RVY2LUQzckY3N3B5eUNpdkNWazFfUUFOc1ExZXhqTGJyU3J5LUE?oc=5"
    }
   ]
  },
@@ -1073,15 +852,15 @@
    ]
   }
  },
- "updated": "2026-12-18T02:16:50+00:00",
+ "updated": "2026-12-18T08:25:45+00:00",
  "log": [
   "classifica milan 3 34",
   "classifica como 5 32",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
+  "cantu 0 partite None",
   "notizie milan 3",
-  "notizie cantu 3",
+  "notizie cantu 0",
   "notizie como 1",
   "stampa milan 8",
   "stampa cantu 8",
