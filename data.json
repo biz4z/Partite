@@ -55,7 +55,7 @@
     "pts": 33
    },
    "dn": {
-    "n": "Frosinone",
+    "n": "Juventus",
     "pos": 6,
     "pts": 27
    }
@@ -103,8 +103,229 @@
   }
  },
  "cantu": {
-  "games": [],
-  "standing": null
+  "games": [
+   {
+    "date": "2026-09-26",
+    "time": "20:00",
+    "home": "Venezia",
+    "away": "Cantù",
+    "score": "85-73"
+   },
+   {
+    "date": "2026-10-05",
+    "time": "20:00",
+    "home": "Cantù",
+    "away": "Udine",
+    "score": "84-85"
+   },
+   {
+    "date": "2026-10-11",
+    "time": "17:00",
+    "home": "Cantù",
+    "away": "Napoli",
+    "score": "80-99"
+   },
+   {
+    "date": "2026-10-18",
+    "time": "18:00",
+    "home": "Trieste",
+    "away": "Cantù",
+    "score": "92-72"
+   },
+   {
+    "date": "2026-10-25",
+    "time": "18:30",
+    "home": "Reggio Emilia",
+    "away": "Cantù",
+    "score": "81-60"
+   },
+   {
+    "date": "2026-11-02",
+    "time": "20:30",
+    "home": "Cantù",
+    "away": "Olimpia Milano",
+    "score": "82-95"
+   },
+   {
+    "date": "2026-11-08",
+    "time": "16:00",
+    "home": "Maxima Roma",
+    "away": "Cantù",
+    "score": "99-87"
+   },
+   {
+    "date": "2026-11-15",
+    "time": "17:30",
+    "home": "Cantù",
+    "away": "Tortona",
+    "score": "92-106"
+   },
+   {
+    "date": "2026-11-22",
+    "time": "17:30",
+    "home": "Scafati",
+    "away": "Cantù",
+    "score": "83-67"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "16:00",
+    "home": "Cantù",
+    "away": "Varese",
+    "score": "86-91"
+   },
+   {
+    "date": "2026-12-12",
+    "time": "20:30",
+    "home": "Verona",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2026-12-19",
+    "time": "20:30",
+    "home": "Cantù",
+    "away": "Trento",
+    "score": ""
+   },
+   {
+    "date": "2026-12-27",
+    "time": "12:00",
+    "home": "BC Roma",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-01-03",
+    "time": "17:30",
+    "home": "Cantù",
+    "away": "Treviso",
+    "score": ""
+   },
+   {
+    "date": "2027-01-10",
+    "time": "",
+    "home": "Virtus Bologna",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-01-17",
+    "time": "",
+    "home": "Cantù",
+    "away": "Trieste",
+    "score": ""
+   },
+   {
+    "date": "2027-01-24",
+    "time": "",
+    "home": "Udine",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-01-31",
+    "time": "",
+    "home": "Cantù",
+    "away": "Verona",
+    "score": ""
+   },
+   {
+    "date": "2027-02-07",
+    "time": "",
+    "home": "Varese",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-02-14",
+    "time": "",
+    "home": "Cantù",
+    "away": "BC Roma",
+    "score": ""
+   },
+   {
+    "date": "2027-03-07",
+    "time": "",
+    "home": "Cantù",
+    "away": "Maxima Roma",
+    "score": ""
+   },
+   {
+    "date": "2027-03-14",
+    "time": "",
+    "home": "Treviso",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-03-21",
+    "time": "",
+    "home": "Cantù",
+    "away": "Scafati",
+    "score": ""
+   },
+   {
+    "date": "2027-03-27",
+    "time": "",
+    "home": "Trento",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-04-04",
+    "time": "",
+    "home": "Cantù",
+    "away": "Reggio Emilia",
+    "score": ""
+   },
+   {
+    "date": "2027-04-11",
+    "time": "",
+    "home": "Tortona",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-04-18",
+    "time": "",
+    "home": "Cantù",
+    "away": "Virtus Bologna",
+    "score": ""
+   },
+   {
+    "date": "2027-04-25",
+    "time": "",
+    "home": "Olimpia Milano",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-05-02",
+    "time": "",
+    "home": "Cantù",
+    "away": "Venezia",
+    "score": ""
+   },
+   {
+    "date": "2027-05-09",
+    "time": "",
+    "home": "Napoli",
+    "away": "Cantù",
+    "score": ""
+   }
+  ],
+  "standing": {
+   "pos": 16,
+   "pts": 0,
+   "g": 10,
+   "up": {
+    "n": "Scafati",
+    "pos": 15,
+    "pts": 4
+   },
+   "dn": null
+  }
  },
  "news": {
   "milan": [
@@ -126,22 +347,27 @@
   ],
   "cantu": [
    {
-    "d": "2026-12-17",
-    "t": "Brotto: “Vogliamo consolidare i progressi”",
-    "u": "https://pallacanestrocantu.com/brotto-vogliamo-consolidare-i-progressi/"
+    "d": "2026-12-19",
+    "t": "Olisevicius: “Continuiamo a lavorare duro”",
+    "u": "https://pallacanestrocantu.com/olisevicius-continuiamo-a-lavorare-duro/"
    },
    {
-    "d": "2026-12-16",
-    "t": "Gli ex di Cantù-Trento",
-    "u": "https://pallacanestrocantu.com/gli-ex-di-cantu-trento/"
+    "d": "2026-12-19",
+    "t": "Brotto: “Abbiamo giocato Una partita solida”",
+    "u": "https://pallacanestrocantu.com/brotto-abbiamo-giocato-una-partita-solida/"
    },
    {
-    "d": "2026-12-15",
-    "t": "Il Pascoli vince il Girone c del Canturnament",
-    "u": "https://pallacanestrocantu.com/il-pascoli-vince-il-girone-c-del-canturnament/"
+    "d": "2026-12-19",
+    "t": "Cantù rimonta e batte Trento 91-90",
+    "u": "https://pallacanestrocantu.com/cantu-rimonta-e-batte-trento-91-90/"
    }
   ],
   "como": [
+   {
+    "d": "2026-12-19",
+    "t": "La presentazione | Milan-Como 1907",
+    "u": "https://comofootball.com/match-preview-milan-como-1907/"
+   },
    {
     "d": "2026-12-17",
     "t": "Cesc Fàbregas e Nico Paz ricevono il premio Manlio Scopigno",
@@ -153,175 +379,175 @@
   "milan": [
    {
     "d": "2026-12-19",
-    "h": "21:24",
-    "t": "Gila, brutto infortunio al ginocchio per il difensore del Milan: esce in barella. Lussazione della rotula e completa rottura tendine rotuleo",
-    "s": "Il Messaggero",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEJzWm9iaFhzQy1rYTdKMklYNzBrb3JwcWxJS2M4OVlEellJZHVIUDdLU1F2ZWtZbGRxRFIzM0tFWDBiNjE0VUtocEFOekJ1TjlJbFdHWFp4cWhmM1ZMU1NwNUNNT2xfbldVLUVpdml5RzVjek05bkR2RUhmU040bDI2ZlktVEh5NWF1d2xINkhFRVFFM1JhVDRzbGl6azlDaHhnYjhLX1M5MWVpZFZmRzR6Q0ZzNmx4bjhZSmpZZ9IBuwFBVV95cUxPcWM4UTc1Smp5bkNqOTBXM3pELXdQTG1LOXlha1ZwZDN4RFdJTlRDb2lXY3MwVUFEVXAtMm9jTlUzNnBiYmhtbkYzTjNqbkRNblRScHRCMEtFalUtTVB1cHpYaWhpOTFPb0FEOVFtU3VVMEVqcUpvZHlISl9mZ1FxV1ZISUJGUk90THZQZmQ5UDFrRFJqc0wzRmF2Y3VuMy1FNWxPQmRfbmJScmRTZGplVXpCSzlGakxSNVdR?oc=5"
+    "h": "23:11",
+    "t": "Serie A, la Juventus annienta la Roma, solo pari tra Milan e Como, bene il Sassuolo",
+    "s": "Radio RTL 102.5",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnc1NF96dXdTOERZZXlJTkRSaFdSbFhPdmxqcnB5aXJnU3BfcG5UXzdqU1NmYnpFUWVBT0dvanlKTGdETVZCT2FmNXZMLUpkakFlMXp6d1M5SW1zclZBYWxJczItRkFMYl9WVjFtY1hWRU9JM2I1T2t2ZDRtYmJLYjlzejNUcFl1bVpWdXFCX25TLURtMFdKallva2RsMC1Qa0ZpZTFQc201R1hEZllfanFVMGg2SldQVlV2Wg?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "21:21",
-    "t": "Milan, per Gila lussazione rotula e completa rottura del tendine rotuleo",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQ3JwSWhaMEwtMnJ4ZXIzNE85QU5CVUdVald0QXl5d0UtS2JBeHBFSnpaQVhSend2NGwycjVZY1pRRjBKbjFfbU5UUk5qLXI5a2RnSWsybUpoNUVxLXRjeVVzUjUxRmR2LUVtUDBBQlltMXoySHlIcW9lQTRFdzZsR3p5bXZ3MWNyVGtIQVVrZTcxdkE3VG02YzROZDl4OTNpQ194X3N0RXpES015aEZuRFRDVV8tZkt5NjNtaHZOeFF5LWZOOEN0UWQxMnJQMjk0MDh4bUJ2dFd5blFPV0NJSFJxdFQ2MjhMNFhqSTBYZ25uSEVkUll1ZTBNVHl0dlXSAYQCQVVfeXFMT3ZaTlQ5NENBSHo2d3BMTE1HMTktQkxObm5MRGJlREc0RWxPckh2Y0ZZZWFvRWpWNDV1UzVVTUEycndhaGs4MHlEZG12dFhaZi1hX1IyWFBQaklDd2M3VG1TVndRd3ZxYTFEOWg1VG5ERFY4WlVRSGU4dFk0ZzZMRHR5SjR0bUdYMm1FMXMxWDV4THY3Z2ZjRXI3YjU5MXVsMk9vemZpS1ZQU0tubUh5TEJPNmtYOUJ5MkRRVG1ZVk9pYXVLSXhUdjRoQVE1TlZiUElPVEo2NTVPSDJVWFpVOHlkZXk3S1FrbXh5MWRBblpwNjVFeTk4MThEbzN0TjVQeDJWM1E?oc=5"
+    "h": "23:08",
+    "t": "Formazioni ufficiali Milan-Como: le ultime sulla partita e dove vederla in tv e streaming",
+    "s": "Goal.com",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWGhzalNoSTJQRUlNZkdJaHVEYy0yelNZdjZqVUhtNlRhOG91QVBBdDdfWmhvNjBTYzZwVjZNLUJhVGlmdm94TjFaUlJrbGJGUmo1SVhJckZKN3hONDB3eVdVNkh1cDhURHl0dlZTa0p4ZTJSTDQtVHdCYWVaeXNKY21pTkVGbU00TXdBdEZ5R2lmend5bTNzNFpuUmhpaTZfSlFDNktMcXVvZFdFX3NtTVBySFhjakQtbDBoVUIxQkhHdWdTcUt3NzF3?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "21:18",
-    "t": "Milan Maignan: \"Chi viene ad arbitrare deve essere a livello\"",
-    "s": "Sportitalia",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTZEOWdDYnJadnBBSmJZaU5rczZHSS01Yk5iUkxkeE1va2tuUEFHSVZzejVNcTFyVkxNd1ZoNXF4ZTAxcDRsSThRbW9iU2dfbndybmktT1lzTXlLcmJERVdrRUVSWjdUYkZGYUtFV3hsdTFIQVJGQjVUczZETzEwYjh1R3Fsa0ZsejVXRElDZzlheWlMQm41MHBMMTFZZw?oc=5"
+    "h": "23:07",
+    "t": "Milan fermato anche dal Como: 1-1, Nico Paz risponde a Pulisic",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUkJRSlpEOG1lVG5ra1NRMS1uNGQyTUtnNzN1RG5VT0hMU3hHWjMxR2RsY0hMSmZHcDlzUkYtTGh2MUs5eFdBVms0WEd5cE1YbDVNVExlX09iNHRRRmJ6YkszcGtzOGRRemRoMWMyVHhrM2RzS1VidnFqcWxhTEhPUjRpNGdUSkJfRjJEM1NwdGhDeWxFTmI1Y3EwUE9WYTE5RlRnbmlnOTB2X1JIVEsyeUwzOUR1MzZtVndXd2dPTnlBOXpRTHA1Q1JmUE03dkNvWTROR3JVb2xBaUoyN05QM2VPUVRuNXRIOEpLNzBhYkZydTk5Mm5V?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "21:16",
-    "t": "Milan-Como, Fabregas: \"Ho visto una bella partita di calcio, spiace per Gila\"",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEFpS2JOWTdGaWpLUGdzczNXbzlKaVZaSFFPcDdCT290MndhOGEzTElFeFg2ejlOdkVENVRIVlk2QWlhRFZ2YWRtSXc5OUtGUV9yajM2TE5KcG13dGRESl9OTUNQczRTeEtmeUtOVkJLT3p2bXFtUG91NFU1NUo0TFl4TEtBN284dGJJ?oc=5"
+    "h": "22:57",
+    "t": "Calcio, Roma affondata dalla Juventus all’Olimpico nel 16° turno di Serie A. Pari tra Milan e Como sotto gli occhi di Sinner",
+    "s": "OA Sport",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGthZVU4c19UN2dOa2FVQ09ZSUNOU3VDWU10TUlNYVRmZE9wbjhkM1lPRUNHSl9QNEZwclp6X2ZjRWpIbi1KZnMtZGZWaGhmOHNtMFdUeWFETFZjTnpNQXVNcXpHTS1GaXFCVTZzNTZzRDFoTUsxTUpEajI4Q2RtUXl4SFg0VjNHcFc3UTBkRmJXSmVNT1VXVmp1MDlqSXVQMFRBMmRodzVCZmo2X0Z3cHVzRTZmZmZ5czJNa2VJZDVJZmZu0gHKAUFVX3lxTFBHS1g1ZlBCaVFmY2pMcmotcFphaVVhamc1YmJlQXJ2S0RzamVURjdyVWdhaEhxNkJqUXNkNzFtT3U5Z0k3c0JiN3dvZmJNLUdCVXRuYm5Mam9kdzJ0enVubXV4Vmd6NlpSR2xxbzVNZVFVd3JickNUM0ViV0tpeWFJLV9STC1ZQl9nMnRpRmRHWElpTEROd2o5OVpSNHZBWWpJMWJtbndCdlBWVXFRQUtyX1gxdVJ5N2RqWURza05XQzZpYlpNVTRpU0E?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:55",
-    "t": "Milan, pari con il Como: Mario Gila va ko",
-    "s": "Sportitalia",
-    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJ4aVloWk84SFBRc2NGYlFlYkRVLVBrVXRiYUV2cmN4dXpYTjNSQjB5NGdSblk3S25vZWxZdDI2RFBaN0hNUGxiRHNRQVdiVGtOR3FkeHRvTm5qSDBCOXlPTGxaTnNrUERMdzl0cGNPZlkwZE5iOXp4Y1FmNlR2UE5VVEs?oc=5"
+    "h": "22:28",
+    "t": "Milan-Como 1907 1-1 | Match Report Serie A Enilive",
+    "s": "Como 1907",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12U1JFV0szOVp6ZEFVMFlESU0yMV9lU1JOd24tWHhEVkx2Nk5EQUFpTGZ2LXEyX1U2STc0Wk9YZ1gwX3ZJeGxrbXh4NnRORExMWGEwUTc4VE5DNzBtLUw2SHRidnMtbXd3QlhPVS0tVVBTRFo4T0R5Ul9yZFRMWDQ?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:46",
-    "t": "Milan, rabbia Maignan: \"Infortunio Gila evitabile se l'arbitro fosse intervenuto prima\"",
+    "h": "22:18",
+    "t": "Statistiche Milan - Como: Risultati Calcio",
+    "s": "eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmIzZHF5UHk4b2ZOdm1fUHRZZTdWUVN3SUtwRzVxS3I5Z253cjNYZGZMaXhiNU1GajFoRjhOWVRYeVh4MjRkS0hmTjV1S1NEWnJ4bU9BUkVDQUdlazk5cGxzSlRzMjBvaGtzNC05NEplQ0NTV3VUTVRfR0xtTXJSV3hOUkNsTXlwRnktVlNHLUk4ajA?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "21:37",
+    "t": "Mourinho ‘pizzica’ il Milan? “Endrick? Per un grande club non è etico parlare di altri calciatori…”",
+    "s": "S&H Magazine",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdzk2VndVcU1DRVpaQktQZU12MUh6cWNTbkx3LUZJYlFoQmJPbjBHWU9nb3FGclJlWjNob09WZ0tOQmF6ZDhLZlV2cGRrZDFweDN3SVJUVy1qRGpGT3BjeHlHNC1nM3daZ0gzVzlpY0pWaTRQV0k0aE4xS3N4V1h1MWdwMjlUdkxVXzNYdHhhVVNEYjRUYU42RzFoQzZJaXlKOTdPT2htSWpKUElOZzdMc2dTbjJ3aUduUUszZU1oc0tFRUFLY1BuSE0tYUY4MzBfYUE5OA?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "21:29",
+    "t": "Milan Dramma Gila: lussazione rotula e rottura tendine rotuleo, stagione finita",
     "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb1U2RDFQMExqSTZrY3hVZzdySkU1WExjaEhEemFDWks4X213b3FKdHVEZ3pSQVBHaGVqNFVyN2k2dHZJaVh5RV9haGljbkZCZjh4QWJ5cEhjUWZSZWdiMHJ6VkZ6SlBqQVUxRnhxbmZKUUtubFJxR2ppNzJnVE45alpxN2VvVVRHV1RpN2FMMXFwZ1h4UHVKazh0UHRCVWM3cFZHOVRqSDNtN0JOZlQyZGhiOXdtcFBsZExnMnR2b1laTFI1Ni1VdWxkZzd1a1ExTXVLenU0Y0Rlb2RnaWZMQkNaZ09RbDjSAXhBVV95cUxQLW0zWWVaYllYRE52bzgxUm1HdWx3S2VZVl95Z0NVblktc3BvNklWMWJfT0ROT0R2QlZsZ2E4SGJMVi16eXVWaDBNQ0VONmlVXzVrWmZuNk1TS1dkaDRWSS1uaDZEUjZuRV9YejQtb3VHSHJjNWdVVHo?oc=5"
-   },
-   {
-    "d": "2026-12-19",
-    "h": "20:39",
-    "t": "Il Milan si illude con Pulisic, Nico Paz pareggia per il Como di Fàbregas in Serie A",
-    "s": "VAVEL Italia",
-    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeko4WW5sT2FLRWVkRzY1UlRoaHdvZmstd192TnJ0eHJBQ0hVS3lwZ1NaVWlaczFBRmtlWTdORWZTRkplaHZueTM3eTd2clgxZUhaa256cUdtay1peE16NmYwbVBSdldBa1A5TWdJNkFibGo4VC1WS1BTRVRpQjhCXzZ4b29MZw?oc=5"
-   },
-   {
-    "d": "2026-12-19",
-    "h": "20:38",
-    "t": "Pulisic e Nico Paz, Milan-Como è pari show ma la vetta si allontana",
-    "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWRzU3pKVXJ6aWp5NVI2R08wUHQ0LVZSS2FBTUVnTy1DQXJ5ci1vd3pKcDNnLVJPNTd5d3o3RWpPTGZBYVJrMWZURG85clhqSTNsNXM4bjdObjhUdmFzcWk0M3A4Wmp2dDNGUUVKZUJ5d3BLSGkxMFliSGZnam5ySzJtSDd0YXRET2NBVi1kNzdKQXppYnBVX213YlBNZTlmdHZNTUdROVFsTVgwWEVLbDAybUk4Q2dyam5UYWh0TWk5Z1V3SnI2bjVwd2lIYkhlNUdXM3NaX25laVVGS2hJeHk3VHNOQnNaYUJ6S1RvZ1RjWHpZbHVKaQ?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaHRDNExiU3J0Mkk2b3d4ejVLVFJLX2I3QVo4endzR0k5a3h3QTVvQlRMVENyQldRZUlOSkZzQWFCelFNcXlGS0FnNlBETkF3R3VEc0dWS3o3XzFyV0JtdVgwWmhfQThpWmtJbk41MDFMSTUtdFF2NGNhNlBSdnVWaWpKN1FTc0JJUUo4eERQbWsxb0JfUGtsYlJZNGZOdzNCOUw2OUxablJsUVZlcmJGdEtTNU1xc2ZjWThlUTFxNkEyNTZ4TXRMNEtidlFMLWk5aHU1RGEwaHRRX09ZaWM4QTUzdW5Qay1qTXkxdkpJMTM5UdIBeEFVX3lxTE1hUjY4UkVMZ1E3VGttekFTa3RqM1lfS29OOFhuUGFBOWlWQTVObm1TUjFIUUh4RzhneXhBblJYdHluM0ppVEh4bWJkUnc2WU9KQzlCaVo3RURNX3lXRGpyMlVzbF9LWUp2VTFhMDF3YVM3ZFZOa3kzSQ?oc=5"
    }
   ],
   "cantu": [
    {
     "d": "2026-12-19",
-    "h": "17:30",
-    "t": "Pallacanestro Cantù-Aquila Trento: dove vedere la partita in tv e streaming | LBA Serie A 2026/27",
-    "s": "Vu Nere Bologna",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdUxIemgxc3FKU3hYb2llNWpDbXBQd2ZzSW5DVTFjb1I1VUdDdG5xR2dFczlNMG1lUUhFQXNrSWZsdExvXzNINXNJcGNCUmhTYlpYYjE5dmUzNG5uWHhOS0dDRkpMeFRIRjdCamh0cXJyRzZDQ1RXMG5hSDc0Z3JTSkxVNmJrZXl3VEw3Y3ZhRXpKWDV2eDRCYTFJV1dHQzgwclZwenk2U0V2NFBmR1BlVHEtejVXTjV2bEhCenlwbUdTSzlrdlhoVDBDSUMtblZOMnYxMU9zUEZ3VjZGSDVXcA?oc=5"
-   },
-   {
-    "d": "2026-12-19",
-    "h": "16:31",
-    "t": "Pallacanestro Cantù-Aquila Trento | La diretta testuale",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMG1FM0wtcktPN25QX2Z6M056Z19jcVZWSGd3U29CQ1R1N2hELW0zR2cyWHA0eE5pRmRrcHpyVlJCdHFZWEpoSXdfT1JsVzVKVkdWMTgwT1lPNklDYjhIekNmVVR6MnF2eEZWNzNENUVRelBYVnBoWUlzVXhjUlh5ZDVCZmJ5VlI2dHJV?oc=5"
-   },
-   {
-    "d": "2026-12-19",
-    "h": "15:16",
-    "t": "Dove vedere Cantù-Trento di Serie A stasera: orario e streaming su LBA TV",
-    "s": "CronacaPop",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2Y2V1hwX3JDQmJ3VlhWT1pBalpXcDlNNWFySkdKU1duRndIOVFCTE42YVhucE5qUkItYlZiZ1VNLWExRV9ORG9peTU4Y290aE5wdXZxOGN2WHJUS2pMM3I1MDBGSUZBRU4wOEFvTlptcUhYazJ0R3Y0blVLQ2xtZXpIZjBvcWJnQjhEb0V0cVI0WGRMbjV4OTc4cjA?oc=5"
-   },
-   {
-    "d": "2026-12-19",
-    "h": "07:58",
-    "t": "Cantù, oggi sarà la volta buona? L’euro Trento al Pala Desio",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFAyZExuMzBXN2t5U09DazBMSHZmYWdqQXZmbnlZYjVhVGhEM1Nva0xSMVNXZFRwYWZFMDNOZ1JOaWlmNHJEa1AxWi1UeUVjNXZUT2E2d0dvODZST3BJX255akVYS1RHTk0wc1dZUXVyZ3hUOWZGcU5OWWRDcGxyVG1NUHFHRmdNVzh4VFBzUmF1Z3V2MDVLNDVlc0VmWU5rVVJPdEJ2d190ODhrNG5n?oc=5"
-   },
-   {
-    "d": "2026-12-19",
-    "h": "07:11",
-    "t": "A 12^A: oggi clou NA-VA sos Tortona-Scafati più Apu-Bc RM e Cantù-TN",
-    "s": "Vale Tal Gei",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1d2UGltQXczZV9ZaVJnNWlWaFZuR0VyTFBCMWJQS2toTVd0Tmp0cFhCWjZSOTBTYkpMeXRGWXhzeTNXT2pfYllqekE1dkpYbmwzWFlPSkdydXM5VF9waGpmS2VaQTBWNGZLWi1peEFsX2VoWUYzNGYxa3hCVzRkRjBpWjNJWnhXeFZmTmxrZ0RiLWZoc3h2NjRB?oc=5"
-   },
-   {
-    "d": "2026-12-19",
-    "h": "06:53",
-    "t": "Acqua S.Bernardo Cantù vs Maxima Roma Girona A",
-    "s": "Lega Basket Serie A",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11NFF5VUtQcC0xRnlYZFI0VGt1c2JPWHBsM2hLRXhhYUd1Z3RfR2JyZnZteEhKS25YQ1lWd0VZNnRtekxRQUZKZ3IyaDU4QUMyRE1wOXZyTzltbDNOcHdQTVJHdWp1NjQ3OVI1R0FTckdxUG1BT0FFRS13?oc=5"
-   },
-   {
-    "d": "2026-12-18",
-    "h": "16:20",
-    "t": "Trento a Desio per continuare la rincorsa alle Final Eight: due assenze contro Cantù",
+    "h": "23:53",
+    "t": "Cantù, Brotto dopo la prima vittoria: «I ragazzi si meritano tutto, come la nostra gente»",
     "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVRIcGR6VGo5aWlGWXJmbFJSZnZZTnJmMnZ4b1dqX1J4R2dXLTFMY0trME9hOGUzRVlKclVOdGh0VXdzcTN6c2FJdEhpV05iS3pLQ0NadXhjM21LdHVnemFCa0xjdXpiYW5yOE5teUg5cTFiU3FEM3FwVDNIME9CZDFKQ0pDa2pONE11MlV4SkpHODVyck5BZUlSR1BlazRKZUpGa0dzckp2dkV2M1NURE9xanB2WmFiRndTLWZCWldsU2g1NUw3cGVzcDU?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeDdhLWo2aldZdm1Qenk4dkJyUzQxRjhpNF95dllOWUY2ZFlYR3VlbzItZTExN0ppV1cyNmVMMjZRanhVWDBnb2dtek1JbWgtME9lYjE2MzFDV0tLZzhQbnlVLVR3dXlQQUlidXV1TGpYTUtFVUc2VlVBa0pweGlsUjhiWXhVS3I0b244TzlYak1DUTdKRFZmZkVWR1g4N1lVQnN2RVhIQzQwQVpGd0Z3ZjVkODdBb3RnLWwwZ1diQlI5RWswUVpFZzZuYUI4UQ?oc=5"
    },
    {
-    "d": "2026-12-18",
-    "h": "13:48",
-    "t": "BASKET – Domani Cantù-Trento, coach Brotto: “Vogliamo consolidare i progressi”",
-    "s": "Il Canturino news",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2dLYThTMkhUdHp1azJQNWFnNFU2elpmTWszVUVaeWlGYnJtbU10U2lRYm9RNVk0TzVJRGxPNTQ0dW91eXlVRXl5VEtKc0o2QnkweUNBX1RpTUJ2TEFRRkNRcWpXS3RnSHh4ejVjbVVxbFJCeFpMLXJxZllocmR4dUZ6c0dlcHFQZWs3aEllSk5GODhybkNPbUNTWVBvX1prSFMzSnVHUQ?oc=5"
+    "d": "2026-12-19",
+    "h": "23:45",
+    "t": "Basket, Serie A: amaro finale a Desio, Trento beffata da Cantù",
+    "s": "Gazzetta delle Valli",
+    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnRYbUFJc0V6WGpuX3dFdWhHN2NWcW9CR3ZzdTduYm8tY0VOWnU4bjBwS1gwcXI4ZmgzdE1WRUdHSFdxU1NlM2poT0c0ZFpRemd0OHAxWHB4YkpXQVBuelYzX2N6LUNTVXdnc0tYVkw5VkdydGxtLTBVMnRSZzVHWHNNeWRWLUM4a0Y5TjBfRk01WmQtNFVmcU5lX185UQ?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "23:20",
+    "t": "Basket: Varese batte Napoli nel big match. Cantù, arriva la prima vittoria",
+    "s": "OA Sport",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOHhBbEtVNzFWYUtDV3F4dEZaaVE0Q1UzVzNWMjBJM3NJQXY3RUV5M0pFSVFEekI5dHhJN1VCbTk5TjRQdUhWSVJ3VVlGTkJpS1hUT0ROQjAyanhNdlVMNUIwRFlyMXFrQk5EaW51bEpRUnRGSFZhOEhSNmV2NkV3V1E3NVFSMlFpUkU4NDVxV1BIYjY4UXVMX3ExZklWLWJ4MmVKc29R0gGrAUFVX3lxTFBSbk1vemxxQW1ELVdYLVVGUzNoYkRIRFQ5ZDhrWkxIQ0lkc0JtSExYZUJiMXVrU2xhMmw3ak9YdUI2N3RISDI1cFhkSHpFS0hQQXZOd29Fd1RESnF1UzJLejNpYW5zYmVHcTg4aUxUU1RBRUQtNnZIa2E4eVdWMXU4VGhydTVpXzZ3VExjN0NhbVgtUVNYVEt6X0tJUy1IbHNYeHRoX2p2d3BaRQ?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "23:19",
+    "t": "LBA 19 dicembre 2026: risultati 12ª giornata, Cantù prima vittoria, Varese e Tortona",
+    "s": "Vu Nere Bologna",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQlJvU0JBUzl5ZkM4ZFY4cUc5a2NKUFI5RDNFZS1hR3pCNVo1VUNnRjRzdmp3RFpmLXZ4OXVlYkNxcGwtejFGUlN0WmdESTF1QU02anB0bjkzeWUzXzVmMDlWeHJPV2JaNENnUHd0ckZGZmN4Wm0tZ3g1RnpnRkFyRGw2d2hQYzdhWnVFaGJKa1FfbGM1VV9qc0xlbTFRZjg3aGcwNTEtUWFhTURYM1RsdktMbEM0UHJjU2hiRUtLaU96bHhTYlNSamd3NFdDTkhCaDJ5MnFITENYRTRHYkFIaXBtbm9Vdw?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "23:07",
+    "t": "Cantù-Trento 91-90, le pagelle: Olisevicius resuscita l'Acqua San Bernardo!",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEJMTlNrNWFjOEJnVEEyQU9EcExPYTRnZ1Y4ZE5tQVhEejB0QnJZVEZqbTR4dVNJcnpVYUpWNThiY0d3aEx2c2drei04blpDMlFJQ1Q0ZFFrU2NaWFdtTlFZSC1mYXJDQ19jbjkxa2x3QkFycElXTmp3SFlRYWw0a0xZZFdQbGZ2Vk5tdkVDT3hJWGhRR25qMGg2T2l2QzY2Q0ZwejZIY2Rsb0tOUTBEUnZOdi1wSmpKNC1ncg?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "22:59",
+    "t": "Cantù si sblocca: Olisevicius firma la prima vittoria stagionale contro Trento",
+    "s": "BasketUniverso",
+    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGZJUGVMS3RRN1FpbFZ3bTIzMTA1VUFIVnFNUlNja2dvMmJROHllNzc5VXlsd2VhRnRJVFpLemR2T0k3dHlJN2YwR29aVFJDazNiNEdNNFBCNU9FMW1iRGphcEFYVHR2UHFYSWMwS0NwUElYZDhYX0s3NjBtZmRIQ2FaYmV2bldnSDltLTRLcDlCV3dfYXFBZElNb0E0eWZqeEJqQmlaSUtNWXJJ?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "22:54",
+    "t": "Olisevicius fa esplodere Desio! Cantù si sblocca contro Trento",
+    "s": "NBAPassion",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWZQSWdLSGJjSXlJMUFPVGJSa1k2QWQ3ZFl0TGEwOWg1bUlBNTlRRTBSZDVHUzFKaUJ5ZGg1X2dxaHNWRnprZGlaeHltMTIwamplWjhhQXhUSy16UEl6UlhaWHhSSVFPOUh5bEdLMk0zaFc4MU42b1R5dXU0MDB4Qi1pZXl6UW55aGRldmQ2eTBiNjRVZjhxR05JVDZCN1dRNlYxUUQxNk5yNElDeDNF?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "22:47",
+    "t": "Olisevicius regala la prima gioia a Cantù, battuta Trento in rimonta",
+    "s": "Basketinside.com",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMzJqWDZpZ2NTQVN1RTkzWE1sU2RBVXVlN1JVQUxFSmxDS0dLYmdoNGIzRUwwSWdvZ1pYVXdsZXYzUDh4T3pvVG51aGhacWxSU2owbVM0Tnh3THdXeDlZdUs1RVlQb09VNElSUUdCTkZyWXpIRG5CdEZreE50bWl0bEdBOTBzaWxaXzdKMDE3cWtqMzdvck05UFUwc19OMjJfRVNhd3dJRVpkSEMwV1VBRTQwTXc0UWgzUE5v?oc=5"
    }
   ],
   "como": [
    {
     "d": "2026-12-19",
-    "h": "21:16",
-    "t": "Milan-Como, Fabregas: \"Ho visto una bella partita di calcio, spiace per Gila\"",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEFpS2JOWTdGaWpLUGdzczNXbzlKaVZaSFFPcDdCT290MndhOGEzTElFeFg2ejlOdkVENVRIVlk2QWlhRFZ2YWRtSXc5OUtGUV9yajM2TE5KcG13dGRESl9OTUNQczRTeEtmeUtOVkJLT3p2bXFtUG91NFU1NUo0TFl4TEtBN284dGJJ?oc=5"
+    "h": "22:32",
+    "t": "Milan-Como, le pagelle: Pavlovic la solita certezza, 6,5. Douvikas non graffia: 5,5",
+    "s": "La Gazzetta dello Sport",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlN2RjBUR0J3S2tOV0pOaUtta2xkSE1jN3NzRE5hWllGdTRSc0ZnazJEUHl5aWF5MGtDZ3lTcm50UWI5Z3h4ZWFhUEZEQS1IaFVNMFdFOEwyNU9lTDFoMmNOaXRkU1h6RWt1NG8wUGlEdUZvTGMtVzkxWHVSemxmSzZtOFV5bXRzNHFLN19wekhIanM2LXdlbzIyMEI0Wk5s0gGmAUFVX3lxTFBIeFRMVzVsYjItd0ZTeUNvWTFpeGF5TEdiWWs3ZG1Oc3JINkJ1WE9hZlF3VnhxTG4zeE9lZnRsd2JZWXRMd08yVU5HcFZjeWE4VG5YU2tRLVJZOWY0bjNmMktpZmFXQmIzQmcwd25KalF3Y3l0QTRSLVhHeWJUb2V4MWk2ZHRBcjZ0NFFVVVJlbXhJSFphVTdnRTdUMmVMVjJuNTY5VGc?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "21:14",
-    "t": "Le parole di Nico Paz, che è intervenuto ai microfoni di DAZN al fischio finale di Milan-Como",
-    "s": "www.calciocomo.it",
-    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHdXQ1M5OUJldkk3aXBtVXlDOGw1UWF0YnVVQnpUMnlYdnBWOFY3Z29hSXFxWmNrQU9TRExXTng2LXRxODJDOHVRbkNlR1d4MVJfeU1aZlYxbmloM2t2WW92aXRpOVhTWFdHdzZtVFN6b3lfVlVCSmtvUHk2ckNHSnZldGtRaF9GcERyNlliemxtNEtld25tYg?oc=5"
+    "h": "22:28",
+    "t": "Milan-Como 1907 1-1 | Match Report Serie A Enilive",
+    "s": "Como 1907",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12U1JFV0szOVp6ZEFVMFlESU0yMV9lU1JOd24tWHhEVkx2Nk5EQUFpTGZ2LXEyX1U2STc0Wk9YZ1gwX3ZJeGxrbXh4NnRORExMWGEwUTc4VE5DNzBtLUw2SHRidnMtbXd3QlhPVS0tVVBTRFo4T0R5Ul9yZFRMWDQ?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:53",
-    "t": "Como, Fabregas: \"2026 anno indimenticabile, oggi bella partita di calcio\"",
-    "s": "L'Interista",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUFHSTNuV1ZTUnRNSjBmSjdDOUhyQXFuVGFBMUF4anMxeDczYlg4LUFOdlJrYjhZbUdsLTVQaTJ0WlRYYWh6R0F4aTNNYWtNYkdjcU1rUHpNWHZBY05XVGJMcmZycmkxMnpuLU9DN1cwN1dXUnVlNm9tVTBsQnY2NUFMbUl3WjJMNnlkNGVyeWhPbUp6Um9UUWdrSnBZRXVm?oc=5"
+    "h": "22:18",
+    "t": "Statistiche Milan - Como: Risultati Calcio",
+    "s": "eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmIzZHF5UHk4b2ZOdm1fUHRZZTdWUVN3SUtwRzVxS3I5Z253cjNYZGZMaXhiNU1GajFoRjhOWVRYeVh4MjRkS0hmTjV1S1NEWnJ4bU9BUkVDQUdlazk5cGxzSlRzMjBvaGtzNC05NEplQ0NTV3VUTVRfR0xtTXJSV3hOUkNsTXlwRnktVlNHLUk4ajA?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:22",
-    "t": "Milan-Como, parla Fabregas: \"Abbiamo vissuto una bella partita di calcio. Gila? Gli mando un abbraccio\"",
-    "s": "Pianeta Milan",
-    "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVVRGTVJjVXU3MGdnRlZQZ3VqTEJfcE52bG1WV0hscjJEOWlJRlJYRXBfZmJkNll5Z3RTR1gycy1vV0U5MEkxaDNkbDF6ZWFUYnJ2M1RQcTFjbUlRdjJtQUYyYkxwVklLTFNxRE9EY01Pd3FLU2hKRjRxQ2RKdXIzRlVLSWJfR3RVb2hwWGdQSEZSV3VnRmgwZGY3dG11cGl2ZHM1X3IwM29DLV9aSkxyZVBrdFBCMmpOWkVTM2JfTjgzS3ZBZjFLaVJvNGZYWHhtUF93QkJ4Z0ttdkNVNFlHeHJCT1NNLXhJV2YxM0ZUb196UdIB9wFBVV95cUxNdmRpdkh4MGNRUE9FZGNvajFYME14SmFKbzVEc1VpOEtKQmpTbGlyMldxLU9KUjQ1dGFYc3JLQlpFM3JjZHRrU0w3OThqU2xfRlFULVZReFdGNU5tYkpqRE5zTEdhcGVlZnYzVGdfaTdjODFleHlVM0hkeGZqdXJBY2tMQUVBSmRrQWRFNlU1ZGNsOGhnM1JPZXM2LTdrZFRaN0tXbTdJd0Z5V3QyanNRUDRGaUxsdHl1UlZybXhST0hwMGk3UlN5YThzNnBZQ3ZDdXlVbGRnY1lnNUlTRDFZUzFhOTZrX0dhTFRkSEYtWi02b19QQzJZ?oc=5"
+    "h": "22:16",
+    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
+    "s": "La Gazzetta del Mezzogiorno",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOczNGM3I1aDBVRDY0ZV9tdmdxeDZYMlptQkpONTROd1Y1QmQ0bEFka1NXU2wzZ0o0aS15N3pZRU41a3JLVmJ3UkxsZXA0NkhmU2JyMnZIOXVlUXRnTmFEVkp0YUN5Zkg1Z012S1NPcDlOdnFialBMY2EzQjBNbDNQNXdBRE01bXYzY1FicDJQdEZXT1cxakVRdWZXM3Z6UTlJSnlCdnQ1SGFfTDZ1VU9FalFhbXRmTEFpcFFGSWNB?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:19",
-    "t": "Como, Fabregas: \"Ho visto una bella partita di calcio stasera\"",
+    "h": "22:11",
+    "t": "Il Como si stringe attorno a Gila: \"Tutto il Como 1907 augura a Mario Gila una pronta e completa guarigione dopo l’infortunio subito\"",
     "s": "Milan News",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR3hKWUhYYUlWRXpoWlBaakFqRUhNNDNrVmdoZEZISmVxeHp4UWw0Tm5wbnpLdl9UdHN0TGF3UEhTbkExSm9CMzVxUTZQRk1lcTdhQXluNFlHazItTmo5ektidDV6ZmNSTTJGOXh1RUl3N3Z2ckRVemZza08wbS1HNnBIWERxUnFGSmVNdkFRekZOZi11?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQW1tVkZLaEF3QjNiSFYxX3lmT0FrTVFtVG95VkxNYmpTUml5Wml1X21DSExiVlZCT2dwdGtrX290cmpCNDNySEYzODNzTTV5VDhSZWJuNXZWb1hJa2tPU1JzdHBuZUl6NFJUTzdBV3QyZ0dBcFplTGQ4Sm1UcTVSSjUyc3NzNHVIcG1PR2t5X1AtQkJZazR5ZVpfaWxvVDUzdVQ2eGUxQWZhX2RzaDZLVWtLMWtkVkV2czVlRTNsLWRiTzRZWllROHRNSkpNZl9v?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:18",
-    "t": "Milan-Como 1-1: Nico Paz risponde al vantaggio di Pulisic",
-    "s": "Quotidiano Sportivo",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkhLSjFZc29pS0oyWEw5SzJVbm84NVo4Zmg0d01paUg3Z0pGeDdndGhyVVp4RTBIU2ptR01ZbWN1b2ppbjRfakJyeHdBRTc0X2gwYjlCbGRrMTJNUk90UFNoTE5aRFhMRjRrZ2ttRTRBeG9Hd0ZNNVN3ZGFQLUlCNHNCd1kxMGtCUmk4WGlLdlRhcEloVzJuRG9zYTkyb2hYanpj?oc=5"
+    "h": "22:03",
+    "t": "Paz risponde a Pulisic, Milan-Como finisce 1-1",
+    "s": "NapoliPiù",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GeUJoTjFxY0JRT1dZVmxDUWwzZERodVNndzRwRDRiZXJldnV2LUM1VDVOTTE3dmVmRTNuUV82ZVlQRTVQLWJxWUtsUjgtaWprYjNDMVhMbkRha3BCaFNiU1BQQWFOR0Q5c19CLWFXTklEMWhOenc?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:13",
-    "t": "VIDEO. Milan-Como 1-1: gol e highlights",
-    "s": "Sky Sport",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTU1jMFA1Y1RqVTRaa00wamVSbEo3WVhtazJmR1lhRC1mZFVqQnlGd0w4bXlYNW5uRURvMHFFVHBZNWVBZHpSSi1sTlduSWZyR3BIUDhfeGNhdWprTkxIWUVMZDNycEZuZ1F1RXFOei1ERW4tb2s0NTVMSDBkMURVaFZtb3h6RHprTy0zZHg5QQ?oc=5"
+    "h": "21:25",
+    "t": "Pulisic e Nico Paz, Milan-Como è pari show ma la vetta si allontana",
+    "s": "ANSA",
+    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWRzU3pKVXJ6aWp5NVI2R08wUHQ0LVZSS2FBTUVnTy1DQXJ5ci1vd3pKcDNnLVJPNTd5d3o3RWpPTGZBYVJrMWZURG85clhqSTNsNXM4bjdObjhUdmFzcWk0M3A4Wmp2dDNGUUVKZUJ5d3BLSGkxMFliSGZnam5ySzJtSDd0YXRET2NBVi1kNzdKQXppYnBVX213YlBNZTlmdHZNTUdROVFsTVgwWEVLbDAybUk4Q2dyam5UYWh0TWk5Z1V3SnI2bjVwd2lIYkhlNUdXM3NaX25laVVGS2hJeHk3VHNOQnNaYUJ6S1RvZ1RjWHpZbHVKaQ?oc=5"
    },
    {
     "d": "2026-12-19",
-    "h": "20:03",
-    "t": "Calcio, Milan-Como finisce 1-1",
-    "s": "RaiNews",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPemhHR2JtOG92QVRHSk9tWUQxNjF4WmNYVUc5WE5rWjlxY0E0Y0ltUWM0OFdycW1xZUg3X1F2S0NzT2Jvc255SXRGSjljeU85MlBJYU9GVWN4N2NCQ01oRVNjS2NCeVFLNzNWMnRyOU1lTWJtZDU1WlR2V0FYTW1WdnQ4dnZGb0dfWWhCYm56QWNYYkpiRV9PMWFrYml2OEh1d3ZTN2NtelpFTmhSeEJwTmZfYk7SAboBQVVfeXFMUGozclFfS0ctUnd0UEU3ZmdjUm1nNGNZYjhyU0hNOUx0bXNsbTdPVUJpdXZXcGM3anI5c0dpLUdLdlVsblZ0NHE4bWMtaE5vMkxQWFppTHEtUUUyUnZTaVllSnpzZmkyU0M0TnZ6Q2NLWjZ3T0ZmSEREQ3ZCckQxUThIbnotVFZHYkpjVFd0b2lOLVROdjVxTzJyUDZVZzk1QmQ4RkNBbGtnRmZnb2FBaFRwWTMyZjRlbVR3?oc=5"
+    "h": "21:20",
+    "t": "Milan-Como, grave infortunio per Gila: esce in barella, le sue condizioni e quando può rientrare",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSWcydlN4YmZwcjEyMlhjTjV2RVBrZS11YlJidUo0MGdwU0h1SXNESFNTdUhlbW5WY21YZEhFeG5tRVh3aEpLRWgzTGhFNktIUHU5TDNtYkRiZk9nZlNkWGpDVFBxNFJYSEc2T1JMWG9CM3NVeVZ4Z1RrRlNLUzg4c1NfYmQwNnc1bHBoRWZxaS1KSG5JTVBoYnlSeHVHR2E2ZlRCSzRMWnZ4THhRU1NTNEs2bXR5VTJQVEdCV3JWdnI4ZUhVaWR6ejBDLUU3WWxUWWlUVnNEUHA?oc=5"
    }
   ]
  },
@@ -840,17 +1066,16 @@
    ]
   }
  },
- "updated": "2026-12-19T20:37:44+00:00",
+ "updated": "2026-12-19T23:29:09+00:00",
  "log": [
-  "risultato Milan – Como 1-1",
   "classifica milan 3 35",
   "classifica como 5 33",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 0 partite None",
+  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
   "notizie milan 3",
-  "notizie cantu 0",
-  "notizie como 1",
+  "notizie cantu 3",
+  "notizie como 2",
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
