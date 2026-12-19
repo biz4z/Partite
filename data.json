@@ -372,6 +372,13 @@
  "press": {
   "milan": [
    {
+    "d": "2026-12-19",
+    "h": "01:05",
+    "t": "Quali giocatori di oggi giocherebbero nel Milan di Ancelotti?",
+    "s": "OneFootball",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDJEcm5DZG5OM3NCcGduTHdSLUNDYkdFazBqMXk4b0NrNDlnaHJCbWNnOTZzYWZwTG9YSUhGMkxpOWpzdm55a2RGX2xnZEdTNEhYTHV0ODllZHpJM0ZGOWVFZzc5N2JWcjloRjJ5VUR4aTE0NGtNZ00ycVFxTzVCVVFmaFc2d3lPY1RraWdQbzliVEh2dVY5djc2Ujd5b3BIZEM4dA?oc=5"
+   },
+   {
     "d": "2026-12-18",
     "h": "23:16",
     "t": "A Frosinone una Lazio da scudetto, l'Inter risponde. Attesa per Milan-Como",
@@ -402,7 +409,7 @@
    {
     "d": "2026-12-18",
     "h": "18:54",
-    "t": "Milan, la probabile formazione contro il Como: sugli esterni la coppia Bartesaghi-Moreira",
+    "t": "Milan a trazione anteriore: la probabile formazione e le novità di Amorim contro il Como",
     "s": "Gianluca Di Marzio",
     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbFdvWlhKREpZLWstTUZELTA0dWZTdEd6TjZ0b002SDF1LTNtM0l5OVhlWmNPLWVpUVVVS3A4RFNhNVRzRGFteGNrR2xSSXVjUnRncjEzVVlGUTVncFlfVWk4Z3lHcmxESUp0Y3RDQ0w2ZW1zTGFvc0NyOUdLLWNaeFVOcUMwLThzS1U0emw2NHVmSHBoRko5YlRqcmR4SFFHbExj?oc=5"
    },
@@ -419,13 +426,6 @@
     "t": "Milan, Natale Show: da Berlusconi a Cardinale",
     "s": "Sportmediaset",
     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0JRS3NRdGF0T2xvLWsxMjk0Slk4NlFfZUl2ZTJtT3J2bm9NQ2VETUk0MUZJb0JMbU5FNDBYMk1TOUJKaGh2QVQ4Yjh6NU9TTk4xR280azFWUTFfRENqZTh2U050R1VIVmgxUW9LcEwtZGhRY1dRZlNTN0VXTU5vdThad0lST1ROTmY0aXRiZVJ2YTV1VG5janBkbGljckRvb0toRExQZkp6LThyWWZMcTFZWHBrbFJnc0HSAXZBVV95cUxPS2w1RDR6aWFhdEw3SmZBc1VnRUZlOFBwQV84THN6R3lGOVFWYTNCQmxnbW5aWTNZTnJJWWQyNUNqRTJHY09fMzdhWXl3a3FCM1F4T3RzZXM1eDVfanh2emVta1B5djc5dWh6Y2VZVThKOUpEanpn?oc=5"
-   },
-   {
-    "d": "2026-12-18",
-    "h": "17:53",
-    "t": "Bucchioni: \"Maldini torna al Milan? Cardinale ha capito il calcio italiano\"",
-    "s": "TUTTOmercatoWEB",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeG85WlUwUk5wTmJLYnkxeTA2TWx6WVUzMmF3MXMydmZDMHBVSTF6RklRUjdhLWR2MEpXcThOQVhkQ0xzZXNPc0I2M1pEUzZNRlVmX3BxeGxfZUNSWFlDLXVmeldsd3NOZG54cGNvd1Q0Q09ua2lTUUI2bzhNRjBaV1FnbjlCM0Jub1BMY1R6VFFwMlV6OGVzc05UdnkxZ0FBbWVaeXNaUXJwaVJ3SGRsdTlDVjRDZkU?oc=5"
    }
   ],
   "cantu": [
@@ -488,25 +488,32 @@
   ],
   "como": [
    {
+    "d": "2026-12-19",
+    "h": "02:17",
+    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
+    "s": "La Gazzetta del Mezzogiorno",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRnBuNjQ5ZjVCU0JHWWJVMWhIbWQtVUkweWExVy1qOVJxZ3c1eWFXZDBBMVp3d0VvdDR2djVMTUp5azVCbjhzUmF4WC04R1A0V3Y3YlUwM0ZkSVdGRkxQX0UzQkcwMjFKT3NZOG5qaWtHTUZCWUFxQnVBamFaaTVpWXpXUkFqM1ozV01zckV5QUVMbVotcWJFcTl2TUVzV0dTc1BWYXRpN2ZLekFLejQ1YUpEU3JCbEhJVzlfWGlB?oc=5"
+   },
+   {
+    "d": "2026-12-19",
+    "h": "01:00",
+    "t": "Probabile Formazione Milan - Como - 16° Giornata",
+    "s": "La Gazzetta dello Sport",
+    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Y2h3VGJ5YmU4MUc1VTZwcXl4SDZSdWpfS1RPYUZna3JZSUsxTXQwbUVhWEJZZVh2d3ZDZzJZR29OZ2I1aDJaYmRreUdvUDFmMnd6NHBLLW1GZk1zeWxjbVVYaXVUZFpyU2RR?oc=5"
+   },
+   {
+    "d": "2026-12-18",
+    "h": "23:55",
+    "t": "Milan - Como in Diretta Streaming | DAZN IT",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTkh0WGJkWGZCRmF1dXBQRUpoemR5MUptVUxvRUFGeEFzbkNFMzVOTDlaZ0xnQmo0R1lIMHNkQk53NVpXWmNmQ0RxV2Q1YVdrazhhTmYyVUM4UTc4NHdDcGVEVGJZbTk0d2RIaXNybTdSemttcmhudEpXTmM4OUxkMUV3dnZQNWI5bnBBWQ?oc=5"
+   },
+   {
     "d": "2026-12-18",
     "h": "23:16",
     "t": "A Frosinone una Lazio da scudetto, l'Inter risponde. Attesa per Milan-Como",
     "s": "ANSA",
     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPc1ZReU04bHM3Z1ZBM2RGT2dyTXdKTUNBX3VQSkRFcnN2Nng3bkozOHRZYlp4OW1xZGZsbVpldVE2TUowMzVHRlpOTzM4c0p0QlpxdE9lUERrVlJGZzlxcEVXY3pDc2ZVVmtWWEQ1VnVRZmRoUFVyaUY1dmRMN3A0eXNnRTlxTUM3ZWd3MnZUejRkN01fWE5sdk5mcmpzRnJmZXJxOWZPWXJuQUxTV3I1czBJVW1CMldpY3lIeEt5elhNSHZrdER1eDBMQUNWNU1IZmhmdWs2NHhhc2NzWkVRWjB2NldDdVhabkhMZXNUeUVvS3hoT09WZHhvZW9DUFoz0gGGAkFVX3lxTE9TbXI4Z3NDQWZjcm1RakJBdHdYNTFwNEQzVjdXTE5YR0xFM2I2RkRfcU94cVVlYXp1aGxxWjdFOWF1enVaXzBJZHNZUTNNaFpLVHFENFZBVmxYOUF2RTc4VjdYYlJibU9Gb285N3NjalNTTXl6OU8zOUdMRkl5QWVucDd5Mzl5WmlVZmVsVW1DU1NsZkJadDB5ODYzdlN4QmVqdkFJZ3J2ZG5aQ1hiSTNjMzRTY014R3NQWUVDcTE3NkN4amNETUNQVWlEQWhaX2ZIYVh6R0pyaHlhemE0dC1DVG9wOW44TG9hejBaSm9WcjVQSnpvalNPLWV6LWFtQTVjaDI1cVE?oc=5"
-   },
-   {
-    "d": "2026-12-18",
-    "h": "22:16",
-    "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
-    "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOERYcDIwRkNjRHlvSWJUR2FXazBlN2ZIQkhfX0RERk80amkwc21ZVzJaNExMZmhNMHViVzM3T3ZMOHFiUm1pWU5IM2NzV19QRUQ5a29EQ0JFcFZpS2ViajZtNkpTMHlwcHVJZTRkWjZLTjNvRFF6cUJFd0JhdFFFcGE3VWJqRDZMaGc4SVdxNmlOQ2xzN0dsSXFwbTZkcXY5dFdKZmZ3d294Y3dERkVUcDFoVDFmLWJKOGVnOGN3?oc=5"
-   },
-   {
-    "d": "2026-12-18",
-    "h": "22:01",
-    "t": "Probabile Formazione Milan - Como - 16° Giornata",
-    "s": "La Gazzetta dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Y2h3VGJ5YmU4MUc1VTZwcXl4SDZSdWpfS1RPYUZna3JZSUsxTXQwbUVhWEJZZVh2d3ZDZzJZR29OZ2I1aDJaYmRreUdvUDFmMnd6NHBLLW1GZk1zeWxjbVVYaXVUZFpyU2RR?oc=5"
    },
    {
     "d": "2026-12-18",
@@ -531,17 +538,10 @@
    },
    {
     "d": "2026-12-18",
-    "h": "17:41",
-    "t": "Il Como si prepara a giocare contro il Milan: «I 70mila di San Siro? Nessuna paura, abbiamo l’amore dei nostri tifosi»",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG5kNlBfNWNDUEEtR2xlbGZJTjdpM1JfaXdnTzRCOEZhLWY5eVAzTkdCQmxZVENwMVFUUnVMRWhwcGpqYXc5eXR2VTlJdDVKTGlkNWIzQVhiVTBVWFdlVXhPQk5hSzQzTno3YXBJdTZpVi02U3JEODR4VXJ4RkFHbVRXanhwemN5QkU2Y01nWVJuUnkzLVhGZWNsWld3R2RueDFabnZ1bWw1Nnl3TkIxX1RYS0tremM?oc=5"
-   },
-   {
-    "d": "2026-12-18",
-    "h": "17:18",
-    "t": "Milan-Como in chiaro e in esclusiva: Dazn prepara un altro weekend di grande calcio",
-    "s": "La Gazzetta dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd19LODZlbkxLczJSX1d0cGcxUVppOU5MWHpFa002YkI5YlY4Z1dZU3hzSG5TZlF4blhaYTRsaVAzSWRGdkI1RDhRd0RVaDUtOUJwSnJTU0FVUC1xXzZ1dnc3aTRaVFYwUnhYVXFuTFN1ZFNidzJucm0wZVZCNFNlWXljOWJQelpTMHdfbXR5eXNvVkNxN1VQS2NxeWJOdE42czd1b0V1bUUwMkxIbEZrblczemVsbTZoZzBVWkhOS1BqajRXRDc0a3dHUUl3Xzd1VVhXWE9YaEZwSTVM0gHiAUFVX3lxTE1oVWoxVldtZEVuYlV0eWFPVWN6MVJCT0VFNVNoSERwNVpWU2tqb29IcEFkQmtVc2FZc21JdExDV2xNRHhlYjdsQlJKbmF2VXViX2JuSEl3ZWlDcEpHSXdUcHB5c0RuemZUNEUwbThHcndMWDFVM1gyNGNzS3dFUmdoeFhQNS0zVFFUMHFRTGRkRjBwZHQyWmNGUVVNSGFldWxFQ1NWUTF0WERzRWZrSUhnb2tNQ05GVHNRaEtrMFlaWUw3Z2JmUERpZWxBYkxGazd0eXNqQUpmNFhtQTBJbU91VlE?oc=5"
+    "h": "18:05",
+    "t": "Fabregas in conferenza stampa verso Milan Como: «Non sono un maestro in niente, Amorim è molti passi avanti a me. Ecco chi può vincere lo Scudetto quest'anno»",
+    "s": "Calcio News 24",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzZpaHJCa2s1UF9LUldXeUowRWo0aVdsZ1BVVFlyNUtkUmEtZWRMVlU4SWd2VEJUcWlhQTRtMDdxa3hXMnZUUWt5REtWOUhZRUVlS2ZjSTNYYjAxWlNkMUtSYzZqQ21FdU0ySWRDUnpOdWFBVENQdk5Fb0FnRHB0NHc1bzJFUVBBeTl4R1prdXRhc0c5VEE?oc=5"
    }
   ]
  },
@@ -1073,7 +1073,7 @@
    ]
   }
  },
- "updated": "2026-12-18T23:07:25+00:00",
+ "updated": "2026-12-19T02:01:32+00:00",
  "log": [
   "non finita Milan – Como STATUS_SCHEDULED",
   "classifica milan 3 34",
@@ -1085,7 +1085,7 @@
   "notizie cantu 3",
   "notizie como 1",
   "stampa milan 8",
-  "stampa cantu 8",
+  "ERR stampa cantu HTTP Error 429: Too Many Requests",
   "stampa como 8",
   "calendario milan 23 partite future",
   "calendario como 23 partite future",
