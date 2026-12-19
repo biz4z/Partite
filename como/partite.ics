@@ -245,21 +245,6 @@ DESCRIPTION:Serie A calcio · 15ª giornata\nTV: DAZN · Sky / NOW\nRisult
 LOCATION:DAZN · Sky / NOW
 END:VEVENT
 BEGIN:VEVENT
-UID:aa2a53f6a754ef3d@biz4z.github.io
-DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20261219T180000
-DURATION:PT2H
-SUMMARY:⚽ Milan – Como
-DESCRIPTION:Serie A calcio · 16ª giornata\nTV: DAZN\nhttps://biz4z.githu
- b.io/Partite/
-LOCATION:DAZN
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Milan – Como tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a96dbb307885353f@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20270103T150000
@@ -310,7 +295,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20270116T150000
 DURATION:PT2H
 SUMMARY:⚽ Cagliari – Como
-DESCRIPTION:Serie A calcio · 20ª giornata\nTV: DAZN\nhttps://biz4z.githu
+DESCRIPTION:Serie A calcio · 19ª giornata\nTV: DAZN\nhttps://biz4z.githu
  b.io/Partite/
 LOCATION:DAZN
 BEGIN:VALARM
@@ -340,7 +325,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20270124T150000
 DURATION:PT2H
 SUMMARY:⚽ Como – Napoli
-DESCRIPTION:Serie A calcio · 21ª giornata\nTV: DAZN\nhttps://biz4z.githu
+DESCRIPTION:Serie A calcio · 20ª giornata\nTV: DAZN\nhttps://biz4z.githu
  b.io/Partite/
 LOCATION:DAZN
 BEGIN:VALARM
@@ -370,7 +355,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:⚽ Sassuolo – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 22ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 21ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -380,7 +365,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:⚽ Como – Monza
-DESCRIPTION:Orario da definire\nSerie A calcio · 23ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 22ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -390,7 +375,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:⚽ Bologna – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 24ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 23ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -400,7 +385,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:⚽ Como – Torino
-DESCRIPTION:Orario da definire\nSerie A calcio · 25ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 24ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -420,7 +405,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:⚽ Lecce – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 27ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 26ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -430,7 +415,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:⚽ Como – Udinese
-DESCRIPTION:Orario da definire\nSerie A calcio · 28ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 27ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -440,7 +425,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:⚽ Juventus – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 29ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 28ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -450,7 +435,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:⚽ Como – Fiorentina
-DESCRIPTION:Orario da definire\nSerie A calcio · 30ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 29ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -460,7 +445,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:⚽ Parma – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 31ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 30ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -470,7 +455,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:⚽ Como – Frosinone
-DESCRIPTION:Orario da definire\nSerie A calcio · 32ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 31ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -480,7 +465,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:⚽ Lazio – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 33ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 32ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -490,7 +475,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:⚽ Como – Inter
-DESCRIPTION:Orario da definire\nSerie A calcio · 34ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 33ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -500,7 +485,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:⚽ Venezia – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 35ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 34ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -510,7 +495,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:⚽ Como – Atalanta
-DESCRIPTION:Orario da definire\nSerie A calcio · 36ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 35ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -520,7 +505,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:⚽ Roma – Como
-DESCRIPTION:Orario da definire\nSerie A calcio · 37ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 36ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
@@ -530,7 +515,7 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:⚽ Como – Genoa
-DESCRIPTION:Orario da definire\nSerie A calcio · 38ª giornata\nTV: DAZN\
+DESCRIPTION:Orario da definire\nSerie A calcio · 37ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
 END:VEVENT
