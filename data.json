@@ -103,8 +103,229 @@
   }
  },
  "cantu": {
-  "games": [],
-  "standing": null
+  "games": [
+   {
+    "date": "2026-09-26",
+    "time": "20:00",
+    "home": "Venezia",
+    "away": "Cantù",
+    "score": "85-73"
+   },
+   {
+    "date": "2026-10-05",
+    "time": "20:00",
+    "home": "Cantù",
+    "away": "Udine",
+    "score": "84-85"
+   },
+   {
+    "date": "2026-10-11",
+    "time": "17:00",
+    "home": "Cantù",
+    "away": "Napoli",
+    "score": "80-99"
+   },
+   {
+    "date": "2026-10-18",
+    "time": "18:00",
+    "home": "Trieste",
+    "away": "Cantù",
+    "score": "92-72"
+   },
+   {
+    "date": "2026-10-25",
+    "time": "18:30",
+    "home": "Reggio Emilia",
+    "away": "Cantù",
+    "score": "81-60"
+   },
+   {
+    "date": "2026-11-02",
+    "time": "20:30",
+    "home": "Cantù",
+    "away": "Olimpia Milano",
+    "score": "82-95"
+   },
+   {
+    "date": "2026-11-08",
+    "time": "16:00",
+    "home": "Maxima Roma",
+    "away": "Cantù",
+    "score": "99-87"
+   },
+   {
+    "date": "2026-11-15",
+    "time": "17:30",
+    "home": "Cantù",
+    "away": "Tortona",
+    "score": "92-106"
+   },
+   {
+    "date": "2026-11-22",
+    "time": "17:30",
+    "home": "Scafati",
+    "away": "Cantù",
+    "score": "83-67"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "16:00",
+    "home": "Cantù",
+    "away": "Varese",
+    "score": "86-91"
+   },
+   {
+    "date": "2026-12-12",
+    "time": "20:30",
+    "home": "Verona",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2026-12-19",
+    "time": "20:30",
+    "home": "Cantù",
+    "away": "Trento",
+    "score": ""
+   },
+   {
+    "date": "2026-12-27",
+    "time": "12:00",
+    "home": "BC Roma",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-01-03",
+    "time": "17:30",
+    "home": "Cantù",
+    "away": "Treviso",
+    "score": ""
+   },
+   {
+    "date": "2027-01-10",
+    "time": "",
+    "home": "Virtus Bologna",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-01-17",
+    "time": "",
+    "home": "Cantù",
+    "away": "Trieste",
+    "score": ""
+   },
+   {
+    "date": "2027-01-24",
+    "time": "",
+    "home": "Udine",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-01-31",
+    "time": "",
+    "home": "Cantù",
+    "away": "Verona",
+    "score": ""
+   },
+   {
+    "date": "2027-02-07",
+    "time": "",
+    "home": "Varese",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-02-14",
+    "time": "",
+    "home": "Cantù",
+    "away": "BC Roma",
+    "score": ""
+   },
+   {
+    "date": "2027-03-07",
+    "time": "",
+    "home": "Cantù",
+    "away": "Maxima Roma",
+    "score": ""
+   },
+   {
+    "date": "2027-03-14",
+    "time": "",
+    "home": "Treviso",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-03-21",
+    "time": "",
+    "home": "Cantù",
+    "away": "Scafati",
+    "score": ""
+   },
+   {
+    "date": "2027-03-27",
+    "time": "",
+    "home": "Trento",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-04-04",
+    "time": "",
+    "home": "Cantù",
+    "away": "Reggio Emilia",
+    "score": ""
+   },
+   {
+    "date": "2027-04-11",
+    "time": "",
+    "home": "Tortona",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-04-18",
+    "time": "",
+    "home": "Cantù",
+    "away": "Virtus Bologna",
+    "score": ""
+   },
+   {
+    "date": "2027-04-25",
+    "time": "",
+    "home": "Olimpia Milano",
+    "away": "Cantù",
+    "score": ""
+   },
+   {
+    "date": "2027-05-02",
+    "time": "",
+    "home": "Cantù",
+    "away": "Venezia",
+    "score": ""
+   },
+   {
+    "date": "2027-05-09",
+    "time": "",
+    "home": "Napoli",
+    "away": "Cantù",
+    "score": ""
+   }
+  ],
+  "standing": {
+   "pos": 16,
+   "pts": 0,
+   "g": 10,
+   "up": {
+    "n": "Scafati",
+    "pos": 15,
+    "pts": 4
+   },
+   "dn": null
+  }
  },
  "news": {
   "milan": [
@@ -126,6 +347,11 @@
   ],
   "cantu": [
    {
+    "d": "2026-12-20",
+    "t": "Infortunio per Riccardo Moraschini",
+    "u": "https://pallacanestrocantu.com/infortunio-per-riccardo-moraschini/"
+   },
+   {
     "d": "2026-12-19",
     "t": "Olisevicius: “Continuiamo a lavorare duro”",
     "u": "https://pallacanestrocantu.com/olisevicius-continuiamo-a-lavorare-duro/"
@@ -134,11 +360,6 @@
     "d": "2026-12-19",
     "t": "Brotto: “Abbiamo giocato Una partita solida”",
     "u": "https://pallacanestrocantu.com/brotto-abbiamo-giocato-una-partita-solida/"
-   },
-   {
-    "d": "2026-12-19",
-    "t": "Cantù rimonta e batte Trento 91-90",
-    "u": "https://pallacanestrocantu.com/cantu-rimonta-e-batte-trento-91-90/"
    }
   ],
   "como": [
@@ -158,10 +379,24 @@
   "milan": [
    {
     "d": "2026-12-20",
+    "h": "23:39",
+    "t": "Milan, operazione riuscita per Gila. Il messaggio ai tifosi: “Grazie per l’affetto, non vi lascerò mai da soli”",
+    "s": "S&H Magazine",
+    "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUzRQMnBGSS1SLW95VHhhWWpWVUVuOFJ3RUw0SzM1dUt2b0JQVzFjTDF3anVGRkdzUHR2OE9SbFppMUoyNE9peHNfU0dnSkVrQjExMElnZGgzZEgxZENCQjZvX1RtN3FJNGZQTTZNMnVmVFBoUVZzWDZRYWdFNjM4dTYtVDdTLUo1Zm9mbUpBc1NGOC03aEZZX3h1YnhSV2NrM2hDV2tBM3VpYUVOYk9INHpYT2VQc0MtUkpOQmlvNEVzSkZ6dzZ1cURUV2NHUDJ1LVZUbEt2OHFxTy1fZ3Q1NUhRck8?oc=5"
+   },
+   {
+    "d": "2026-12-20",
+    "h": "21:38",
+    "t": "Quando torna Gabbia: dopo il grave infortunio di Gila il Milan aspetta anche lui",
+    "s": "Goal.com",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUVpJX0V3cERBdXBLMVFwb0YwYUg2dmFtSjJJUWVac2FxTFYyM09YTm4tUmlCdTM4U00tUWVSWFFNTFpRenJEUTNXZTJXdElWdmRnS1R2YWtGR2dhLVJqUE5BdGpZajY5Umd4dVJ6RkRzQ3VYVmV2R1lnSjBsS0NESUV0YURQUVF2eHhDSmdGWXVEUE1CeHRabEUxZGJKSk1XYWNIMmY3TUhURXNsQlBGQXgzcWx4MkQ1ZG1aR01tN3lrUUdwQk1TQkF6NA?oc=5"
+   },
+   {
+    "d": "2026-12-20",
     "h": "20:26",
     "t": "Calcio donne: Juve avanza in Coppa Italia, ai quarti c'è il Milan",
     "s": "ANSA",
-    "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMU40LUYzUENjRlBGYW5pMFNjVEJacEdzUkJieGpUeGJja002ODlmS3lzanFFaUdkU3FIVGRjNHdMV3lEMHZBbWk1LVY4UHZfWmNwa1JMRHFfanRsZmVxVm9sWUNSTm5pbEx2X2t6U3hQazFmdHdmSVJRcjdsMlJnay1yZVNHZjdZemxjSWYwc1ItN1B6TEJfNEdCLVRibS0tNUtUMFJYQV9BdXBkUEpIdGM4U0drdFlkanJKVlVacThuc25TS3FldVZUaXp6eWtEMFkxVk1WVy1sNkZhOFZXaWV6LTd0dnfSAewBQVVfeXFMTVp3ZmIzWl85Tl80T3FnQ3N6VVlpNkJBejVOYVNGbnZua2lfY3RrZlBmZDN5WUEzUHJEVkkyRjc4ZkFlTVpiSzJmc0RGTklwN3c1MlBKcmdiY3M3OUQtREtnZG0wbXBXYldscXhKXzgxeURlT1BnQ1dXbjdUS0gySFRJZkQ2emRleXVuUjBTTHo5TW1WSW5hdXpsdXBaWTQ5dG9rTkFlb3lvMGFiZDFLU0hjR05sS084ZTQyRVFoQXhOMHVPSWhRcFBUVGxYU1piOHdaOFBjYS1OQk15Ym8tWTRBTUNMNmFrNm9MZmM?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU1NVZnhLTGhJSHA0LTJtcC13NjNKZEptekk3MkRoOUljUnZoQXZ2SFI0ZldraFRuZVZ1SHpaZ3JEWUVQeDNiR1o0a3NzUWJIMDFiTjNKUEYzUDJ2MGpkNVZwVW52XzRVajZuaTExdTFldGVERnRvR3Jacnc2b3lVLUp4clRwME1LXzVnNHhkckQ4bHBwNFZQeUNqNFNjMWg5Unc1WUtZaElzOVAzMnpwVWE4RjhnRGRIQkNIVnlaanIyLVVQU0o0bV9iY0VfOVAtSGg4b2pyaW5RdVBhOWFOeGE1dDJHZ2J0RGNVT1M3RUg5dHPSAfgBQVVfeXFMT2pUWWROdV81Wi1nY3NqdDhuOWR4Z3hNRXktVnd0Ym9jRjlzbnU1WGd3NDFTZkFsVmFZY1Q4NDFEek13elZ6SDRrcmFDWU56NFFNaFNVaUdKbThuYjNHQjFrMHRoaVNtNnRlb29ONmVYX1V3YXZlMzlxb2JYZzJ6NExTVnFrSUNfNkR6NkRKODR2VzhaaG1WbmdzU1ZZYWxTX05zc2xCTmdRQkY2MUh4WkdGQXI3UG12LVhXMDlzVmQ3MExDTlctbXpIaUlqbENSRlVIcEVUZndqSWZEalNyUC1tYVJpWXlhY0JjWGRNS0Q2aUVsWmFFcFc?oc=5"
    },
    {
     "d": "2026-12-20",
@@ -186,7 +421,7 @@
    },
    {
     "d": "2026-12-20",
-    "h": "17:33",
+    "h": "17:43",
     "t": "Milan, intervento perfettamente riuscito per Gila: la nota",
     "s": "Gianluca Di Marzio",
     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3JUTmFKX0F6TlFfa000a0FvX1NnVTRkTmlLWlJRSlBkYy1WQWctdHkzWVpfcjdhWGpISDRHSVJkeEx5bDhtQU9jRUpCanhMWHdrRG1ndFBGcHFIUDZrdEt4ckdSQkhBSWdXTEVrYVRGVlFjRVFfRTI0MEZzaXROVGl0UHFUTDZfTm1JNQ?oc=5"
@@ -197,20 +432,6 @@
     "t": "Il messaggio di Mario Gila ai tifosi del Milan dopo l'infortunio",
     "s": "DAZN",
     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMnc4aTNuME5mZHFGQzA3VjJ5UEI2VS1HVFo3UFV2SnMzVGpiTnExWnFhX0lQdDVSS0tmSTduRWJ4eF9zTnRlWm5nMG8yRnlmOHY2ckVFb2tScXJxR1ZWc3NUMEpObWRleEVYYVR5dlV0MkpVOWRzWEM3RTg1WElUSE9XVnJMZDZVTldFSE1SSFd5SU5OS3R0Ni1yczl3RmkxekYybXcxNndfWHc2YVViUjdPR1cwMUJQdzRZbXNtdlRtVmhsalNiOXFhdnFEVHNuX1kyRmEwYlNKS3VITU1F?oc=5"
-   },
-   {
-    "d": "2026-12-20",
-    "h": "16:52",
-    "t": "Milan, Gila: \"Tornerò più nuovo che mai e non vi lascerò soli\"",
-    "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSWhrOWVjOVJZYmtieHprcmk1T2VOTHZFcmRlQjc2Q2tlaVhULV9hNS01NXZYMTJZRUIzaEZ4M1ZjMHFSa1JpSURENTJMbWM5SVhiWlJNX0hGbkJhZEpUVS1yUnNhaHVhYVRSYXoxWE1ORWJYNzdmQ2RFRHBIM2JoWmhjNmZXZDJoYXJ4TXppdk1fTm1SV1JsOHR2TGpqUWhPX3NCWnZLWlo2RDRKdmhVeFBzWmdkUmVqeDlaOVhtM2hFekw2czA1MmNRb09lUdIBeEFVX3lxTFB0dnhYb3JhX29BdkUtX3lMdXlaeWVzMU9QeXNmanNUZjFvSU1DeWJpSXYzb0pxSGNwN0xpUHRIdklfU1ZwUG90aUE1bzdIdDRhN2FJQkV0LS1xM0VBbjM4b1ppRzIxSHRVQVRvUGc3TGF2UXZleGVSZw?oc=5"
-   },
-   {
-    "d": "2026-12-20",
-    "h": "13:59",
-    "t": "Milan vs Como : infortunio di Gila – Le foto",
-    "s": "LaPresse",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVpjQWVjNF8wbVE5Wm9xRU1iTk1VUFhPV1pIVktvU0pEZVIzUkVwNVhQZjdtMWpvX2xXVm5KMUxGVGUtakxnOE8xVnpEWC1adHFsZlgzVDJjWmtOWmRJX19RejdfU2YyT2hBRlFoSl9HWDA5VmcwN2ptMmI2RXRkRklxem5DaG1RX0Nn?oc=5"
    }
   ],
   "cantu": [
@@ -230,13 +451,6 @@
    },
    {
     "d": "2026-12-20",
-    "h": "16:58",
-    "t": "Cantù, infortunio per Riccardo Moraschini",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sRFZkS3gtaVhlU2kxQ2QtNk41NXVaTDBfcElBR29GWFB0T1V5ZjQwcU9GTVpkMHlDdER0REhEbnQyeDVBTTd6V0R2dTcyTVVELW02bGFnZGNnN2s5QWhxa2NNa2pQbjMxcUJXc2VSdUREN2hEMXdpU3dR?oc=5"
-   },
-   {
-    "d": "2026-12-20",
     "h": "14:36",
     "t": "Gli highlights di Acqua S.Bernardo Cantù – Dolomiti Energia Trentino",
     "s": "MegaBasket",
@@ -246,7 +460,7 @@
     "d": "2026-12-20",
     "h": "14:33",
     "t": "Basket, Serie A: Varese sbanca Napoli. Primo squillo di Cantù",
-    "s": "Quotidiano Sportivo",
+    "s": "QS Quotidiano Sportivo",
     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHktVEc0TnowZ3hWdjFQcjBrd01iMGNqWm0zQ1NtS01mNEN4QkZzZjRmU2xYS0NTcnJnS0s2LWN2YlNabkhISjVOQ0llLVY5V0dVU0RvOS1ub2xDdDNWM213SFNVLU9NT2R0NHphS3dGSWRLcGZZS2VuakV3Z04wUmd0cHZCbk1CbEJJRy1DbHZPSE93QmNDdnlxRGxPMUQyVXJTVzJ3?oc=5"
    },
    {
@@ -269,15 +483,29 @@
     "t": "Pallacanestro Cantù, coach Brotto ''Abbiamo giocato una partita solida. I ragazzi si meritano tutto, se lo merita la gente di Cantù''",
     "s": "basketmarche.it",
     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWkpiVExkS0l3RWhPbEllM1lFZ2dMOUR5dHZTQXdFTVA4RlNDOXlTdl8zRlhRaGJVclNYMEpNVEIyel8xUHVycWVHU1BkamNwS1lFYm5mUVdkX2w5YTE2NkkxMHd4eU5zSHRzX2k2eWVOb2paMWdLUUpiSk1pRTdDazJEMnhXb1JFTUtxZGJxMFpJWUgwUHZmdm5oemtObnZXb2c3LVFsV3hFMTNFZDdydHM2bnVEbTd5ZnFMRTVsN1B4dHU4RjdkX05PTDdCbWV2a2l0eEdHUTFlN0xkeE5qMzlxbjlkMnFpVnZOcGduTFFJZllGcjhWWXU0N2k?oc=5"
+   },
+   {
+    "d": "2026-12-20",
+    "h": "09:22",
+    "t": "La Pallacanestro Cantù esulta. Bene Calzavara con Udine, male Maddox con Tortona",
+    "s": "RealOlimpiaMilano",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVGVucnNpTTBmU3BQSVFIWXc3bnNCZWVVTURTLTBBUjdjckFLMUgxaWN5V2o4cDBlVHAyNGFjUXVqQmpmcUFub2kzVDdNWFVDaTVsV1h5aEpLY0l5T1BycmFCb3duY2piMFdBWEVvU1pDck9BYU5PM2hHcEJDTUdVOVM1TFZ5Y01ieHE1RGYzSlFvNEdBNExxeDRtLWVtZjRqczRjZ0trY0JqSndiV25mVm9TNnhjd05pbXF5MA?oc=5"
    }
   ],
   "como": [
    {
-    "d": "2026-12-20",
-    "h": "16:16",
+    "d": "2026-12-21",
+    "h": "00:16",
     "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
     "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdE9xeU1jX0VBOEFhc3VMZTNwV2ROajNCUFBnc1FyS1d4bHJZeWV5WWk4M2RkVnI2YzhLeHVUeEhxdkkxRDBRQ2d6OG5wMzdMdzlYakhyM2VkcW81dDdETnJVcW5rZWJEY2N5SmR6ZlhEYmMwOVplVFpVdXhod3VoX3ZuM0hoMl94RTZnX3NaQ0VmcVJMdDY1ZGt5elpzcFdoVTE1SzdYRDBsc2Z6NTJDVDFSUXVoUGsxNWs2ZE1B?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE5maXAydHhzQ0VwdWdFTVRGeVI2WDZlZUo4R0tOcjFiNF9tR2JVZXlmN19UM0NHejNUalFVSnR5WVBlY0h0SFZYUjJvSFZDSjloTlViaGp1Q0swa2JiMkt6ZTN6NlBEYWVlNlEzZ0RLcFlZa0pYeWhNRnEzQ2ZYOVY1bUNfSHEzUWREQ3ViemFIMjUzaFhkbHVmdEVmaE9zbE9DdHNvWmhhLW1BVjlxRTJxbnJJbG1GTU1TejZ3?oc=5"
+   },
+   {
+    "d": "2026-12-20",
+    "h": "22:24",
+    "t": "Betis - Como: 0-0 | Champions League - Risultati | Corriere della Sera",
+    "s": "Corriere della Sera",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjllWXMxeEwzY25pNDd6bW1ROHpNR3dEeXp5d0pVWkkzcVBTU29Yc2FHcVdnVzZzNjViUzQ5M3QtbElwdnJoTGVaOURULTVqTVJEdjdZUk1FbDJ5QWUzNlRJZmtvTEFaUGx0TjJWWElpVlFPY1I5N2xZbXRaSXU0TmprOXQxajY4eER6WjJBN0NxOWs?oc=5"
    },
    {
     "d": "2026-12-20",
@@ -292,13 +520,6 @@
     "t": "Sinner, oltre il tennis c’è il calcio: oggi sarà a San Siro per Milan-Como",
     "s": "Planetwin365 news",
     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYl9URGJId0dSMXI3OVI0X0cwSElUbUNCRmEtcWloMlZ2blpZN1JKVjdWMllOYVdUSVk1LU1uTUxRODhIbktSdjdsd1pudHJjUUg2eDY5eXVhYTRUc0Q2OW1ZeTZnSVVhQ3pTNFpIcmJLTUVoX3E1Y0txSEpyeTlSN1FTSkJoZG5hY3pIQ0tkU2VUNmIxWTZUcUZQOXlOcERMY2h2LWFCTGpab2ctbV9KN2puS3ZGTG9O?oc=5"
-   },
-   {
-    "d": "2026-12-20",
-    "h": "12:14",
-    "t": "Statistiche Como - PSG: Risultati Calcio",
-    "s": "www.eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMkpIM2k1a2JtWmZrdlZGUkRkVFhJVnFTQkdMZExLbVBUcEt4cVgyM25ZVzFZZnI0ajItTlF6Tlhfenc2SzhqSDQtMHYtZGlCa0pUNlJCMzMyMl8xVl93aDQxREd4QmlaX2tEM0pvM2RIWHRUTTIyMEdzVjNSdk1CaDJKeTE3UVJKc0xUTHRMSmIwRkxfVUFCMUQ5SWI?oc=5"
    },
    {
     "d": "2026-12-20",
@@ -845,15 +1066,15 @@
    ]
   }
  },
- "updated": "2026-12-20T21:56:45+00:00",
+ "updated": "2026-12-21T00:53:45+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 0 partite None",
+  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
   "notizie milan 3",
-  "notizie cantu 0",
+  "notizie cantu 3",
   "notizie como 2",
   "stampa milan 8",
   "stampa cantu 8",
