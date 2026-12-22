@@ -103,229 +103,8 @@
   }
  },
  "cantu": {
-  "games": [
-   {
-    "date": "2026-09-26",
-    "time": "20:00",
-    "home": "Venezia",
-    "away": "Cantù",
-    "score": "85-73"
-   },
-   {
-    "date": "2026-10-05",
-    "time": "20:00",
-    "home": "Cantù",
-    "away": "Udine",
-    "score": "84-85"
-   },
-   {
-    "date": "2026-10-11",
-    "time": "17:00",
-    "home": "Cantù",
-    "away": "Napoli",
-    "score": "80-99"
-   },
-   {
-    "date": "2026-10-18",
-    "time": "18:00",
-    "home": "Trieste",
-    "away": "Cantù",
-    "score": "92-72"
-   },
-   {
-    "date": "2026-10-25",
-    "time": "18:30",
-    "home": "Reggio Emilia",
-    "away": "Cantù",
-    "score": "81-60"
-   },
-   {
-    "date": "2026-11-02",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Olimpia Milano",
-    "score": "82-95"
-   },
-   {
-    "date": "2026-11-08",
-    "time": "16:00",
-    "home": "Maxima Roma",
-    "away": "Cantù",
-    "score": "99-87"
-   },
-   {
-    "date": "2026-11-15",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Tortona",
-    "score": "92-106"
-   },
-   {
-    "date": "2026-11-22",
-    "time": "17:30",
-    "home": "Scafati",
-    "away": "Cantù",
-    "score": "83-67"
-   },
-   {
-    "date": "2026-12-06",
-    "time": "16:00",
-    "home": "Cantù",
-    "away": "Varese",
-    "score": "86-91"
-   },
-   {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "home": "Verona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2026-12-19",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Trento",
-    "score": ""
-   },
-   {
-    "date": "2026-12-27",
-    "time": "12:00",
-    "home": "BC Roma",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-03",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Treviso",
-    "score": ""
-   },
-   {
-    "date": "2027-01-10",
-    "time": "",
-    "home": "Virtus Bologna",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-17",
-    "time": "",
-    "home": "Cantù",
-    "away": "Trieste",
-    "score": ""
-   },
-   {
-    "date": "2027-01-24",
-    "time": "",
-    "home": "Udine",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-31",
-    "time": "",
-    "home": "Cantù",
-    "away": "Verona",
-    "score": ""
-   },
-   {
-    "date": "2027-02-07",
-    "time": "",
-    "home": "Varese",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-02-14",
-    "time": "",
-    "home": "Cantù",
-    "away": "BC Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-07",
-    "time": "",
-    "home": "Cantù",
-    "away": "Maxima Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-14",
-    "time": "",
-    "home": "Treviso",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-03-21",
-    "time": "",
-    "home": "Cantù",
-    "away": "Scafati",
-    "score": ""
-   },
-   {
-    "date": "2027-03-27",
-    "time": "",
-    "home": "Trento",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-04",
-    "time": "",
-    "home": "Cantù",
-    "away": "Reggio Emilia",
-    "score": ""
-   },
-   {
-    "date": "2027-04-11",
-    "time": "",
-    "home": "Tortona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-18",
-    "time": "",
-    "home": "Cantù",
-    "away": "Virtus Bologna",
-    "score": ""
-   },
-   {
-    "date": "2027-04-25",
-    "time": "",
-    "home": "Olimpia Milano",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-05-02",
-    "time": "",
-    "home": "Cantù",
-    "away": "Venezia",
-    "score": ""
-   },
-   {
-    "date": "2027-05-09",
-    "time": "",
-    "home": "Napoli",
-    "away": "Cantù",
-    "score": ""
-   }
-  ],
-  "standing": {
-   "pos": 16,
-   "pts": 0,
-   "g": 10,
-   "up": {
-    "n": "Scafati",
-    "pos": 15,
-    "pts": 4
-   },
-   "dn": null
-  }
+  "games": [],
+  "standing": null
  },
  "news": {
   "milan": [
@@ -381,6 +160,13 @@
    },
    {
     "d": "2026-12-21",
+    "h": "17:44",
+    "t": "Tutto su Ismaëlo Ganiou, il difensore del Lens che piace al Milan: è già stato in Italia ma non ha mai giocato",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGVwTXdlRWhzRnhHZGRuYVhud0JXZE9sYTliZll3aGNBRHhxUmpQbVBOMHp6NmM5SVBYeHFpSlVmVnN4MTlRR19DSzdXZ0hnRno0aC1OMzZwWEpKLUh6Y2sxbkV0c3dTV0hRcTZNeklTNWEwcmctZWkyU2ZHS0RyMjFnTy1hbFA0V0lMU1o2d0RndlplSGNIeDRhZEFtV3RxbkU0VVphelUwbUVBXzJvZEZpTlFrdVZ0OUJiS24yRlo5Uks3eFlTWndxcmh3RU41NXZGajJSVHIxcUY1MVlHNlhMTQ?oc=5"
+   },
+   {
+    "d": "2026-12-21",
     "h": "16:05",
     "t": "Calciomercato Napoli, occhio al Milan per Rrahmani: ma il Besiktas è davanti",
     "s": "Videoinformazioni",
@@ -420,13 +206,6 @@
     "t": "Rivera: «Cardinale mi ha fatto ricredere. Il Milan è di nuovo casa mia»",
     "s": "Calcio e Finanza",
     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlN3ZDR4X09panR5T3U5N3ZBY0xocVRWMDRibmJIWjNaVWxwWWJDUExkRWlVUUlLcWFXcG5fTFlMNVZvbWxzNE1oRGhFckJETWZSRXFlRnZxZEpPSDNVS2hpR3pXNEZKQVB3TkNaaFZaSFZDUThNWE04S0tjQm94WEJQUE9IVFk?oc=5"
-   },
-   {
-    "d": "2026-12-21",
-    "h": "11:19",
-    "t": "Serie A, 16ª giornata: Lazio e Inter volano, frenata Milan e Roma – Le foto più belle",
-    "s": "LaPresse",
-    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSkc2STF1a2hOWWlSX29KdlJZMXRCR0pPempXV0FIYkc1UnVTZXZCS1lrT0VxT1BHR3dZTzJwdzVHQXFCMkJxU2pVRkhMZmpLOGtMbll2LVR0WEVrM3FWb0JEaWJ1dzF5UlVUOXZIdTREZ0V2MVZJV1VXTlVhaVlOM3JqcWVfVDFCR1RVU2p4Y09wdURLSTBaU2paQmhWeUlIdlgtaTJUaDJfSVRkX0FTVzA2bHQySmpqQmx2dTZoQ2RnNDhTajdDeWln?oc=5"
    }
   ],
   "cantu": [
@@ -489,11 +268,11 @@
   ],
   "como": [
    {
-    "d": "2026-12-21",
-    "h": "22:17",
+    "d": "2026-12-22",
+    "h": "04:16",
     "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
     "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3Rjb1lZSmVtX2p0WkNsYkdzZWl0eHFXSWhkeVVzLXNGcHhMZENnazBSQ0tVRWNwSi1MdEJVWldsOTFqWHd6SHQ4RzJNMWpJZmptLXFFUjIzNXQ3OUMwMHFFeFh3MXgwZ3NxTGZUVVFrQklrT1ZRYng4TTFrSGdwbWh6dE96Q0hmUE4wRmlIaklobGJzekdVbFFCYTRqQlRnMkhOWXpjcXIyOUx5NXFFMXAyZzdFZWpIRTlIc3RB?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU213UGtIOE9xSzQwbU9FaHFvbm1Yd2VxRkM4QXM5ZE9pUVpKb1RJX1ZEaGE0eG5rUzdUeWtEN2dOVS03TUpqLXdaNGFXZGpaVjktQ1JBZnhOOHB0WjRPU21MeUN4NHhZV19kQmN4ZTU0cG9lRGRfQlFSUTd2cWJrY0RENnBiaC1vcDV4VjMyOExQeGlHenFKUUl6ZVRUbnFOQ3dxYkJtSXJfTXctRGpOZ0N2dFc2VGFaeUJkV29B?oc=5"
    },
    {
     "d": "2026-12-21",
@@ -1061,15 +840,15 @@
    ]
   }
  },
- "updated": "2026-12-21T22:58:49+00:00",
+ "updated": "2026-12-22T03:43:37+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
+  "cantu 0 partite None",
   "notizie milan 3",
-  "notizie cantu 3",
+  "notizie cantu 0",
   "notizie como 1",
   "stampa milan 8",
   "stampa cantu 8",
