@@ -103,229 +103,8 @@
   }
  },
  "cantu": {
-  "games": [
-   {
-    "date": "2026-09-26",
-    "time": "20:00",
-    "home": "Venezia",
-    "away": "Cantù",
-    "score": "85-73"
-   },
-   {
-    "date": "2026-10-05",
-    "time": "20:00",
-    "home": "Cantù",
-    "away": "Udine",
-    "score": "84-85"
-   },
-   {
-    "date": "2026-10-11",
-    "time": "17:00",
-    "home": "Cantù",
-    "away": "Napoli",
-    "score": "80-99"
-   },
-   {
-    "date": "2026-10-18",
-    "time": "18:00",
-    "home": "Trieste",
-    "away": "Cantù",
-    "score": "92-72"
-   },
-   {
-    "date": "2026-10-25",
-    "time": "18:30",
-    "home": "Reggio Emilia",
-    "away": "Cantù",
-    "score": "81-60"
-   },
-   {
-    "date": "2026-11-02",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Olimpia Milano",
-    "score": "82-95"
-   },
-   {
-    "date": "2026-11-08",
-    "time": "16:00",
-    "home": "Maxima Roma",
-    "away": "Cantù",
-    "score": "99-87"
-   },
-   {
-    "date": "2026-11-15",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Tortona",
-    "score": "92-106"
-   },
-   {
-    "date": "2026-11-22",
-    "time": "17:30",
-    "home": "Scafati",
-    "away": "Cantù",
-    "score": "83-67"
-   },
-   {
-    "date": "2026-12-06",
-    "time": "16:00",
-    "home": "Cantù",
-    "away": "Varese",
-    "score": "86-91"
-   },
-   {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "home": "Verona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2026-12-19",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Trento",
-    "score": ""
-   },
-   {
-    "date": "2026-12-27",
-    "time": "12:00",
-    "home": "BC Roma",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-03",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Treviso",
-    "score": ""
-   },
-   {
-    "date": "2027-01-10",
-    "time": "",
-    "home": "Virtus Bologna",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-17",
-    "time": "",
-    "home": "Cantù",
-    "away": "Trieste",
-    "score": ""
-   },
-   {
-    "date": "2027-01-24",
-    "time": "",
-    "home": "Udine",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-31",
-    "time": "",
-    "home": "Cantù",
-    "away": "Verona",
-    "score": ""
-   },
-   {
-    "date": "2027-02-07",
-    "time": "",
-    "home": "Varese",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-02-14",
-    "time": "",
-    "home": "Cantù",
-    "away": "BC Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-07",
-    "time": "",
-    "home": "Cantù",
-    "away": "Maxima Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-14",
-    "time": "",
-    "home": "Treviso",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-03-21",
-    "time": "",
-    "home": "Cantù",
-    "away": "Scafati",
-    "score": ""
-   },
-   {
-    "date": "2027-03-27",
-    "time": "",
-    "home": "Trento",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-04",
-    "time": "",
-    "home": "Cantù",
-    "away": "Reggio Emilia",
-    "score": ""
-   },
-   {
-    "date": "2027-04-11",
-    "time": "",
-    "home": "Tortona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-18",
-    "time": "",
-    "home": "Cantù",
-    "away": "Virtus Bologna",
-    "score": ""
-   },
-   {
-    "date": "2027-04-25",
-    "time": "",
-    "home": "Olimpia Milano",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-05-02",
-    "time": "",
-    "home": "Cantù",
-    "away": "Venezia",
-    "score": ""
-   },
-   {
-    "date": "2027-05-09",
-    "time": "",
-    "home": "Napoli",
-    "away": "Cantù",
-    "score": ""
-   }
-  ],
-  "standing": {
-   "pos": 16,
-   "pts": 0,
-   "g": 10,
-   "up": {
-    "n": "Scafati",
-    "pos": 15,
-    "pts": 4
-   },
-   "dn": null
-  }
+  "games": [],
+  "standing": null
  },
  "news": {
   "milan": [
@@ -374,6 +153,20 @@
   "milan": [
    {
     "d": "2026-12-22",
+    "h": "22:19",
+    "t": "Romano: Endrick vuole solo il Milan, il Galatasaray non è in trattativa",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NbmNSQTYxRnBwUUVLT2hUc0QyekJhZU5XWUdkcUw5bjFyY0NBcUwzMVFSNThOY0VsdUFLSmp0cTkxODdkNWFjNmlYTGlmLXpPdV9MOVJCZw?oc=5"
+   },
+   {
+    "d": "2026-12-22",
+    "h": "21:07",
+    "t": "Milan, doppio colpo a gennaio: caccia al sostituto di Gila e a un bomber. Endrick il grande sogno",
+    "s": "S&H Magazine",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU1ZPVlR0R2x2ZmZsbk5ZRmlNMDYwSl9xRS10UjhzRzBwQnFOS2kxLWJDS1NyMkpYN3NOMTNfbjhYLW5OUEZIWEFaal9sX1JLbTlfZHJXZWhKc2RQWTVqdU9MVVk1WjViQUlPRWk5Y2s4T3N4MEFtdGszYVZoYUdDV0VfbVNrcVMxVWstWE4xNm51WVNCNkxxNF93bUZEZUxGMUVzTlZHZk0yV1A5Y3ZydUcyNU1kUV9RUHFDVVlwbXVIQXV2M0cwdThSZ3lIUGFxZ0xlWFJOVQ?oc=5"
+   },
+   {
+    "d": "2026-12-22",
     "h": "16:27",
     "t": "Scout: il Milan osserva da vicino Djibril Coulibaly, 18enne del Nizza",
     "s": "懂球帝",
@@ -395,10 +188,17 @@
    },
    {
     "d": "2026-12-22",
-    "h": "11:14",
-    "t": "Milan, doppio colpo a gennaio: caccia al sostituto di Gila e a un bomber. Endrick il grande sogno",
-    "s": "S&H Magazine",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU1ZPVlR0R2x2ZmZsbk5ZRmlNMDYwSl9xRS10UjhzRzBwQnFOS2kxLWJDS1NyMkpYN3NOMTNfbjhYLW5OUEZIWEFaal9sX1JLbTlfZHJXZWhKc2RQWTVqdU9MVVk1WjViQUlPRWk5Y2s4T3N4MEFtdGszYVZoYUdDV0VfbVNrcVMxVWstWE4xNm51WVNCNkxxNF93bUZEZUxGMUVzTlZHZk0yV1A5Y3ZydUcyNU1kUV9RUHFDVVlwbXVIQXV2M0cwdThSZ3lIUGFxZ0xlWFJOVQ?oc=5"
+    "h": "13:44",
+    "t": "Milan, Fofana e il Siviglia: cessione o nuovo prestito",
+    "s": "SetteCalcio",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdng4dFc5MDdsTGFNb0kwOXBpX1RLQXhUWEN0d0hLOHdxZlkxdWZaM1hVWEZwSnYwMUZrRkRRcENHajk0MHNfTmQyd19oVHZqMDJpVF9NNmNHbnBtUTREYW45RUdpX3ljZEFTakptNFd6OXhMMDc0bDVndGZsdE4xV2F2dHdtQUM3bUZVLXo3UGJKWEhNM1BERG51M09hNVd1VUwzeHlud1U1ZEtaeUIweQ?oc=5"
+   },
+   {
+    "d": "2026-12-22",
+    "h": "13:40",
+    "t": "Calciomercato Milan News | Krosche non molla Endrick, ma valuta il piano B (oggi 22 dicembre 2026)",
+    "s": "IlSussidiario.net",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUVJTm0yb1lyc2F5TlNBNm9mRGVEYnZXNFoyRkRpa3dZaWFlZlkwcWdKblZFYzFZVUxNeUJIVDl0cFhYMUpta1hyMldWYVYwMVdPTXlNOS1RTGQxT2VZTGhVYnY3YUFnUC02MUM3RzRwU3ItUUF6VTBXYVBKSnBZbWsza3k0NEhodTY1OW43NUI5NUZzOXZZT1NFXzVSR3JWSU51N2NKZmpYbS05QUVJZDQ1QnBhM1V4RmUycWlPb2lSVlRJZ2F3WTNjU0JCTzZ4Ym930gHYAUFVX3lxTE4xSzk0clVxcGpabk9nODhyclZkX2tlY1AzSldMM0Q4aUNGV0tFaTVQME5YNUtYUGpvd1ZKN2lSSUtZcFJUQTk5WjZhRkZ4RzZEYlZmQ0cxMEhPMDNWVHBDRUVkV1l3XzVGX01pREwzN2dvWk5YM3A1S3M5aFc0QUJ2bHRGNmdlODJUeTdyelN6c0JRV1FXeEtlajNHdWxEeloxd251Ny0yd3NtQW5OYW1jWk5ybzlyYmZ0TjN5OUxnVktTUTItZlYybEJBcm5xOW5CTlpIdVIzYQ?oc=5"
    },
    {
     "d": "2026-12-22",
@@ -406,27 +206,6 @@
     "t": "Milan, Rabiot preme sull'acceleratore: vuole esserci col Monza",
     "s": "Sportmediaset",
     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2cwV1I0WFE3Z1c0WV93UVEyY2NSc0E0YXBDdEtaT2ZTQnVYNzBNeU05RURYZ1NlWTlROXJKU1lhZEgxRVNxVlo4ZURyUkRVQlZlVEF3WGRUc2RYdVpWZWRFLWg4Rld1SzE4THdhUjN5LUFmUGYxa3BpTS1GRm9lRnVGMDVkTUozOHFMV0JYYUdxaktqbkhFTkx0a05IRm8wOGcwWUNqZEVWUk9GOWttU1JKY1FkNWk2UlJnazk4T1ExLVB1eFFsNtIBeEFVX3lxTE1UamZYREFxMzB6YWV4anNYSWNzVEZMSEpqMzBoamtFNjctMGZMckFwTmUtNUxYSi1SRWlCMk1GTDlsSEVWOGh3QUR2SFoxb0lsdmdQUlZZVFBMUnZSX1ZETWRwMkFpa1E3aTl3WTB2SV96Y1pzbnBVTA?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "09:13",
-    "t": "Da Ghilardi a Tiago Gabriel e Ganiou: il Milan a caccia del sostituto di Gila",
-    "s": "Corriere dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUlpsa2k1d01mMl9FcVJZWGIzMm5MelZEcmt5X0dYN2NSdVVpbXF5Q2FZNXIwNE1JUmVRVUNlSkF5V3lueGUxRHZ5OXN0NFlISGpnc1VaTm1TTG1rblRWX1lhT0JKRU9BX3lzaGRWVHVPMWJIREREbVZYQW1zUjV1SVRGYUREbTVCOHRFTVF4VGlJa0pfWWJYVkFfY3FmcWlTSGFVTVpqZnpMbEFfVThSbDV4NGtaSFpHcDFneHpuRFd4WnZtZEd4T2dwVmwwS3VkOW0yNkNEWlNtQUN6NjBUSmhnSVVwZDVSM3VUb1FyRGtfaDFDakxz0gH6AUFVX3lxTE9WdzVYekxsV29La1h0TWhWdVkxQlZMNndRTTJsdjFCdFE0TnFIMFdSQUZHR3Z2bHpDeEk1cWxKV1pXYXJHZGlFT3M1ZWRCcUdibURyRjc0ZnFTbHBNblcwTDE1QmJhamk2NnF2V2tUQzk5SERuTHl0LTVhN05pQkJFNXp5V3YwY0duQzRTVEtyQmxoNVFUNVBiT0RQZlVLM3liM0JZMTUxT1pGbnNMODBQNUh4a3d4WUtFSDVOWmlIN214N0NIWmk1U1V5M0U0T040ZFIwR2xOekZtWTNyd202cjdGelFHa2RfLW1CNXJQN3RZLXBQb2g1b1E?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "03:18",
-    "t": "Serie A: Condò: il Milan resta in corsa per il titolo, l'Inter favorita numero uno",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tczlKbHlvY3ZyRm8yZ0lyQmFvWjFPLThEcTJTX0hxLXU0YUxDc1cxcUpYQTViUzlQanpPd2pWeElqTjk5ajNBa3RUMmNlQmtmaHlnczMxNA?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "02:08",
-    "t": "Milan-Como, Paz pareggia: decisivo l'assist di Couto",
-    "s": "Gianluca Di Marzio",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeWZfZDJSaUxKOFlwVFpmWWNuQTBRT1VoaERyRHowQllrTmhSbEQ0dHhEaEdjZTVpU1FOcWVuckI3MFZrdVo0TWh2d2FUM0NFSmVqRWFvbUljOGhuczQ5Z3BYek03dkkwbHBEbzB6OC1NVXc3X3FKWnNaQmdIWVRGamdCRzJ5RlVxZ1RqT1dxQQ?oc=5"
    }
   ],
   "cantu": [
@@ -443,6 +222,13 @@
     "t": "Cantù, altra tegola dopo Moraschini: lesione di secondo grado per Davide Moretti. Rientra Ventura",
     "s": "Pianeta Basket",
     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOEIydGs5T2JTTFZRSWxya2FjdTFWLTdnWUdJWXlfdWtoZ2o0QnZqZW9rdEtKd1hYNXE1dWJWQ2t1UUdqTWJRcG9wSmtsSXRMUGk5dUdSVURndEVBLXdUWGJGRVZ4ZTdWbU9zT3pEdGZpSVhLcGhqTmxSZFZoSHl6YVBUdERPd0NYY0RsNWpPdTk2bnFsLUEyWjhUQzhvYlZDS0FmWm4yTURpdS15X3dpUXhxOGdxMFUzdXVWMHJGakltZjJqb2I4SE5QOUhCVkoxMkpCLTVIYTFnU1k?oc=5"
+   },
+   {
+    "d": "2026-12-22",
+    "h": "17:29",
+    "t": "Cantù, neppure il tempo di festeggiare il primo successo in campionato: si fermano Moretti e Moraschini",
+    "s": "CiaoComo",
+    "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BMHFYdjc5ejJwYkRzM2RxVktQM1V5Qmg4REZtWjZPSW5VOGd5VWlhdTdQZlNnNXhuNzNlTHhMWHRLNkxkYmRtTA?oc=5"
    },
    {
     "d": "2026-12-22",
@@ -478,16 +264,16 @@
     "t": "Cantù perde Riccardo Moraschini: ecco quanto starà fuori",
     "s": "Backdoor Podcast",
     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tSjdsRUpZSXhrOENQZmFRMEVNN0IxOW5uOFNEQUdLa1AwWmNqZjlidDlEejU5S1ZDaEdRYjVMWFF4NERTUnhXaXh5eW9xa2piUmsxQjcybmF6RWk0dk5tbUh0bEhzeDBrdjhqbUxwbTRoSEU?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "09:30",
-    "t": "Biglietti BC Roma-Cantù: la Serie A di basket riparte dalla Capitale",
-    "s": "Corriere dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT0FaYlVicnVfc0lLeldMSnVXSjFLdWhIRWlaeUJ4dDR4VHNRMzRwMWxLLUJvVDhtQmljXzc0TjgxXzd2Z2JRdUNmNEhYRmhuT2R3ajM5X3Z2Q3hMWW9YUE1FaGZQcjFjQWdtYmhWUmpReTl2UHd3NzZXMFpIVHJtMW42cExwOUNaS05waWxqZmh5cWlOMmZwZmVDWUQwcl91YVpBbzNsSEo5RkExOFhqZl9XcTVxXzZxQ1hoSm9NQmJ0MndHMllmQWVJWGFVZ9IB0AFBVV95cUxPU0pROXlqT0dwZk9wbllsZDVHNVdaZGh3TERabTJtSGtmU2hKV3RFaXFTMHJGRDBlci11ZkYzVE9Xd2gtSEJZSFd1SXJkTUFlTkQyMG1LeEt0WkdJTndSaE5jcVBlUDNoNkpBcGdCT1JMb2Job3ByOWJqYmtaNlB0ajRBMnFxWFdxVE14RWVUdHJoX2s5aXhEZEV5TkhmdGY1SzJkQmw4YkI4RTlmM1F3bDNwMFdtRjc3TlFKRWIzb1VxVHJuUzBXVEdTNTBob1FO?oc=5"
    }
   ],
   "como": [
+   {
+    "d": "2026-12-22",
+    "h": "18:27",
+    "t": "Fabregas lo esclude, la Premier lo punta: per Baturina il Como chiede 80 milioni, le trattative",
+    "s": "La Gazzetta dello Sport",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0hZblU4YUVRaFExRGNMbEtuN2NhS1FTSHlYbFNJRE5nbWU2RDAxR2NmbW15SmpjNmc5ZXBZdnc2SjJISGpLZ1V5QmJLeUJpTndYQmR6M3diMWVJT3dqUU9OZndaNXVvZllBYXJMQUgwbnpjeGRzV1U4QWdpeGtEdUYyWExnZU5EdkRValhYN214UDY1Y3hiSFVHc2VXbHBq0gGmAUFVX3lxTFBKSzFZd1k3QmdOczhaTEtTRXBUY2xsMTlUZzdxUjY5bGozM2VJMW4xMnNna1Y5bG5uMS04MUlKcVEzNEJUbEJjQllCRUNpNm1OLVRXOFQwMzl5XzE4aW5qR0x0LVZHaEp5djVMOXk3Vk9iUlhrZGQydUhqNC0tZmc2cnp6cnNCWXR6RXFCT1RsQzk2TlljYkV0SjJkWXV3QklFSnpCSGc?oc=5"
+   },
    {
     "d": "2026-12-22",
     "h": "18:17",
@@ -499,7 +285,7 @@
     "d": "2026-12-22",
     "h": "17:07",
     "t": "Le più belle maglie da calcio del 2026/27: da Como e Venezia ad Ajax e Monaco",
-    "s": "Calciomercato",
+    "s": "Calciomercato.com",
     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd0wyUE1KeWM3ZDlZNWRUbmM0ZTFTS29XUlQ5cHk0eHFOc0ZxeHhLTDRnYUdkZk12NXVIcVNMY2hrVXlxbGxxaUlZOTVzcDJjMkxoLUpDbDk0a0QwWGtSQkNXYW11VE5CTm1Hdm9tSXB5RVpQcUxNYkZWakhFU1JBWWc4TU53aFBNRWJhcnJpS2hORktrTXljNjBITVE4SFAzdHNCTmVWMF9RVy04LUdBOGtsUGdBRG9wNlBHbE90ai1nQ0d0SzB0QThiMFQ?oc=5"
    },
    {
@@ -536,13 +322,6 @@
     "t": "È un Como nove passi avanti. Più punti dell’anno scorso",
     "s": "La Provincia di Como",
     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlE0aFZkWDlMdWlIU1gxSUU4ZkpGVXRiRjJUa1BwamRmLUJlQl84Y0YzVG5uZlFtVFhHY19UMy02LXFOaUI4MHRPaXpFTTFlN3VtVF95VnBVcFdDRk16TDZOMGdTbV9PUlF0NXlTRUFPUTJLaGNJN2gyazFDZkswX0FSbXlZbzJMVVF3dUxlWDBaZGpfTG1QWk45TXZZYkZ3Y1hVcU1xWHhabW8wWWRUbkFSRTg?oc=5"
-   },
-   {
-    "d": "2026-12-21",
-    "h": "17:55",
-    "t": "Como 1907 rinnova la sua tradizione natalizia al Centro Maria Letizia Verga",
-    "s": "Como 1907",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmN0SHNoSkF4dEdEbWVhODFLNEFrcXVYWFl5NmlJNGNhWEg5UW5VUWlWcHNteXN2VGJJQUV1R1k4MHpkSWFraFlsQ0Nkc2o5dnFKSUU1OV9RdlljeklGaGNuSGVxX0dPdVZVXzJRNTFDSTFnVGdDNUg4eE1KbEpaZEx0SWkzS09nTGxPMjBaWEl2X1dDX3g4cmNraW5pT0YxSEZn?oc=5"
    }
   ]
  },
@@ -1061,15 +840,15 @@
    ]
   }
  },
- "updated": "2026-12-22T17:44:08+00:00",
+ "updated": "2026-12-22T22:29:19+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
+  "cantu 0 partite None",
   "notizie milan 3",
-  "notizie cantu 3",
+  "notizie cantu 0",
   "notizie como 1",
   "stampa milan 8",
   "stampa cantu 8",
