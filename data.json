@@ -92,12 +92,12 @@
   },
   "cantu": {
    "pos": 16,
-   "pts": 0,
-   "g": 10,
+   "pts": 2,
+   "g": 12,
    "up": {
     "n": "Scafati",
     "pos": 15,
-    "pts": 4
+    "pts": 6
    },
    "dn": null
   }
@@ -179,14 +179,14 @@
     "time": "20:30",
     "home": "Verona",
     "away": "Cantù",
-    "score": ""
+    "score": "81-76"
    },
    {
     "date": "2026-12-19",
     "time": "20:30",
     "home": "Cantù",
     "away": "Trento",
-    "score": ""
+    "score": "91-90"
    },
    {
     "date": "2026-12-27",
@@ -204,28 +204,28 @@
    },
    {
     "date": "2027-01-10",
-    "time": "",
+    "time": "19:00",
     "home": "Virtus Bologna",
     "away": "Cantù",
     "score": ""
    },
    {
     "date": "2027-01-17",
-    "time": "",
+    "time": "17:30",
     "home": "Cantù",
     "away": "Trieste",
     "score": ""
    },
    {
     "date": "2027-01-24",
-    "time": "",
+    "time": "18:30",
     "home": "Udine",
     "away": "Cantù",
     "score": ""
    },
    {
     "date": "2027-01-31",
-    "time": "",
+    "time": "19:30",
     "home": "Cantù",
     "away": "Verona",
     "score": ""
@@ -317,12 +317,12 @@
   ],
   "standing": {
    "pos": 16,
-   "pts": 0,
-   "g": 10,
+   "pts": 2,
+   "g": 12,
    "up": {
     "n": "Scafati",
     "pos": 15,
-    "pts": 4
+    "pts": 6
    },
    "dn": null
   }
@@ -347,6 +347,11 @@
   ],
   "cantu": [
    {
+    "d": "2026-12-23",
+    "t": "Cantù ospite della BC Roma",
+    "u": "https://pallacanestrocantu.com/cantu-ospite-della-bc-roma/"
+   },
+   {
     "d": "2026-12-22",
     "t": "Una visita speciale al reparto Pediatria di Cantù",
     "u": "https://pallacanestrocantu.com/una-visita-speciale-al-reparto-pediatria-di-cantu/"
@@ -355,11 +360,6 @@
     "d": "2026-12-22",
     "t": "Aggiornamento SU Moretti e Ventura",
     "u": "https://pallacanestrocantu.com/aggiornamento-su-moretti-e-ventura/"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "Il Club si stringe intorno ad Andrea Lanzi per la scomparsa della mamma Fiora",
-    "u": "https://pallacanestrocantu.com/il-club-si-stringe-intorno-ad-andrea-lanzi-per-la-scomparsa-della-mamma-fiora/"
    }
   ],
   "como": [
@@ -372,6 +372,13 @@
  },
  "press": {
   "milan": [
+   {
+    "d": "2026-12-23",
+    "h": "08:38",
+    "t": "SFS Snack Milan: il calcio italiano guarda al mondo tra business, media e crescita globale",
+    "s": "Social Media Soccer",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0luSjVFdFY1ekt6N213eDFVdDdfa2ludS1fY0lLcXVTa0sxZ3lZWnZpemRNSXFTS1NSUl9HUGlqTTRYWjhsOEZKM0hIWU56NHlzU2FFZlJVNVI1Z1MyZ1RXU1ROOGxqRHltVTNaTXNvZHJNRjM0U1ZFYWZxN08wSVVBYzI4akZXVzYxeTQyYWJVSWN4ZEY2OE9NWmtZZ1NGR1VWdDRTeDgzZWQ4MG9NbC1pUy14SGc0Z2NrSXpqM3JYNll2RjhuaGd6MDJtMktjOWNDdHFR?oc=5"
+   },
    {
     "d": "2026-12-23",
     "h": "01:33",
@@ -395,6 +402,13 @@
    },
    {
     "d": "2026-12-22",
+    "h": "22:15",
+    "t": "Milan, idea Ganiou per sostituire Gila: la richiesta del Lens",
+    "s": "Tribuna.com",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUtNbmFiWVRRZGxmaXZpM1EzZDdBTUpEVjdyajJWVnh4N0VZOFJrWEJJaV92b1ZrSnhuQm9iVURzMTF5Z2N0YkJJMUYwY1NGYkEyS19kNGZPSC14WkxfYWVMWXV2TXI0aVJaTXdYZ3p4WGE4aUs0QUhHbzcteHJoMHBQTWhSNTh1OEtEcGdPaFc1LVkwTEk3OXpnZTFCWGcw0gGmAUFVX3lxTE8tUkJfa0Q0OXV2T09UbEJqVjlabkgzQW9JZDgwTTZTYWR4YVVYaWI4RFpyVzBmemRoYXlGNmdzNUJIODVCMEh6Y0hJOXk1SlN1emx4TGhwbzVBT2poZ19tLUVWX0VQT0JmY1EtdkJZVmFWYjk0c2tZT2dmZFltRm5YWndWaHRFX1g3WmpKd2drMjM5c1BkNzFxSlRjLTdLVnNSbkxzNXc?oc=5"
+   },
+   {
+    "d": "2026-12-22",
     "h": "21:07",
     "t": "Milan, doppio colpo a gennaio: caccia al sostituto di Gila e a un bomber. Endrick il grande sogno",
     "s": "S&H Magazine",
@@ -413,23 +427,16 @@
     "t": "Milan, Scaroni: \"Scudetto? È un nostro forte desiderio\"",
     "s": "Gianluca Di Marzio",
     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDJGYjgyaUk1UjZzWTVPeUduVE9ILXJ1RFVWYWZ2cDcwYjlHbXdscjRHNmdPV0JUbXNILWcyc1Y1aEFVSnh3VXJtVno1MkpWdENVUWMySzA1YmxkeTVUXzRhRjRPdmpwUWFwaXo3LVhXWVlBWjBaQU9jNWs0NkE4WmVIRkJOcnFzNHZTWlBla1JyczlraXUxMWVkUF9uV2s?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "13:54",
-    "t": "\"Diavolo\" di un Pulisic: 50 gol con il Milan!",
-    "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVi1LMDNHMGNOazlDOFZ1ay14eUNVYUlKazJYTnNPdjVvVEQyaDFFZ3RKaEpEZDhPUHN2VzNhYUlEb0JyQ09NQjR4TWdVVzRiVEJ3d211TDBkcC1fbFhFWlFVU0hobF9sSjRXQk0tV19vYV9adzdpUjZ4ZkVaNlZZNUZqbExTZ2p4SXliLTVRUDNhYVhvS2s4OXo5UlY4WW1nR1IxalBZSVN4Q2ZWS05URlFNOWhTOVZIaVHSAXZBVV95cUxQMmxnUlVDdGFzeU1WcjBqb2R2cTNjVmVMM0s3RTlBdlo1MGJLd0dRQTh1Q0s2eW1wMzZESk9tTjRwOW5BamdIdExaTVpBTEJ6cjhfdDdQUlplTFRCdXV6anNaclV1MUVjQTI2UW5jcnBKQk9kUGxn?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "13:44",
-    "t": "Milan, Fofana e il Siviglia: cessione o nuovo prestito",
-    "s": "SetteCalcio",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdng4dFc5MDdsTGFNb0kwOXBpX1RLQXhUWEN0d0hLOHdxZlkxdWZaM1hVWEZwSnYwMUZrRkRRcENHajk0MHNfTmQyd19oVHZqMDJpVF9NNmNHbnBtUTREYW45RUdpX3ljZEFTakptNFd6OXhMMDc0bDVndGZsdE4xV2F2dHdtQUM3bUZVLXo3UGJKWEhNM1BERG51M09hNVd1VUwzeHlud1U1ZEtaeUIweQ?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-23",
+    "h": "09:50",
+    "t": "Cantù Arena, lavori anche durante le feste: ecco quando sarà l'esordio",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTNCT3J6a2g1WVE3bG1ILU1zQnRXUHJyZlNaOTFaR1JTYktXbEpjOE9zdHdTdHdEeFZ4NXVEMEVSdlowMkpDX0xoYkIxTTEyTVNzUk9IY3ZLdXpRcloyLVMtcExNc1VVdVlsbVIwdzROdWVjVWEtNm1zTDFKelhQcmQxb05wR0g3REhkTzhIMkxobS0xbU00MktxMjJVdWVMTkFLS2xaemJUTUpOb01VQldjdW53UG8?oc=5"
+   },
    {
     "d": "2026-12-22",
     "h": "22:18",
@@ -478,22 +485,15 @@
     "t": "Boldyn Networks investe nello sport: partnership con Pallacanestro Cantù",
     "s": "CorCom",
     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZC1CUGZkSkV5dWk5Y3dITXY1aDJJLTdob3FqV0dvekliWE11UDJmaXZJVkFQcHU0VWtXWnA0aUR3Nm9qcTd4bFg5QVB5MWYyNHF2cW00VExHOURBTDNYVGVkSlpvR1JrOUtyc052ajd3eEREZmV6M0JqVDFUMWU3WWF1Mktuem4taFBEX0cwazNicFRiai0ybkpBWFRhZFhod21YRHJPb2RObjdIQUpudVhUaE9wSXVRQTR6RlBKLTVnSUU?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "10:34",
-    "t": "Cantù, Moraschini si opera alla mano. Stop stimato in tre mesi",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlZ5cXdmVy1KUGtDZjRjeXJRNC15YzlkSWo1T1Jxay1DM0VtN1VlcVdIY0VkeHdYRlBpQWhoaGhIR2w5UEYxdEh4cWpORnd1bHVJbmp0XzdzaGliUzhtSVJnelQ4X3FkNFUyZXlFXzRIN3RDOEVxN3czRFkxQXBkbnFtSGJ1Q2prM293NGFZdVJwNWVWWl9ydUtRMENyTENBSjZHZF84MnRYdW5HTGc?oc=5"
    }
   ],
   "como": [
    {
     "d": "2026-12-23",
-    "h": "02:16",
+    "h": "08:16",
     "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
     "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXNka1NZU2d3eVBQYU16czh3Z1ZpRmk1M0xOVzMzWWJHaExxNTZrd1FRMFhQaWxoZ1BKV0wzcjlVZHlobVpocnp3OW44VG1fcUdpaWl3Vi1feXpYeEhGVUVGbk9fVVozSUxpNVZyV1ZTRnpLUGJTTDNQVXdjbWJWX2NHeU9lWDI4d1IwQk5sWENITWhMeFlCWkNpanlLeEU2Uk5KbzhuOU5lQ0E4bFlBM2tLdjNUc1VYTHgxYzZn?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmlaNkJPVGNnOUFRS0xmREJjdGJTbUhkT2NfVjFYUHFnTGM3MFBnUG96bVJZVHpqNERVejkyQlowSV9wc2t1VnNUNDZqM1hmU0o3M1V1ejc3RVJiZndEaWx4R0dzalNjaXRXRkwzYWY4ejdIM0FIQ2NaeTU4QVBCU254SEtDeHpQU2RIZDdxYkN5dXEyUGhLMXloeF9nM3VoanNEV1lqbkJUdVNocGdJSGozSjY1U29CQWpkS3lB?oc=5"
    },
    {
     "d": "2026-12-22",
@@ -506,7 +506,7 @@
     "d": "2026-12-22",
     "h": "17:07",
     "t": "Le più belle maglie da calcio del 2026/27: da Como e Venezia ad Ajax e Monaco",
-    "s": "Calciomercato.com",
+    "s": "Calciomercato",
     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd0wyUE1KeWM3ZDlZNWRUbmM0ZTFTS29XUlQ5cHk0eHFOc0ZxeHhLTDRnYUdkZk12NXVIcVNMY2hrVXlxbGxxaUlZOTVzcDJjMkxoLUpDbDk0a0QwWGtSQkNXYW11VE5CTm1Hdm9tSXB5RVpQcUxNYkZWakhFU1JBWWc4TU53aFBNRWJhcnJpS2hORktrTXljNjBITVE4SFAzdHNCTmVWMF9RVy04LUdBOGtsUGdBRG9wNlBHbE90ai1nQ0d0SzB0QThiMFQ?oc=5"
    },
    {
@@ -518,6 +518,13 @@
    },
    {
     "d": "2026-12-22",
+    "h": "16:58",
+    "t": "Le vacanze della Serie A: ponte lungo di Como e Juve. Fiorentina stop solo vigilia e Natale...",
+    "s": "La Gazzetta dello Sport",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWNlSGNJR1MwM08yaS1OdzdlS3pqTjFsUW45VW5icXRTUGpodE0yTUZJcWZzLXp0cTlNV3FLWWppbDBzbU1NU2I0Nk9XV1pvQWhiSElYUTYzTDdhc0p5ZzVEdDJ6S2kwWGJ6MV9pbEVCSTZFcXNEdEljU2otcTMtSk8tSXJvazVQRmNibEs1U0pMWjBjaGZlQTNCSXo5U09HT092UmV0SnVxSjBHWFFhVkpR0gG3AUFVX3lxTE1WMkwtbEdKTmpmNnhXNEVrMVFfSzdkcTJvQ3cydmI1cENNZndveFc4LV9iYlBfUDJOelFGbTlPNnJHaHpCTk10SklKYUFjcm1TdGtYYlVzTC1sb3FUZThTSkt2NmZpNUdzcHBhSmZydEx3Z1lLSENTUkljNVAwcU1KbHJFV1UzaFRTYTlHUTNqSzNLVVVMN1UxTU83M2EzVzc2amZqaUJ2MldxZVducEJ3cWNHQlA3aw?oc=5"
+   },
+   {
+    "d": "2026-12-22",
     "h": "15:05",
     "t": "UEFA CHAMPIONS LEAGUE | Como",
     "s": "Como 1907",
@@ -525,24 +532,17 @@
    },
    {
     "d": "2026-12-22",
+    "h": "14:50",
+    "t": "Como, Kean ancora fuori: quanto pesa il carico su Douvikas",
+    "s": "SetteCalcio",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFg2TjlwSXJvUzFVOEJBWkE0THAtN3NkSmJnRWRMS3E0MzFURFlzY2pwcjFFSTV1QkttSGhudGVZM3VfTTlvUW9aYTZ2amgxeEZBOWVDcUU4V3g1dTBJbmh0RjdxSDVJak5hSzB3S0xrUngxM0djaXdSdk9BVlVfMk1uT1Z6dFR0RGlKODdHNFhIVFZncW5mX05sWHRmR2prS1RGQjN0XzhrUQ?oc=5"
+   },
+   {
+    "d": "2026-12-22",
     "h": "11:05",
     "t": "Calcio Como: tempo di bilanci, si chiude un 2026 indimenticabile",
     "s": "Espansione TV",
     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMXBod1pHRFNOaTdaZldFUGtaZkQ3NEJWTm5WMk4xMFBNWWM4Nk9BZVlnTkQyQWhmMW96ZGtnRmZmWmVweXBfZlVLTzQwM1lHcEMybVJGUGhNMjF4ZG1FaWkybVlBNmVmV0djSmU1SWNSU05aZkdMczZsb0JOdUtNSE4tM2o2cFN4VXVGTG9QaGxyZ3cySGw4TDZ0U3gwdG5pSUM2bA?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "10:08",
-    "t": "Betis - Como: 0-0 | Champions League - Risultati | Corriere della Sera",
-    "s": "Corriere della Sera",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjllWXMxeEwzY25pNDd6bW1ROHpNR3dEeXp5d0pVWkkzcVBTU29Yc2FHcVdnVzZzNjViUzQ5M3QtbElwdnJoTGVaOURULTVqTVJEdjdZUk1FbDJ5QWUzNlRJZmtvTEFaUGx0TjJWWElpVlFPY1I5N2xZbXRaSXU0TmprOXQxajY4eER6WjJBN0NxOWs?oc=5"
-   },
-   {
-    "d": "2026-12-22",
-    "h": "09:16",
-    "t": "È un Como nove passi avanti. Più punti dell’anno scorso",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlE0aFZkWDlMdWlIU1gxSUU4ZkpGVXRiRjJUa1BwamRmLUJlQl84Y0YzVG5uZlFtVFhHY19UMy02LXFOaUI4MHRPaXpFTTFlN3VtVF95VnBVcFdDRk16TDZOMGdTbV9PUlF0NXlTRUFPUTJLaGNJN2gyazFDZkswX0FSbXlZbzJMVVF3dUxlWDBaZGpfTG1QWk45TXZZYkZ3Y1hVcU1xWHhabW8wWWRUbkFSRTg?oc=5"
    }
   ]
  },
@@ -1067,13 +1067,13 @@
    ]
   }
  },
- "updated": "2026-12-23T02:46:30+00:00",
+ "updated": "2026-12-23T09:10:56+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 30 partite {'pos': 16, 'pts': 0, 'g': 10, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 4}, 'dn': None}",
+  "cantu 30 partite {'pos': 16, 'pts': 2, 'g': 12, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 6}, 'dn': None}",
   "notizie milan 3",
   "notizie cantu 3",
   "notizie como 1",
