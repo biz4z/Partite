@@ -10,9 +10,9 @@
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.45 Poppins,system-ui,sans-serif;overflow-x:clip}
 .app{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(360px,1fr)}
-.stage{background:var(--stage);position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
-.stage canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
-.views{position:absolute;left:16px;bottom:16px;display:flex;gap:6px;flex-wrap:wrap}
+.stage{display:flex;flex-direction:column;background:var(--stage);position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
+.stage canvas{display:block;width:100%;height:0;flex:1 1 0;touch-action:pan-y;cursor:grab}
+.views{padding:0 16px 16px;display:flex;gap:6px;flex-wrap:wrap}
 #miss{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:var(--ink)}
 .panel{padding:26px max(24px,env(safe-area-inset-right,0px)) 60px 28px}
 h1{font-size:32px;line-height:1.05;margin:0 0 6px;font-weight:700}h2{font-size:19px;margin:30px 0 10px;font-weight:600}
@@ -40,10 +40,12 @@ input::-webkit-inner-spin-button{display:none}
 .meta{font-size:14px;color:var(--sub);margin-top:5px}
 .act{display:none;gap:6px;margin-top:8px;flex-wrap:wrap}.it.on .act{display:flex}.act button{min-width:44px;padding:0 12px}
 .head{display:grid;grid-template-columns:minmax(0,1fr) 74px 74px 44px;gap:8px;font-size:13px;color:var(--sub);margin-top:6px}
+.note{font-size:14px;color:var(--blue);margin-top:6px}.note:empty{display:none}.it:not(.on) .note{display:none}
+.app{overflow-anchor:none}
 #warn p{color:var(--bad);font-weight:500;margin:8px 0}
 #say{min-height:22px;font-size:14px;color:var(--sub);margin-top:8px}
 .qt{display:grid;grid-template-columns:1fr auto auto;gap:4px 12px;align-items:center}
-@media(max-width:860px){.app{display:block}.stage{height:46vh;height:46svh;z-index:2;top:env(safe-area-inset-top,0px)}.views{left:max(12px,env(safe-area-inset-left,0px));bottom:10px}.views button{min-height:44px;padding:0 12px;font-size:14px}.panel{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}}
+@media(max-width:860px){.app{display:block}.stage{height:46vh;height:46svh;z-index:2;top:env(safe-area-inset-top,0px)}.views{padding:4px max(12px,env(safe-area-inset-left,0px)) 10px}#prj{flex-basis:100%!important}.views button{min-height:44px;padding:0 12px;font-size:14px}.panel{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}}
 </style>
 </head><body>
 <script>
@@ -7771,8 +7773,8 @@ function moduleTris(m,s){
     // parti staccate dal bordo (trattini, accenti, punti): linguetta fino al bordo
     const edge=back?d-T-BW+.4:T+BW-.4;
     exs(tr).forEach(e=>{const X=e.outer.map(p=>p.X/SC),Y=e.outer.map(p=>p.Y/SC),a=Math.min(...Y),b=Math.max(...Y);
-      if(back?b<edge+.1:a>edge-.1){const c=(Math.min(...X)+Math.max(...X))/2,half=Math.min(.9,(Math.max(...X)-Math.min(...X))/2);const mY=(a+b)/2;
-        ext(o,union([toI(rect(c-half,Math.min(mY,edge),c+half,Math.max(mY,edge)))]),0,1.4)}})}
+      if(back?b<edge+.1:a>edge-.1){const c=(Math.min(...X)+Math.max(...X))/2,half=Math.min(.5,(Math.max(...X)-Math.min(...X))/2);const mY=(a+b)/2;
+        ext(o,union([toI(rect(c-half,Math.min(mY,edge),c+half,Math.max(mY,edge)))]),0,.6)}})}
   return o}
 function testTris(s){ // angolo di prova con costola
   const T=s.parete,O=[toI(rr(0,0,80,80,R))],I=offset(O,-T),cut=[toI(rect(-1,-1,34,34))],o=[];
@@ -7789,26 +7791,49 @@ function place(cols,o,s){
   if(best<0){cols.push([o]);return tot+needW(o,s)<=s.L}
   cols[best].push(o);return true}
 function auto(objs,s){const cols=[];[...objs].sort((a,b)=>needW(b,s)-needW(a,s)||needD(b,s)-needD(a,s)).forEach(o=>place(cols,o,s));return cols}
+const near=(A,B)=>A.some(a=>B.some(b=>Math.abs(a-b)>=.01&&Math.abs(a-b)<SP-.01));
+// tagli di tutte le colonne: ogni incrocio e' allineato alle vicine oppure abbastanza lontano per un mezzo giunto
+function solve(cols,s){
+  const n=cols.length,info=cols.map(c=>{const nd=c.map(o=>needD(o,s)),td=sum(nd),f=s.P/td;let a=0;return{nd,td,pref:nd.slice(0,-1).map(v=>a+=v*f),rest:nd.map((_,k)=>sum(nd.slice(k)))}});
+  const fit=(q,nb)=>{const{nd,pref,rest}=q,all=nb.flat();let best=null,bc=1e9,steps=0;
+    const go=(k,last,acc,cost)=>{if(cost>=bc||++steps>4000)return;if(k===pref.length){best=acc;bc=cost;return}
+      const lo=last+nd[k],hi=s.P-rest[k+1],cand=[Math.min(hi,Math.max(lo,pref[k])),lo,hi,last+178,s.P-178];all.forEach(y=>cand.push(y,y-SP,y+SP));
+      cand.sort((u,v)=>Math.abs(u-pref[k])-Math.abs(v-pref[k]));
+      for(const y of cand)if(y>=lo-.01&&y<=hi+.01&&all.every(p=>Math.abs(p-y)<.01||Math.abs(p-y)>=SP-.01))
+        go(k+1,y,[...acc,y],cost+Math.abs(y-pref[k])+(all.length&&!all.some(p=>Math.abs(p-y)<.01)?12:0)+(y-last>178.01?60:0)+(k===pref.length-1&&s.P-y>178.01?60:0))};
+    if(q.td<=s.P+.01)go(0,0,[],0);return best&&{cuts:best,cost:bc}};
+  const run=ord=>{const cuts=Array(n).fill(null);let cost=0;for(const i of ord){const r=fit(info[i],[cuts[i-1],cuts[i+1]].filter(Boolean));if(r){cuts[i]=r.cuts;cost+=r.cost}else{cuts[i]=info[i].pref;cost+=1e4}}
+    const bad=[];for(let i=0;i<n-1;i++)if(near(cuts[i],cuts[i+1]))bad.push(i);return{cuts,bad,cost:cost+bad.length*1e5}};
+  // prima le colonne con meno margine, poi altri ordini
+  const base=info.map((_,i)=>i),ords=[[...base].sort((a,b)=>info[b].td-info[a].td),base,[...base].reverse()];
+  if(n<=5){const pm=(a,r)=>r.length?r.forEach((x,i)=>pm([...a,x],[...r.slice(0,i),...r.slice(i+1)])):ords.push(a);pm([],base)}
+  let best=null;for(const o of ords){const r=run(o);if(!best||r.cost<best.cost)best=r}
+  return best}
+// cambia l'ordine dentro le colonne finche' tutti i giunti tornano
+function tidy(cols,s){
+  let cur=cols.map(c=>[...c]),cb=solve(cur,s).bad.length;
+  for(let t=0;t<80&&cb;t++){const k=solve(cur,s).bad[0];let hit=null;
+    for(const i of[k+1,k])for(let a=0;a<cur[i].length&&!hit;a++)for(let b=a+1;b<cur[i].length&&!hit;b++){const v=cur.map(c=>[...c]);[v[i][a],v[i][b]]=[v[i][b],v[i][a]];const q=solve(v,s).bad.length;if(q<cb)hit=[v,q]}
+    if(hit)[cur,cb]=hit;else{ // rimescola una delle due colonne e riprova
+      const v=cur.map(c=>[...c]),i=k+(t%2),c=v[i];c.push(c.shift());const q=solve(v,s).bad.length;if(q<=cb)[cur,cb]=[v,q];else if(t>12)break}}
+  return{cols:cur,bad:cb}}
+const fits=(cols,s)=>cols.every(c=>sum(c.map(o=>needD(o,s)))<=s.P+.01)&&sum(cols.map(c=>Math.max(...c.map(o=>needW(o,s)))))<=s.L+.01;
+// spostamento laterale: se non ci sta prova a scambiare con un modulo vicino
+function shift(cols,o,dx,s){
+  const c=cols.findIndex(q=>q.includes(o)),r=cols[c].indexOf(o),was=fits(cols,s);
+  const mk=()=>cols.map(q=>[...q]);let a=mk(),t=c+dx;a[c].splice(r,1);if(t<0){a.unshift([]);t=0}else if(t>=a.length)a.push([]);
+  a[t].splice(Math.min(r,a[t].length),0,o);a=a.filter(q=>q.length);if(!was||fits(a,s))return{cols:a};
+  const to=cols[c+dx];if(to){const ix=to.map((_,k)=>k).sort((x,y)=>Math.abs(x-r)-Math.abs(y-r));for(const k of ix){const v=mk();v[c+dx][k]=o;v[c][r]=to[k];if(fits(v,s))return{cols:v,swap:to[k]}}}
+  return null}
 function layout(cols,s){
   const warn=[],cells=[],joints=[];cols=cols.filter(c=>c.length);
   if(!cols.length)return{cells,joints,warn,ok:true};
   const cw=cols.map(c=>Math.max(...c.map(o=>needW(o,s)))),tw=sum(cw);let ok=true;
   if(tw>s.L+.01){ok=false;warn.push(`In larghezza mancano ${Math.ceil(tw-s.L)} mm: riduci un oggetto o spostalo in un'altra colonna.`)}
   const fx=s.L/tw,xs=[0];cw.forEach(w=>xs.push(xs[xs.length-1]+w*fx));
-  const cuts=[];
-  cols.forEach((c,i)=>{const nd=c.map(o=>needD(o,s)),td=sum(nd);
-    if(td>s.P+.01){ok=false;warn.push(`Colonna ${i+1}: in profondità mancano ${Math.ceil(td-s.P)} mm.`)}
-    const f=s.P/td;let a=0;const pref=nd.slice(0,-1).map(n=>a+=n*f);const prev=i?cuts[i-1]:[];
-    // sceglie i tagli: allineati alla colonna a sinistra, oppure abbastanza lontani per un mezzo giunto
-    let best=null,bc=1e9;
-    const rest=nd.map((_,k)=>sum(nd.slice(k)));
-    const go=(k,last,acc,cost)=>{if(cost>=bc)return;if(k===pref.length){best=acc;bc=cost;return}
-      const lo=last+nd[k],hi=s.P-rest[k+1];const cand=[Math.min(hi,Math.max(lo,pref[k])),lo,hi,last+178,s.P-178];prev.forEach(y=>cand.push(y,y-SP,y+SP));
-      cand.sort((u,v)=>Math.abs(u-pref[k])-Math.abs(v-pref[k]));
-      for(const y of cand)if(y>=lo-.01&&y<=hi+.01&&prev.every(p=>Math.abs(p-y)<.01||Math.abs(p-y)>=SP-.01))go(k+1,y,[...acc,y],cost+Math.abs(y-pref[k])+(prev.length&&!prev.some(p=>Math.abs(p-y)<.01)?12:0)+(y-last>178.01?60:0)+(k===pref.length-1&&s.P-y>178.01?60:0))};
-    if(td<=s.P+.01)go(0,0,[],0);
-    if(!best){best=pref;if(td<=s.P+.01&&i)warn.push(`Tra le colonne ${i} e ${i+1} due incroci sono troppo vicini: lì manca un giunto. Sposta un modulo o cambia una profondità.`)}
-    cuts.push(best)});
+  cols.forEach((c,i)=>{const td=sum(c.map(o=>needD(o,s)));if(td>s.P+.01){ok=false;warn.push(`Colonna ${i+1}: in profondità mancano ${Math.ceil(td-s.P)} mm.`)}});
+  const sol=solve(cols,s),cuts=sol.cuts;
+  if(ok&&sol.bad.length)warn.push(`Tra le colonne ${sol.bad.map(k=>k+1+' e '+(k+2)).join(', ')} due incroci sono troppo vicini: lì manca un giunto.`);
   // y contato dal fondo -> convertito con davanti=0
   cols.forEach((c,i)=>{const Y=[0,...cuts[i],s.P];c.forEach((o,k)=>cells.push({o,col:i,row:k,x:xs[i],w:xs[i+1]-xs[i],y:s.P-Y[k+1],d:Y[k+1]-Y[k],ribs:[],text:clean(o.t)}))});
   for(let i=1;i<cols.length;i++){const A=cuts[i-1],B=cuts[i],x=xs[i];
@@ -7824,7 +7849,7 @@ function layout(cols,s){
   if(cap<6){const l=cells.filter(c=>c.text).sort((a,b)=>(a.w/textShape(a.text,1).w)-(b.w/textShape(b.text,1).w))[0];warn.push(`Scritte alte solo ${cap.toFixed(1)} mm per far entrare "${l.text}": accorcia il testo o allarga il modulo.`)}
   cells.forEach(c=>{const m=Math.max(c.w,c.d);c.fit=m<=180?'A1 mini':m<=256?'A1':'';if(!c.fit)warn.push(`${c.text||'Un modulo'} misura ${Math.round(m)} mm: non entra nemmeno nell'A1. Aggiungi un oggetto o dividilo.`)});
   if(s.altezza>s.A)warn.push(`I moduli sono alti ${s.altezza} mm ma il cassetto ne ha ${s.A}.`);
-  return{cells,joints,warn,ok,xs}}
+  return{cells,joints,warn,ok,xs,bad:ok?sol.bad:[]}}
 function stl(t){const n=t.length/9,b=new ArrayBuffer(84+50*n),v=new DataView(b);v.setUint32(80,n,true);let p=84;for(let i=0;i<n;i++){const k=i*9,a=[t[k+3]-t[k],t[k+4]-t[k+1],t[k+5]-t[k+2]],c=[t[k+6]-t[k],t[k+7]-t[k+1],t[k+8]-t[k+2]];const N=[a[1]*c[2]-a[2]*c[1],a[2]*c[0]-a[0]*c[2],a[0]*c[1]-a[1]*c[0]],l=Math.hypot(...N)||1;N.forEach((q,j)=>v.setFloat32(p+4*j,q/l,true));for(let j=0;j<9;j++)v.setFloat32(p+12+4*j,t[k+j],true);p+=50}return new Uint8Array(b)}
 // il giunto si stampa capovolto: ruota di 180 gradi attorno a X
 const flip=(t,H)=>{const o=t.slice();for(let i=0;i<o.length;i+=3){o[i+1]=-t[i+1];o[i+2]=H-t[i+2]}return o};
@@ -7840,6 +7865,7 @@ let S=example(),sel=null,lay=null,hist=[],id=null,db=null,known={},dl=null;
 const good=()=>Object.keys(LIM).every(k=>S[k]>=LIM[k][0]&&S[k]<=LIM[k][1])&&S.cols.flat().every(o=>o.l>0&&o.p>0);
 const f0=n=>String(Math.round(n));
 const say=t=>$('say').textContent=t;
+const say2=t=>$('warn').append(el('p',{},t));
 const snap=()=>{hist.push(JSON.stringify(S));if(hist.length>60)hist.shift();$('undo').disabled=false};
 let typing=null;const snapType=k=>{if(typing!==k){snap();typing=k}};
 // --- elenco ---
@@ -7851,18 +7877,19 @@ function list(){rows=new Map();const box=$('list');box.textContent='';let n=0;
     const inp=(f,cls,lab)=>{const e=el('input',f==='t'?{cls,id:'t'+k,'aria-label':lab,maxlength:24}:{id:f+k,type:'number',inputmode:'decimal','aria-label':lab});e.value=o[f];
       e.oninput=()=>{snapType(k+f);o[f]=f==='t'?e.value:parseFloat(e.value);S.esempio=false;pick(o);change()};e.onfocus=()=>pick(o);return e};
     const b=(txt,lab,fn,dis)=>{const e=el('button',{'aria-label':lab,title:lab,onclick:fn},txt);e.disabled=!!dis;return e};
-    const meta=el('div',{cls:'meta'});
+    const meta=el('div',{cls:'meta'}),note=el('div',{cls:'note',role:'status'});
     const act=el('div',{cls:'act'},b('←','Colonna a sinistra',()=>move(o,-1,0),i===0&&c.length===1),b('→','Colonna a destra',()=>move(o,1,0),i===S.cols.length-1&&c.length===1),b('↑','Verso il fondo',()=>move(o,0,-1),r===0),b('↓','Verso il davanti',()=>move(o,0,1),r===c.length-1),b('Scarica STL','Scarica STL di questo modulo',()=>one(o)));
-    const it=el('div',{cls:'it'},el('div',{cls:'row'},inp('t','t','Testo'),inp('l','','Larghezza oggetto'),inp('p','','Profondità oggetto'),b('×','Elimina',()=>{snap();typing=null;const[a,q]=where(o);S.cols[a].splice(q,1);S.cols=S.cols.filter(c=>c.length);if(sel===o)sel=null;S.esempio=false;list();change()})),meta,act);
-    it.classList.toggle('on',o===sel);rows.set(o,{it,meta});box.append(it)})})}
+    const it=el('div',{cls:'it'},el('div',{cls:'row'},inp('t','t','Testo'),inp('l','','Larghezza oggetto'),inp('p','','Profondità oggetto'),b('×','Elimina',()=>{snap();typing=null;const[a,q]=where(o);S.cols[a].splice(q,1);S.cols=S.cols.filter(c=>c.length);if(sel===o)sel=null;S.esempio=false;list();change()})),meta,act,note);
+    it.classList.toggle('on',o===sel);rows.set(o,{it,meta,note});box.append(it)})})}
 function pick(o){if(sel===o)return;sel=o;rows.forEach((r,q)=>r.it.classList.toggle('on',q===o));paintSel()}
-function move(o,dx,dy){snap();typing=null;const[c,r]=where(o);if(dy){const a=S.cols[c];[a[r],a[r+dy]]=[a[r+dy],a[r]]}
-  else{S.cols[c].splice(r,1);let t=c+dx;if(t<0){S.cols.unshift([]);t=0}if(t>=S.cols.length)S.cols.push([]);S.cols[t].splice(Math.min(r,S.cols[t].length),0,o);S.cols=S.cols.filter(a=>a.length)}
-  S.esempio=false;list();change()}
+function move(o,dx,dy){if(!good())return;const top=rows.get(o).it.getBoundingClientRect().top,was=JSON.stringify(S),[c,q]=where(o);let msg='';
+  if(dy){const a=S.cols[c];[a[q],a[q+dy]]=[a[q+dy],a[q]]}
+  else{const v=shift(S.cols,o,dx,S);if(!v){rows.get(o).note.textContent='Di là non ci sta, neanche scambiandolo con un altro modulo. Riduci una misura.';return}S.cols=v.cols;if(v.swap)msg=`Non c'era spazio: scambiato con ${clean(v.swap.t)||'il modulo vicino'}.`}
+  hist.push(was);$('undo').disabled=false;typing=null;S.esempio=false;list();rows.get(o).note.textContent=msg;scrollBy(0,rows.get(o).it.getBoundingClientRect().top-top);change()}
 function fields(){for(const k of['nome','L','P','A','altezza','parete','gioco','scritta'])$(k).value=S[k]}
 for(const k of['nome','L','P','A','altezza','parete','gioco','scritta'])$(k).oninput=e=>{snapType(k);S[k]=k==='nome'||k==='scritta'?e.target.value:parseFloat(e.target.value);change()};
 $('add').onclick=()=>{snap();typing=null;const o=O('Nuovo',70,70);const ok=good()?place(S.cols,o,S):(S.cols.push([o]),false);sel=o;S.esempio=false;list();change();const i=rows.get(o).it.querySelector('.t');i.focus();i.select();if(!ok)say('Non c’è più spazio libero: l’ho messo in una colonna nuova.')};
-$('auto').onclick=()=>{if(!good())return;snap();typing=null;S.cols=auto(S.cols.flat(),S);list();change()};
+$('auto').onclick=()=>{if(!good())return;snap();typing=null;S.cols=auto(S.cols.flat(),S);if(fits(S.cols,S))S.cols=tidy(S.cols,S).cols;list();change()};
 $('undo').onclick=()=>{if(!hist.length)return;S=JSON.parse(hist.pop());typing=null;sel=null;$('undo').disabled=!hist.length;fields();list();change()};
 // --- calcolo ---
 const cache=new Map();const memo=(k,f)=>{if(!cache.has(k)){if(cache.size>200)cache.clear();cache.set(k,f())}return cache.get(k)};
@@ -7873,7 +7900,7 @@ function calc(){
   const ok=good(),W=$('warn');W.textContent='';$('ex').hidden=!S.esempio;
   if(!ok){const bad=Object.keys(LIM).filter(k=>!(S[k]>=LIM[k][0]&&S[k]<=LIM[k][1])).map(k=>({L:'larghezza',P:'profondità',A:'altezza utile',altezza:'altezza moduli',parete:'parete',gioco:'gioco giunto'}[k]+` tra ${LIM[k][0]} e ${LIM[k][1]} mm`.replace(/\./g,',')));
     W.append(el('p',{},bad.length?'Controlla: '+bad.join('; ')+'.':'Completa le misure degli oggetti.'));lay=null;$('zip').disabled=$('auto').disabled=true;return}
-  lay=layout(S.cols,S);lay.warn.forEach(t=>W.append(el('p',{},t)));$('zip').disabled=!lay.ok||!lay.cells.length;$('auto').disabled=false;
+  lay=layout(S.cols,S);lay.warn.forEach(t=>W.append(el('p',{},t)));if(lay.bad.length)W.append(el('button',{onclick:()=>{const v=tidy(S.cols,S);if(v.bad>=lay.bad.length)return say2('Con queste misure nessun ordine funziona: cambia di poco una profondità.');snap();typing=null;S.cols=v.cols;S.esempio=false;list();change()}},'Riordina per far tornare i giunti'));$('zip').disabled=!lay.ok||!lay.cells.length;$('auto').disabled=false;
   lay.cells.forEach(c=>{const r=rows.get(c.o);if(r)r.meta.textContent=`Modulo ${f0(c.w-GAP)} × ${f0(c.d-GAP)} mm · ${c.fit||'troppo grande'}`});
   const x=lay.joints.filter(j=>j.type==='X').length,h=lay.joints.length-x;
   $('parts').textContent=`${lay.cells.length} moduli, ${x} ${x===1?'giunto intero':'giunti interi'} e ${h} ${h===1?'mezzo giunto':'mezzi giunti'}.`;
@@ -7901,7 +7928,7 @@ try{
 const geo=t=>{if(!t.geo){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(t),3));g.computeVertexNormals();t.geo=g}return t.geo};
 function draw3d(){if(!R3||!lay)return;const G=R3.g;while(G.children.length)G.remove(G.children[0]);mesh=[];
   const put=(t,m,x,y,z)=>{const e=new THREE.Mesh(geo(t),m);e.position.set(x-S.L/2,y-S.P/2,z);e.castShadow=e.receiveShadow=true;G.add(e);return e};
-  if(lay.ok){lay.cells.forEach(c=>{const e=put(mTris(c),c.o===sel?R3.hot:R3.white,c.x+GAP/2,c.y+GAP/2,0);e.userData.o=c.o;mesh.push(e)});
+  if(lay.ok||lay.cells.every(c=>c.w>=45&&c.d>=45)){lay.cells.forEach(c=>{const e=put(mTris(c),c.o===sel?R3.hot:R3.white,c.x+GAP/2,c.y+GAP/2,0);e.userData.o=c.o;mesh.push(e)});
     lay.joints.forEach(j=>put(jTris(j.type),R3.blue,j.x,j.y,lift?S.altezza*1.35:0))}
   const box=(w,d,h,x,y,z,m)=>{const e=new THREE.Mesh(new THREE.BoxGeometry(w,d,h),m);e.position.set(x,y,z);e.castShadow=e.receiveShadow=true;G.add(e)};
   const t=12,h=Math.min(S.A,S.altezza+12);box(S.L+2*t,S.P+2*t,6,0,0,-3.1,R3.floor);
