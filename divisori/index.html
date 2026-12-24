@@ -7885,7 +7885,7 @@ function pick(o){if(sel===o)return;sel=o;rows.forEach((r,q)=>r.it.classList.togg
 function move(o,dx,dy){if(!good())return;const top=rows.get(o).it.getBoundingClientRect().top,was=JSON.stringify(S),[c,q]=where(o);let msg='';
   if(dy){const a=S.cols[c];[a[q],a[q+dy]]=[a[q+dy],a[q]]}
   else{const v=shift(S.cols,o,dx,S);if(!v){rows.get(o).note.textContent='Di là non ci sta, neanche scambiandolo con un altro modulo. Riduci una misura.';return}S.cols=v.cols;if(v.swap)msg=`Non c'era spazio: scambiato con ${clean(v.swap.t)||'il modulo vicino'}.`}
-  hist.push(was);$('undo').disabled=false;typing=null;S.esempio=false;list();rows.get(o).note.textContent=msg;scrollBy(0,rows.get(o).it.getBoundingClientRect().top-top);change()}
+  hist.push(was);$('undo').disabled=false;typing=null;S.esempio=false;list();rows.get(o).note.textContent=msg;change();clearTimeout(timer);calc();scrollBy(0,rows.get(o).it.getBoundingClientRect().top-top)}
 function fields(){for(const k of['nome','L','P','A','altezza','parete','gioco','scritta'])$(k).value=S[k]}
 for(const k of['nome','L','P','A','altezza','parete','gioco','scritta'])$(k).oninput=e=>{snapType(k);S[k]=k==='nome'||k==='scritta'?e.target.value:parseFloat(e.target.value);change()};
 $('add').onclick=()=>{snap();typing=null;const o=O('Nuovo',70,70);const ok=good()?place(S.cols,o,S):(S.cols.push([o]),false);sel=o;S.esempio=false;list();change();const i=rows.get(o).it.querySelector('.t');i.focus();i.select();if(!ok)say('Non c’è più spazio libero: l’ho messo in una colonna nuova.')};
