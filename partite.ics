@@ -177,7 +177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:170fb1dc346d43cf@biz4z.github.io
 DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20261011T170000
+DTSTART;TZID=Europe/Rome:20261011T173000
 DURATION:PT2H
 SUMMARY:🏀 Cantù – Napoli 80-99
 DESCRIPTION:Serie A basket (LBA) · 3ª giornata\nTV: LBA TV\nRisultato: 8
@@ -239,10 +239,15 @@ UID:3deff43a24dcc986@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261018T180000
 DURATION:PT2H
-SUMMARY:🏀 Trieste – Cantù 92-72
-DESCRIPTION:Serie A basket (LBA) · 4ª giornata\nTV: LBA TV\nRisultato: 9
- 2-72\nhttps://biz4z.github.io/Partite/
+SUMMARY:🏀 Trieste – Cantù
+DESCRIPTION:Serie A basket (LBA) · 4ª giornata\nTV: LBA TV\nhttps://biz4
+ z.github.io/Partite/
 LOCATION:LBA TV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trieste – Cantù tra 30 minuti · LBA TV
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4feb35573b2e4a69@biz4z.github.io
@@ -279,10 +284,15 @@ UID:cb43b2e0c4fd7823@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261025T183000
 DURATION:PT2H
-SUMMARY:🏀 Reggio Emilia – Cantù 81-60
-DESCRIPTION:Serie A basket (LBA) · 5ª giornata\nTV: LBA TV\nRisultato: 8
- 1-60\nhttps://biz4z.github.io/Partite/
+SUMMARY:🏀 Reggio Emilia – Cantù
+DESCRIPTION:Serie A basket (LBA) · 5ª giornata\nTV: LBA TV\nhttps://biz4
+ z.github.io/Partite/
 LOCATION:LBA TV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reggio Emilia – Cantù tra 30 minuti · LBA TV
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44554ea446e2af20@biz4z.github.io
@@ -339,10 +349,15 @@ UID:36983e7a92f501fe@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261102T203000
 DURATION:PT2H
-SUMMARY:🏀 Cantù – Olimpia Milano 82-95
-DESCRIPTION:Serie A basket (LBA) · 6ª giornata\nTV: LBA TV\nRisultato: 8
- 2-95\nhttps://biz4z.github.io/Partite/
+SUMMARY:🏀 Cantù – Olimpia Milano
+DESCRIPTION:Serie A basket (LBA) · 6ª giornata\nTV: LBA TV\nhttps://biz4
+ z.github.io/Partite/
 LOCATION:LBA TV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cantù – Olimpia Milano tra 30 minuti · LBA TV
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a04e94272273a372@biz4z.github.io
@@ -379,10 +394,15 @@ UID:64d61f91c8e6c8bd@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261108T160000
 DURATION:PT2H
-SUMMARY:🏀 Maxima Roma – Cantù 99-87
-DESCRIPTION:Serie A basket (LBA) · 7ª giornata\nTV: LBA TV\nRisultato: 9
- 9-87\nhttps://biz4z.github.io/Partite/
+SUMMARY:🏀 Maxima Roma – Cantù
+DESCRIPTION:Serie A basket (LBA) · 7ª giornata\nTV: LBA TV\nhttps://biz4
+ z.github.io/Partite/
 LOCATION:LBA TV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maxima Roma – Cantù tra 30 minuti · LBA TV
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3eb72f887b8ab0b3@biz4z.github.io
@@ -399,10 +419,15 @@ UID:94a585acad9a87d4@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261115T173000
 DURATION:PT2H
-SUMMARY:🏀 Cantù – Tortona 92-106
-DESCRIPTION:Serie A basket (LBA) · 8ª giornata\nTV: LBA TV\nRisultato: 9
- 2-106\nhttps://biz4z.github.io/Partite/
+SUMMARY:🏀 Cantù – Tortona
+DESCRIPTION:Serie A basket (LBA) · 8ª giornata\nTV: LBA TV\nhttps://biz4
+ z.github.io/Partite/
 LOCATION:LBA TV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cantù – Tortona tra 30 minuti · LBA TV
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:19f9d92c63282a29@biz4z.github.io
@@ -419,10 +444,15 @@ UID:e2cd13ff988b13dc@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261122T173000
 DURATION:PT2H
-SUMMARY:🏀 Scafati – Cantù 83-67
-DESCRIPTION:Serie A basket (LBA) · 9ª giornata\nTV: LBA TV\nRisultato: 8
- 3-67\nhttps://biz4z.github.io/Partite/
+SUMMARY:🏀 Scafati – Cantù
+DESCRIPTION:Serie A basket (LBA) · 9ª giornata\nTV: LBA TV\nhttps://biz4
+ z.github.io/Partite/
 LOCATION:LBA TV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scafati – Cantù tra 30 minuti · LBA TV
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:83b8c517d8d739b2@biz4z.github.io
@@ -499,10 +529,15 @@ UID:4dd8b3d604ef9f5f@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261206T160000
 DURATION:PT2H
-SUMMARY:🏀 Cantù – Varese (derby) 86-91
-DESCRIPTION:Serie A basket (LBA) · 10ª giornata\nTV: LBA TV\nRisultato: 
- 86-91\nhttps://biz4z.github.io/Partite/
+SUMMARY:🏀 Cantù – Varese (derby)
+DESCRIPTION:Serie A basket (LBA) · 10ª giornata\nTV: LBA TV\nhttps://biz
+ 4z.github.io/Partite/
 LOCATION:LBA TV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cantù – Varese (derby) tra 30 minuti · LBA TV
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0fa2c2f60d983948@biz4z.github.io
@@ -535,16 +570,6 @@ DESCRIPTION:UEFA Europa League · fase campionato 6ª giornata\nTV: Sky /
 LOCATION:Sky / NOW
 END:VEVENT
 BEGIN:VEVENT
-UID:da0a7e9dfcf4f007@biz4z.github.io
-DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20261212T203000
-DURATION:PT2H
-SUMMARY:🏀 Verona – Cantù 81-76
-DESCRIPTION:Serie A basket (LBA) · 11ª giornata\nTV: LBA TV\nRisultato: 
- 81-76\nhttps://biz4z.github.io/Partite/
-LOCATION:LBA TV
-END:VEVENT
-BEGIN:VEVENT
 UID:56a1687444f8a286@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20261212T204500
@@ -553,6 +578,16 @@ SUMMARY:⚽ Como – Bologna 2-1
 DESCRIPTION:Serie A calcio · 15ª giornata\nTV: DAZN · Sky / NOW\nRisult
  ato: 2-1\nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN · Sky / NOW
+END:VEVENT
+BEGIN:VEVENT
+UID:94ce7beb7101e34d@biz4z.github.io
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🏀 Verona – Cantù
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 11ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
+LOCATION:LBA TV
 END:VEVENT
 BEGIN:VEVENT
 UID:35ce8a7f201a1698@biz4z.github.io
@@ -575,29 +610,24 @@ DESCRIPTION:Serie A calcio · 16ª giornata\nTV: DAZN\nRisultato: 1-1\nhtt
 LOCATION:DAZN
 END:VEVENT
 BEGIN:VEVENT
-UID:cd83081a6315c025@biz4z.github.io
+UID:d039658489a31778@biz4z.github.io
 DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20261219T203000
-DURATION:PT2H
-SUMMARY:🏀 Cantù – Trento 91-90
-DESCRIPTION:Serie A basket (LBA) · 12ª giornata\nTV: LBA TV\nRisultato: 
- 91-90\nhttps://biz4z.github.io/Partite/
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🏀 Cantù – Trento
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 12ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
 LOCATION:LBA TV
 END:VEVENT
 BEGIN:VEVENT
 UID:acacf0f4251b0729@biz4z.github.io
 DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20261227T120000
-DURATION:PT2H
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 SUMMARY:🏀 BC Roma – Cantù
-DESCRIPTION:Serie A basket (LBA) · 13ª giornata\nTV: LBA TV\nhttps://biz
- 4z.github.io/Partite/
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 13ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
 LOCATION:LBA TV
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BC Roma – Cantù tra 30 minuti · LBA TV
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e781555018297b68@biz4z.github.io
@@ -615,6 +645,16 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:6a213149031c8141@biz4z.github.io
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🏀 Cantù – Treviso
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 14ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
+LOCATION:LBA TV
+END:VEVENT
+BEGIN:VEVENT
 UID:a96dbb307885353f@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20270103T150000
@@ -626,21 +666,6 @@ LOCATION:DAZN
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Como – Lecce tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6a213149031c8141@biz4z.github.io
-DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20270103T173000
-DURATION:PT2H
-SUMMARY:🏀 Cantù – Treviso
-DESCRIPTION:Serie A basket (LBA) · 14ª giornata\nTV: LBA TV\nhttps://biz
- 4z.github.io/Partite/
-LOCATION:LBA TV
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cantù – Treviso tra 30 minuti · LBA TV
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -690,6 +715,16 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:b15f480ae32c7ce0@biz4z.github.io
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:🏀 Virtus Bologna – Cantù
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 15ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
+LOCATION:LBA TV
+END:VEVENT
+BEGIN:VEVENT
 UID:18cd3012a3a4c5cb@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20270110T123000
@@ -701,21 +736,6 @@ LOCATION:DAZN
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Como – Lazio tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b15f480ae32c7ce0@biz4z.github.io
-DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20270110T190000
-DURATION:PT2H
-SUMMARY:🏀 Virtus Bologna – Cantù
-DESCRIPTION:Serie A basket (LBA) · 15ª giornata\nTV: LBA TV\nhttps://biz
- 4z.github.io/Partite/
-LOCATION:LBA TV
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Virtus Bologna – Cantù tra 30 minuti · LBA TV
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -752,17 +772,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:17185bf6991c596d@biz4z.github.io
 DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20270117T173000
-DURATION:PT2H
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 SUMMARY:🏀 Cantù – Trieste
-DESCRIPTION:Serie A basket (LBA) · 16ª giornata\nTV: LBA TV\nhttps://biz
- 4z.github.io/Partite/
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 16ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
 LOCATION:LBA TV
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cantù – Trieste tra 30 minuti · LBA TV
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:73e73f8287af99ad@biz4z.github.io
@@ -810,6 +825,16 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:87e718ae35de03b9@biz4z.github.io
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:🏀 Udine – Cantù
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 17ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
+LOCATION:LBA TV
+END:VEVENT
+BEGIN:VEVENT
 UID:9a7a4b225ea3292d@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;TZID=Europe/Rome:20270124T150000
@@ -836,21 +861,6 @@ LOCATION:DAZN
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Frosinone – Milan tra 30 minuti · DAZN
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:87e718ae35de03b9@biz4z.github.io
-DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20270124T183000
-DURATION:PT2H
-SUMMARY:🏀 Udine – Cantù
-DESCRIPTION:Serie A basket (LBA) · 17ª giornata\nTV: LBA TV\nhttps://biz
- 4z.github.io/Partite/
-LOCATION:LBA TV
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Udine – Cantù tra 30 minuti · LBA TV
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -885,6 +895,16 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:b06f60a7b27da028@biz4z.github.io
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:🏀 Cantù – Verona
+DESCRIPTION:Orario da definire\nSerie A basket (LBA) · 18ª giornata\nTV:
+  LBA TV\nhttps://biz4z.github.io/Partite/
+LOCATION:LBA TV
+END:VEVENT
+BEGIN:VEVENT
 UID:e4a99264f3054c69@biz4z.github.io
 DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -903,21 +923,6 @@ SUMMARY:⚽ Sassuolo – Como
 DESCRIPTION:Orario da definire\nSerie A calcio · 21ª giornata\nTV: DAZN\
  nhttps://biz4z.github.io/Partite/
 LOCATION:DAZN
-END:VEVENT
-BEGIN:VEVENT
-UID:b06f60a7b27da028@biz4z.github.io
-DTSTAMP:20261016T000000Z
-DTSTART;TZID=Europe/Rome:20270131T193000
-DURATION:PT2H
-SUMMARY:🏀 Cantù – Verona
-DESCRIPTION:Serie A basket (LBA) · 18ª giornata\nTV: LBA TV\nhttps://biz
- 4z.github.io/Partite/
-LOCATION:LBA TV
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cantù – Verona tra 30 minuti · LBA TV
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c8d4cdedfdb9370a@biz4z.github.io
