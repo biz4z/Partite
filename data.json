@@ -103,229 +103,8 @@
   }
  },
  "cantu": {
-  "games": [
-   {
-    "date": "2026-09-26",
-    "time": "20:00",
-    "home": "Venezia",
-    "away": "Cantù",
-    "score": "85-73"
-   },
-   {
-    "date": "2026-10-05",
-    "time": "20:00",
-    "home": "Cantù",
-    "away": "Udine",
-    "score": "84-85"
-   },
-   {
-    "date": "2026-10-11",
-    "time": "17:00",
-    "home": "Cantù",
-    "away": "Napoli",
-    "score": "80-99"
-   },
-   {
-    "date": "2026-10-18",
-    "time": "18:00",
-    "home": "Trieste",
-    "away": "Cantù",
-    "score": "92-72"
-   },
-   {
-    "date": "2026-10-25",
-    "time": "18:30",
-    "home": "Reggio Emilia",
-    "away": "Cantù",
-    "score": "81-60"
-   },
-   {
-    "date": "2026-11-02",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Olimpia Milano",
-    "score": "82-95"
-   },
-   {
-    "date": "2026-11-08",
-    "time": "16:00",
-    "home": "Maxima Roma",
-    "away": "Cantù",
-    "score": "99-87"
-   },
-   {
-    "date": "2026-11-15",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Tortona",
-    "score": "92-106"
-   },
-   {
-    "date": "2026-11-22",
-    "time": "17:30",
-    "home": "Scafati",
-    "away": "Cantù",
-    "score": "83-67"
-   },
-   {
-    "date": "2026-12-06",
-    "time": "16:00",
-    "home": "Cantù",
-    "away": "Varese",
-    "score": "86-91"
-   },
-   {
-    "date": "2026-12-12",
-    "time": "20:30",
-    "home": "Verona",
-    "away": "Cantù",
-    "score": "81-76"
-   },
-   {
-    "date": "2026-12-19",
-    "time": "20:30",
-    "home": "Cantù",
-    "away": "Trento",
-    "score": "91-90"
-   },
-   {
-    "date": "2026-12-27",
-    "time": "12:00",
-    "home": "BC Roma",
-    "away": "Cantù",
-    "score": "94-89"
-   },
-   {
-    "date": "2027-01-03",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Treviso",
-    "score": ""
-   },
-   {
-    "date": "2027-01-10",
-    "time": "19:00",
-    "home": "Virtus Bologna",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-17",
-    "time": "17:30",
-    "home": "Cantù",
-    "away": "Trieste",
-    "score": ""
-   },
-   {
-    "date": "2027-01-24",
-    "time": "18:30",
-    "home": "Udine",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-01-31",
-    "time": "19:30",
-    "home": "Cantù",
-    "away": "Verona",
-    "score": ""
-   },
-   {
-    "date": "2027-02-07",
-    "time": "",
-    "home": "Varese",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-02-14",
-    "time": "",
-    "home": "Cantù",
-    "away": "BC Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-07",
-    "time": "",
-    "home": "Cantù",
-    "away": "Maxima Roma",
-    "score": ""
-   },
-   {
-    "date": "2027-03-14",
-    "time": "",
-    "home": "Treviso",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-03-21",
-    "time": "",
-    "home": "Cantù",
-    "away": "Scafati",
-    "score": ""
-   },
-   {
-    "date": "2027-03-27",
-    "time": "",
-    "home": "Trento",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-04",
-    "time": "",
-    "home": "Cantù",
-    "away": "Reggio Emilia",
-    "score": ""
-   },
-   {
-    "date": "2027-04-11",
-    "time": "",
-    "home": "Tortona",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-04-18",
-    "time": "",
-    "home": "Cantù",
-    "away": "Virtus Bologna",
-    "score": ""
-   },
-   {
-    "date": "2027-04-25",
-    "time": "",
-    "home": "Olimpia Milano",
-    "away": "Cantù",
-    "score": ""
-   },
-   {
-    "date": "2027-05-02",
-    "time": "",
-    "home": "Cantù",
-    "away": "Venezia",
-    "score": ""
-   },
-   {
-    "date": "2027-05-09",
-    "time": "",
-    "home": "Napoli",
-    "away": "Cantù",
-    "score": ""
-   }
-  ],
-  "standing": {
-   "pos": 16,
-   "pts": 2,
-   "g": 13,
-   "up": {
-    "n": "Scafati",
-    "pos": 15,
-    "pts": 6
-   },
-   "dn": null
-  }
+  "games": [],
+  "standing": null
  },
  "news": {
   "milan": [
@@ -379,6 +158,34 @@
   "milan": [
    {
     "d": "2026-12-29",
+    "h": "21:53",
+    "t": "Musah ha convinto Amorim: il Milan prepara il rinnovo, i dettagli",
+    "s": "Tribuna.com",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVy0tT2RUMzNBemp0Y2M3SzdVOUZpTEh1YmVhbjBlLWE2ZHREbzk5VVV4SmhaS1oxTGNJTU43SXpaaE82NmptUzBhNHlsS000cnhTX0dPdjN2bjBVdmY5SjN5U0pSWkhoNmcxY0I2elJxVmpzLVhTOW5SU3k5bVliNmNuWVdlTmRtbGsxNkJmcm0yNVhUdDdPTDNJejlodUVfTjNnakdR0gGrAUFVX3lxTE9OLVpKeGJFcWxzSjlUb3Mwa2R6cDVXcFdLWW5oazJMay1PV3ZEclRTX3drV3VzTE1vZWo1ZEtRbHNWRDNBYkZydkJQcnJ4aE02NzY1RENUX0xjNjhsYzRYRmdxc0xMU05JejdDYU9OZW1IbWJ5aERydGsyTWtYMFlHMGNIbE5fcjBQMGdsRU11QVJ0WnJPWGwySnFuT0V1VjRwWG9fZHNHZ2oyZw?oc=5"
+   },
+   {
+    "d": "2026-12-29",
+    "h": "19:42",
+    "t": "Fiorentina, idea Tsimikas dal Liverpool, Milan-Genoa. asse bollente di mercato",
+    "s": "Blasting News",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNkVqN1dSaXZ5R1ZQQTRwLVdOOE5TZ2ZLN0NNVGhtdjJqbjd3ZGt6VFAybC1YUm5NLXhSc3QzMXB2QUx2cmNYcjFiMnRsMWVhWFJmRDE5V1Jhd0NtZkdjSDFoUmY5dERob3p0NjA4bEJIUzA0THQ2SjR5SWJmWGlJV3F2dlktRlEzeUtwWW0tZnF5eWZpTEkwam50QnExRVdCRjR3aUpwQ2U2ZGN1Wk5SWmczaXZYQ0pfbFhOanRUM0MtMVd4cV9PMTFESlZEd9IB0wFBVV95cUxOZHJORFlTZ253NTZrVE4xZ3AxQ1FGclBzY0VoVks3UlpESnpEM3dJVkdaS1VVeFAxRWdDZ2dxWUlzWXgwOEpsVU53VmxoZWRJWmlpTG80WFlCd2FMS0RWeWtFYnVlUFZTMGwwd0wzT1lMWlZNTTZDUEVWVVNYRzNRYTJlTU5jeDdpWkZGU01VdFU3UDNJWlBpWllkbGs0VDRMcFlRX3RoaUtBVTlENlp1aktZZjFiZ2ZVUmJZVHFvQzdPaEVtWGhMRTY1elpEbXN4aldr?oc=5"
+   },
+   {
+    "d": "2026-12-29",
+    "h": "19:35",
+    "t": "Atalanta su Davide Bartesaghi: svelata la risposta del Milan",
+    "s": "Tribuna.com",
+    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzZwcjdMVkZheWFMQ2tJcWQ4WWd2b3hJRzFDSUdOUDFpLUw2ZVd2bmxZRVRZWHhFNG15b3BCNmpzMHBEWHRUVXNxWk9OYTdlRzBRdzBhUXJrd3ViNk9xWHpEZnFpdVdVS3A4bVNNQlFYVzRFc3VQVmY1OFdoUDhIU3ZwanVvUjlkVXlxTVpmOXVQQXNxLUJDbHl3QnVwNHRW0gGmAUFVX3lxTE1CLVNzeDFrSUJ3dHJlRnhiN3ltQmNJUXJXRTFyZVBRV093eWN1U3pUWWx6OXNNblN5aV9MQmwzUWVlVEtZYmtjQ2xzTi1YdVlmTnNTQ1BpSlgzNUVwRjVweFFFeFl0TlR3YWpMUWJNSEZrVEw0Q1V4Z2hLZjA5akNUMHNKekZBMTNCV1ByNU51dTcyS1NjNWduSjQxc2otdWpmUGpUWnc?oc=5"
+   },
+   {
+    "d": "2026-12-29",
+    "h": "19:01",
+    "t": "Milan, per Diallo servono 60 milioni: tutti i dettagli",
+    "s": "Calciomercato.it",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW54RV9WZzU2dzFGVENhYTliZXJWSnVLRWZkaFJTSndEdFhPY1M3MUp4UGYyblJ6bGtYcUtxYllPenE0bFFHaWJrRmo2WVlpMjIzMWZQaVp3aGpnb1RVeXc0dEhpdzMtTzBwQTlhUHFxdG84RHZMblZRcFJ3OEhRTThLQnJscVNKNks0aWV3T2xRUGF0ZVlXc9IBngFBVV95cUxOak00TTRRSUliTWpKNXVxVUxZaXhLTmJNM1ZtNEE3aXpHVkRSM1NmWHA5RkJWYnlfczBCMEdpSXhwbTRwMVRfYU40MHFJcV9oYW1Kbzg1WDd3ODNKTXFCVUpReTFZdkl2Y1NiX3JGNHZRNExsblZtWmZRRE5pZnNJOHFwMXVZTHMzcWxZNzZaYldMN05FV0pCbmJjTVg4Zw?oc=5"
+   },
+   {
+    "d": "2026-12-29",
     "h": "16:38",
     "t": "Milan, offerta permanente per Endrick: Mourinho blocca la trattativa",
     "s": "懂球帝",
@@ -404,34 +211,6 @@
     "t": "Milan, Gila out 9-10 mesi: Ganiou costa 35-40 milioni, Sylla bloccato dal passaporto",
     "s": "懂球帝",
     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoMWppYml2dFJ3V1NvT1hLYmpxNEFnYlJ2VGpZaTRhRElSelhrQ3JxTGJQQjhlMUZXWmZ6UUJKLWl6NExLbU4zWGMySUthYzg?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "15:19",
-    "t": "Milan, Diego Moreira: «Si sottovaluta il contributo di Gonçalo Ramos alla squadra»",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VcnBRZjZ5Mm51MTR5LU5COVNLV3lUUnQyQjhJWklncF9oZ1hwaUtnRmlNTzlzV0lCcjFENmJyVGxhOVYwVFN0YkFac2tsT2M5OC1OWExyZw?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "13:05",
-    "t": "Forte interesse per Bartesaghi del Milan",
-    "s": "Atalanta news, calciomercato, classifica e risultati | CalcioAtalanta",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWk1HZk5jaEdKSVlHQXhyUTZxUXNlX1FBT251U2l5V0hHLXpXWnFjaVg0bE5EZGpVYUlISEZPczgwZjBNWEFVOUFkNlpyWFRkNDJ4dTRDOUZTY1p3Y0lOdWczTW5uUXU0V0JKWmdaSTB3VmxlR3BXTkd4bldTQTk3RDFfV2FGbEpCcFE?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "13:00",
-    "t": "Diego Moreira si racconta: \"Al Milan è difficile dire di no, Amorim grande uomo e professionista\"",
-    "s": "DerbyDerbyDerby",
-    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTm5nZWltN2Z5Zm1oRWxLMjEzMTZuVnNkVXpDU1ZibzZNMGpJdlJHT1JjMS13OW01R0lrdWRzN0V6TVJLamtvTWxQeXpaZmVWVVBVaVNYcjlOS2NPZ0RaVWpILUpyU2pzTDBuQlJVeEY5ZXRvaF80QjRDVS1waFF4NFUxNzNaZWhISDExcjlIVnRUY2tzU3BGdGJRdUZqeXJlLVZPSlZKVDBUdXVfTVVHbFgyeGtETURGSU5LYTdrZFc5OGIwU2tXUmtWNnhkZzE5U3ItWG9WT3Y?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "12:58",
-    "t": "FLASH| Monza-Milan, arbitra Marco Guida: la designazione completa del match",
-    "s": "Tribuna.com",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ3dqVzFhaHd3bE5SYUY5Z25NU0hWTFMyYzlWQVFlWWprMFVjMTdNaUFfNFJldFdUVWpiMnlQNUt6ZmxtTTVtRW1RYjJPVzlYb2x2TXNuV1JUd2pWQnJhSmNvTzIyR296bDd5cDMtMHVvT0htYlF6bTRPbExxV3p1bHczOHlRdzVES1lhSlRnNkJEX1NYcWZGX3lZMjR0cUt3ZGUyR05JckJUcFFCaURkNNIBtgFBVV95cUxQOEZRSWw3X3NTa2F6a0pHZENlYkxFanN3dV9ycnVHU24yRFdlVWRQVk1DUEhXekNoMzVCb3puc3JGSFAzV21lcTZ4ZDhnSWJNc1VqcEtKU1lJdERTeWtVa2FieEI1X1V6bUtvYTZ0OElJTUtWMEJxVTVpeDFKbjB0UVdYaVdwaUFHMFFCZlFFVlBlUkR0MTNYajJ0TGJwbHdWSC1oRmFxNTJ4Yi1yQWlZNWNSWFlxZw?oc=5"
    }
   ],
   "cantu": [
@@ -1087,19 +866,19 @@
    ]
   }
  },
- "updated": "2026-12-29T17:41:58+00:00",
+ "updated": "2026-12-29T22:51:24+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
   "classifica milan_eu 14 9",
   "classifica como_eu 4 13",
-  "cantu 30 partite {'pos': 16, 'pts': 2, 'g': 13, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 6}, 'dn': None}",
+  "cantu 0 partite None",
   "notizie milan 3",
-  "notizie cantu 3",
+  "notizie cantu 0",
   "notizie como 2",
   "stampa milan 8",
   "stampa cantu 8",
-  "stampa como 8",
+  "ERR stampa como HTTP Error 429: Too Many Requests",
   "calendario milan 22 partite future",
   "calendario como 22 partite future",
   "ERR logo cantu HTTP Error 403: Forbidden",
