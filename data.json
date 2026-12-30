@@ -330,6 +330,11 @@
  "news": {
   "milan": [
    {
+    "d": "2026-12-30",
+    "t": "Emirates MVP di dicembre 2026: Christian Pulisic | AC Milan",
+    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-30/emirates-mvp-di-dicembre-christian-pulisic"
+   },
+   {
     "d": "2026-12-28",
     "t": "Vota il tuo MVP di dicembre 2026 | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-28/vota-il-tuo-emirates-mvp-di-dicembre-2026"
@@ -338,11 +343,6 @@
     "d": "2026-12-20",
     "t": "Operazione Mario Gila: il comunicato ufficiale | AC Milan",
     "u": "https://www.acmilan.com/it/news/articoli/media/2026-12-20/comunicato-ufficiale-mario-gila"
-   },
-   {
-    "d": "2026-12-20",
-    "t": "AC Milan-Como 1-1, Serie A Enilive 2026/2027: Christian Pulisic MVP | AC Milan",
-    "u": "https://www.acmilan.com/it/news/articoli/awards/2026-12-20/pulisic-mvp-di-milan-como"
    }
   ],
   "cantu": [
@@ -364,14 +364,19 @@
   ],
   "como": [
    {
-    "d": "2026-12-29",
-    "t": "UEFA CHAMPIONS LEAGUE | Como 1907 vs Paris Saint-Germain | Prima fase di vendita",
-    "u": "https://comofootball.com/uefa-champions-league-como-1907-vs-paris-saint-germain-prima-fase-di-vendita/"
+    "d": "2026-12-30",
+    "t": "Riccardo Cassano prolunga il suo contratto con il Como 1907 fino al 2029",
+    "u": "https://comofootball.com/riccardo-cassano-prolunga-il-suo-contratto-con-il-como-1907-fino-al-2029/"
    },
    {
-    "d": "2026-12-21",
-    "t": "Como 1907 - Lazio | Info e modalità di vendita",
-    "u": "https://comofootball.com/como-1907-lazio-info-e-modalita-di-vendita/"
+    "d": "2026-12-30",
+    "t": "Como Nuoto e Como 1907 gestiranno la Piscina Sinigaglia",
+    "u": "https://comofootball.com/como-nuoto-e-como-1907-gestiranno-la-piscina-sinigaglia/"
+   },
+   {
+    "d": "2026-12-24",
+    "t": "Il 2026 del Como 1907, un anno da miglior difesa della Serie A",
+    "u": "https://comofootball.com/il-2026-del-como-1907-un-anno-da-miglior-difesa-della-serie-a/"
    }
   ]
  },
@@ -379,10 +384,45 @@
   "milan": [
    {
     "d": "2026-12-30",
-    "h": "10:47",
+    "h": "17:45",
+    "t": "Calciomercato Milan, Cassano: «Spenderei 80 milioni per Nico Paz, può arrivare al Pallone d'Oro»",
+    "s": "Il Messaggero",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTi04WW5tU2pjWG92SGJuRjZtb2RDaEcwQXh0cUZ6Ry1iRWdoaGZYcGY2QzFmbEQzUTNVbklkS3pJOC1rWlVrU2hrOFItVXVROUt2dFF1LWJzV0x5ZkRhTlVhRXhwdmFOUFh0RFVjaFhqYlphc0lyakVuR0RKUWhZOG1KMTAzN2xzZ2pFdTFIZjNReFVXOEh1aFJhaDdWazlkZ0paMjlSWTBBUlc1cEh3d9IBrgFBVV95cUxQem9VSkM1ZDc3LXkyNUZ5b29RLXJjTXFlZ2hXdUFzOHlMUy1IZXE1dGZMM2FyTGdWamRDYUh1M1B6WTB0ckloLWdZVmdqWndnUDVqcUd4MU42U0RiYjROUlNUNU4zTDY3NGdHY296V1RwVm5FVVJpbmhyREphMm53SWt0dE13WmxYNDFZOU96ZnRWWm1aaXhzQ1VTaERBQzctdHBWWUNObzI5Zm0zdXc?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "13:43",
+    "t": "Live Monza - Milan - Serie A: Punteggi & Highlights Calcio - 02/01/2027",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3pNaXdra3VfT19NN2lXd1RVUU5Iazd1b2Iwam5id0QwdkNqOG1XYmRHVHhxT2MzbHhEcGpSODhFYnhGTWRpdWNvUC1aN09memJ5UWJEbFlYcFhNUE1ES3lBeUdjLTdUQkwyQ0FOc1diVXM5aXFJcWhzOE5sN1pUNnVIMV8weDZRODdaYg?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "13:36",
+    "t": "Milan, come vincere senza bomber: dallo scudetto di Pioli alla Juventus di Conte",
+    "s": "DAZN",
+    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX2VldnpwQldDemZHLVh1elppUDVxYlBTOC0yeGF2bGxIUXdOb21Qd3NRaDFYMWJNRnhnNlIzQnczVU9QenM3ZW00RlJURFB5cTNILUwtc0VFdWdaaS1FUHhHamRWNEFBVDFvRmtWQXVsTVljMjJPal96aDNYc05VWWxTaU9sYXI5M2JReEU4M2VuY1VZQ2xnZVR4d0VYYllPUUhWODJyTzdWSFRPTmNwY2NvS19CemZSUEhYZ1NtMF9sSHI0cU1lT1NRMjJ1cVBkcDlVbU5jR1VJZWM?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "12:56",
+    "t": "Milan, anche Moreira aspetta Endrick: \"Mi piace molto, contento se arriverà\"",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSjlCaXNSSnZlZjJzQ3VjeGxDdEhYNjNNSEJiSWpYSGViS1RpSzdtbzFGbGhseGs4N0E5UlpDdHBKTG1FVGxGcU5GMUJTX2Jpc3llakJ5T0hOZENTb2JLZVBXR2dOYW83cEhWdl9ScTV0b1ZabXd0Y1RVbTEyRzU1UzdEMy1SZmJObjJ2dEtwUFJQM2t1LWJ3RmhmOXRQbzUtT08xTHJTWll6ejFjdkdDSHEtLUJwVi16alRFelZZQ1FUXzZSQy01blpwMGRtZjNvUUlXaWhZd1RrekVWcjM40gF4QVVfeXFMTjQ1R0E2RkgtSG4zVERSQ3BEbkxfbUt0RmVOSUpqaHRMUEUxbDFMVUNabGtjSzZQaWZiYWJCNE9MWkt1ak1DS1B0WjRVUlpmT2hEaUVIdlZJSVRYS0FkbVd1NVRPRFY3OGZSNVU2bWZzeVRsUzdzZ1dS?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "12:10",
     "t": "Dall'area sportiva al calciomercato: i poteri di Krosche al Milan",
     "s": "Calcio e Finanza",
     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXV1bm5wNHl0cE1ndGJnOHpQOGZPc0JjSEF2UV9IV25YVTBPdU1sQjN0YzN1Xy13bzRUVWpOTTByMTJWMGV3TkROTXUtaFFybmtHMUhRbWREVENDbGEta1JMaEhzN2JYTi1yTjBxUVJCcmtaRHAxRno0R3dvLVIxQVlIaWhrY2xEcmxkRzE2RkxDUmQy?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "12:00",
+    "t": "Paolo Maldini: \"Alcuni miei compagni mi dicevano che il Milan era troppo, poi in Inghilterra esplosero\"",
+    "s": "Fanpage",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWm9zOVJRMDZTeFVxZXNDY0pIVmlnVTRFNEs2TE1oMXdydjd0enVjd2pWN2VtWkhYb2NMOHBIWmxUYzVtWU9uck5UUkZrSWFEd3ZHU25oTC1iVFRSZUU1TFlnaTZEcnU1aTRRS08tS2RnQzdYWC1ZS3VmaGltVWw0YjZYb1AyaE5xdnhqVW5IWTRnVkEzT0lhZE51QnVOaWk2OC11SU9ZVkthN2tSNHk0TGdJeGo4OWVWM2IyMTlnTktKOHBfR1NJdTBzSmxxLXZtOFE?oc=5"
    },
    {
     "d": "2026-12-30",
@@ -393,48 +433,20 @@
    },
    {
     "d": "2026-12-30",
-    "h": "05:02",
-    "t": "Milan, 100 milioni per gennaio: 60-70 per Endrick, ma Mourinho frena la cessione",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LYjl1c3pIbWt4WTVxcEYxQUdxbV9VRDA4cldCSDlkZzEyQ0llbHZRN1lzZlBrc2ZBNXZxZXBYM3hkUXpsaF9SM2xIYXBqeWc?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "03:46",
-    "t": "Diallo vuole ritrovare Amorim: il Milan ha solo chiamato, anche Atletico e PSG chiedono",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jRjVRcndWZFVFTlc5QU9tckVfQ0IzVnNzUHJCVmJVeGpXOHVScF9FNldlM1VDYXBVOExucTQ3ejlranlOMTNjbGt0VWk0d2NhU0MxTTk0UQ?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "03:32",
-    "t": "Amad Diallo, 4 panchine nelle ultime 5 gare: Psg, Milan e Atletico Madrid chiedono informazioni",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93UHFNMlRHa1pmcm1yaEN3bHlZTjEta1lJbVZzNTVROVZMUDNudlpzYWk5WVJxN1Q3UjVHLUJFUEJ4aVJJUWF3aDIxRFU1aXc?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "02:47",
-    "t": "Tare: «Milan, servono due innesti per lo scudetto»",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04WjNKWGw3S2Q4cFkxOVJQRk1OWnRnaWlfbmZfNFBOWkExazl5Wm9UZnB6NVJKQkpMRnJ0anFkalJVdm5rTUZ4QUpOZVhwOEU?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "00:39",
-    "t": "Milan, Amad improbabile: caccia a Endrick molto reale",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rSklfYmRkUVVNTUR6eGZBZWg1bE1xRUtMUU5NSE1mZ2RFZTR3RTg4NmN5SXNSU3VraUYxazN0SjVUMGJYRTNvYXBKVmNvVmVpaUZyMUVwWQ?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "00:36",
-    "t": "Milan, l'insider: Ganiou possibile a gennaio, ma Tiago Gabriel è più probabile",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6SGsxR1BDM1JCUEVhN0V5RXlpM3pTNWp6SDJJcnlCeVJmXzNhWkVFa2VULXR4bUxhWjFtb1hQMHhGSmN2MWxELUY0d3dhNGFScjNLT2JJZw?oc=5"
+    "h": "09:51",
+    "t": "Gonçalo Ramos: \"Orgoglioso dell'investimento del Milan, ma avrei potuto segnare di più...\"",
+    "s": "Gianluca Di Marzio",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1lVQWdRWGVhMjljOUFKQzVRY19mb2JfTVp0LW8tSlg1T1FIcm5zc0c3TEd5S0pfMEVqZEZJcEM4aW5qV3hKaGhqeXhWM0tUN3hFMmQ5MVYyQ1ZINW1IVk9CQm9hZWdPUmN0RVR3VUREZnVRdktBZ1U0QmxVTDF4VFprdnd5U0g5QXc?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-30",
+    "h": "17:45",
+    "t": "Pallacanestro Cantù, Brotto crede nella rimonta: «Finché non è finita non è finita»",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT1pDeUdxTEZoQmRZZFFNRk1EYXZMaFhoQ0RDZXhfZjRCZFpydy04MDJuRDRvSDRYTWwxWGVvNnIwcm5IZ3BIR1c4TjhwNmJ0b1AxaWNsUnBEVkVpMTlkRVBrMkpfY1IxUnZISjRXX0lYcVo1cGZoLXJhb0pXaUdja1h1V2ZoSmV3c3p1NVdMMHBLVGxHZm1aOWFuOXp2bUM5MUxUckswaFlTSEpwMU1QdnFNc3FKMHpJWmhvaFh2c1FrM3daSTl3?oc=5"
+   },
    {
     "d": "2026-12-30",
     "h": "10:07",
@@ -483,71 +495,64 @@
     "t": "BM IN EDICOLA | Da Cantù a Capitol Hill: il lungo viaggio di Josh Turek",
     "s": "Basket Magazine",
     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NdmFtOU1MWUhYd09uclZfaUJrOUp6UGxDdmRQVXd6bDdUaldSaWgxOUhzb3N3MlJGYUZRVmZ0ejNRUHA0UkNqeHRNc2pkMm1CUUNTVXBjUlhwN0pSWmtQdEx5Q05SMWZPWi1pX0p2SG5Bdw?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "11:44",
-    "t": "Ribaltone Cantù: l’amarezza di Roberto Allievi",
-    "s": "Sportal.it",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzBjeGozQ2pUd1NQTk1ZUlZJdUNqbUJ1NWYzTXNNalY4a1hab0h4clZCSWJYVDlGdEEtZDJQNkt3aUowaGJYVkJvcWVZcVJTYldBNjRITlRCVmQyMkZsSEdyN3RQQ1hMNkQySk1OVTJnaFZrYWRvSm84OUdJZTRfZ20yM3hKZjIwbmFTYnJReTd5MDNZNWltSksxNA?oc=5"
    }
   ],
   "como": [
    {
     "d": "2026-12-30",
-    "h": "10:30",
-    "t": "Douvikas: \"A Como mi sento a casa. Che connessione con Nico Paz\". E poi elogia Fabregas",
-    "s": "Corriere dello Sport",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNakFpeXVQd2VpelQ2ek9iYUhTVmhhRFJWdVpDRGtMeEp0YzhrRnVEbHQ4MWlPR1Naa1d0WHdUb2E5ZFVWZzJlaFFZNmoxM2E4cW04NE15aFZtWktySm84d0ZPQ21jblJnclhLcm1icl9hQkpGZXZXTWRYZWRjbFE4QjZCRm02ODJqb2VwMC1mRzJHQmRmTXROVXB4dFhvdENzdVVRdFIyenVuLWd5amp4WTlhNlFndm1iMG1XMTZYZkRGRFB5b05uQ0tlcWJ6bW5rMHpHWHhQS2R0R1d6bmZpcTdSMzhpTEsyZDI2STl5al9UeDFi0gH3AUFVX3lxTFBpUjNGUWpPVkROemdmYVNxdENLV2FRSnVJUFRWcWpqazBwR1JybXJaX09wQnVNM3duMGpJamFCQ0hxb3p4bjl1UHZlVTV4SGEwYXBja2t1VHRiWEktajZ1VFM1YlRjbVpueDRZaDZqN1Z2UXJzVDhCTXJuYUF5dVhlaE5FeWlvT1o5WlNSVFJka3FNczk3bTNPYkxuT1lSa3Bvdm1hTmJ4dEFoTnRlZDNZTXdqODRBM2pldkdrUXhySWYzQzJDNVJDWmZLX2RUSVd4NVl1RjNWRzZmZngyNXBsOElta2lQRVBjLUFEaFBBclMwdEM5akk?oc=5"
+    "h": "18:50",
+    "t": "Como 1907 e Como Nuoto insieme per la piscina Sinigaglia: assegnata la nuova gestione",
+    "s": "www.calciocomo.it",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3hYaHExRklINmVjWGliWXRoblAzRXJKRFIwWVVMWFZuNEtpNFNLSWRWcmc5VEluMmMyeE1PYWx5ZkpJZ0ZHN0ZQUWpic0dCemJyenh1ZlY4eXhldnhjNnJzekx1LUVycWJabENiTXNxdGNKZnJKV2tpbEZVNm41bTNZWjEza1U3UFA1alZIdloyV3VEWTQydU1ZMDBDb01EaXdMMUpEa0JwbVBEUW5WMQ?oc=5"
    },
    {
     "d": "2026-12-30",
-    "h": "10:16",
+    "h": "18:16",
     "t": "La Barba al Palo - Inter-Como: ore 18, lezione di calcio",
     "s": "La Gazzetta del Mezzogiorno",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzR1T19uUDlxeVZUdjZiLTdRV1VjQU5FeDBXeTNmaW13eTZKb3R2TXlsaE9lcFlFSkYta05USVotVWxNQmdZcEZIOGM3MU9EN2ZNMmFHMTNZZ0FfYTkxeU9BWjhtS1Qtd3FEVGhMS1MzdFFhcjB5YUpzTF9YMGpqcWlWcEJPbGl2cjJFX1l3UkZVMWcxVHIyeHp2ZmlkVWQ0aTBaWW4yWUo1OWlxZ2MxSmF5OEFvTlVDR013S1F3?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeW5uVWE5RHdYX05XUDV0aXpPTmNQVUx3M0pSU3htMUdBTVZVaDhJbTVGR1M2UEk0LXNSN0tCZGNNWnBoNS1LYzJQenl4VXh0TkZ3V3Npa2RGVHBKUlVWMExDRDdTUFZpdTlDWkdRWVpEMGwyeFlLRVlOVGpxeERuSTgzX3FZUGVxVkdvVjhFYUxIdURwYVVXU29tdTZxYnBhQmZfd19kZlpPQnl2dm96R0RPWUdkbW5RRm5IWTVn?oc=5"
    },
    {
     "d": "2026-12-30",
-    "h": "09:04",
-    "t": "Dove vedere tutte le partite del Como in Serie A, Champions League e Coppa Italia in tv e in streaming: programmazione e costi degli abbonamenti",
-    "s": "Goal.com",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEpycDQzWFB1X0p4UlBHQWs0S0VCeWpKMFhWNnRENXlHcVNDTE1FVW40SzdWWk5MSmVCbG1WYlI1MnAwZXFIQlNERFdycDVCVzlqdHFUaHBTR1hpNDV6UFdfQWV0V1FMSEZ6alNWR09Db1J5Vmt0ekxFV3BkOUdqekNLYTFnSFU1WE9jOUd0WkN4d1U?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "07:48",
-    "t": "Como 1907 scende in campo per lo Spazio Gloria: un contributo per riaprire il cinema nel 2027",
-    "s": "QuiComo",
-    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQTE2Z2hSOHduVXByOGpyZTgyR240VjNsNzRoSThITzBNSDVnTGNGTlk5LVIxRGtDLUdCcWpESjdPWnZrb2FLOFNCUWlad010VXFYT21zaVFYMTR6WGhvdjR0alBILTN1bUJZaVpVZXJCVUpDd3JrUXdhZUhDN3dfSm9YcktwYkdxV2VjLXNDbllPZFBaS3ZVbjJuTFgxUHZDSEpMWTdqNzVnZw?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "23:17",
-    "t": "Amoruso: «Lazio e Como sono le due squadre più in fiducia»",
-    "s": "懂球帝",
-    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0VXQ2aVJEMEpUZHlMcWNVeFppNUZubDV1bGdKNVpzaEI5M0ZRYW1OeG1uN1pKVV9DSzE0UUlBbUhwMHpGX0xBQUhLMkNMbzQ?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "19:40",
-    "t": "Como, la normalità di un passo falso: le grandi d’Europa non fanno eccezione",
-    "s": "www.calciocomo.it",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdExETXFQX2g4VnpiY0dUX2U1Um1fZ3JRVVVQX0xpSGpvRVFMUExIN0RUekdzM0tTRnB0QnhKRW1NbEpJMnU5M0tMMVFEYmx6eTF4N2dTOUVZa2RXR2YtSm5PRzd4WjN5bkl6RnVvVVM0VGxfbVpMTXRTdlRUWXEwNDI5T0ZvZHRDUUZSb0hGQkJ6VWRna1FLaDVTRUw3bXQ0SlE?oc=5"
-   },
-   {
-    "d": "2026-12-29",
-    "h": "18:53",
-    "t": "Il Como recupera Jesus Rodriguez per il Lecce",
+    "h": "17:00",
+    "t": "Como-Lecce: probabili formazioni e dove vederla",
     "s": "Calcio Lecce",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEY2UTE0LTV2VGFDc00tTTFrTHNIUFZ0cU54enFnM0NwM3g2bjYxUDY3TXduMVl2RkZOZTJxemg3YVZGUHNGVHlJUlpoaWZCZS1fRXcxRUZoU25QT004eEdEVU9BZGNfTm9BLWtrM0s1N2VTN05kU0V3TXhYRzBwNjJxNHBOV3ZyTGtRZQ?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQkZ5UnRtYUNCNnAyQnpkUGxoc0RuWkhrQ0NJbGs4cUtnMVRhZ0pPeGp5ZHVkMVZzOWV0RlNDc0o0eHRjT3N0c3NoQl8wVFAyckh0NG5QZUFhOEUtUl9nWjFuSS1mdXBIQ2dRS05fQ1dPWDk4ZzljMHJtM2hwWUlYUmFVTVpxWS1UM0xhYzNqWnU?oc=5"
    },
    {
-    "d": "2026-12-29",
-    "h": "18:10",
-    "t": "Jesus Rodriguez, Baturina o Caqueret: Fabregas ritrova lo spagnolo, ora chi gioca nel Como?",
-    "s": "Goal.com",
-    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekFGNzhoR2F5ejVlaWZ1dEdsaEd3bGpob0MzNXJWdV9wTm5WZ0NBZFJWT1JlejBYTWJudzcweDhyOVlOcUZubEJYSGFWS19JZHN4X1FVaVk5RmI3NjNhR0xhRlBKNl80aGV6RnYzMUdqY05UdnBGSHlMaDE0aDNGdkZjSmthQUEzTkFsTElZWFI2cXdvU0tIbHQycUU1LVFJM2hDM2kwb0ozZU1LblZqbDJaaXdYMi1TYUNTWENqR1Q2MU9Xck05LXdtdUJDd3BNRjRZWHN3?oc=5"
+    "d": "2026-12-30",
+    "h": "15:27",
+    "t": "Como Nuoto e Como 1907 gestiranno insieme la piscina Sinigaglia",
+    "s": "La Provincia di Como",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWkZzN2hRWHdqMTJXdGdEdnZmaFQ1MmVIeWRRR2pxaDVGLUx1RVpXRmhNYVBMeTdscEZDZE40bXVkWTloRWw0b3lqdXFaRThURzhKOVBYQmlMbkIxZlFPeGhJaHlURndLOFczOE1LLXN1RGJuaDNQcllVeUpLTDFRSlVfUVlBTTRWN0xYVkRGcnNLOUU5TkJlMmFHeU9sVkM1bWJhbXlpOUxOXzlzOElHZXBJdnZpRGx1MVBvelV1RQ?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "14:46",
+    "t": "Como, Yan Couto: \"Il gol? Mi auguro di farlo presto\"",
+    "s": "Calcio Lecce",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDlLVFp3eHZka0Fza2VGQm8xUENENWFDb2I2eGpOSU1MV1VsU2lDWmZyMk1KSFF5X0pUNWhLcFpHT2hUVmZqQ19Jd2JwNjRPVmhwbEJuSDFOZkphSDNxVzNPWnFOSGlYQmFmeHNTMUNuWXYtcm5HWHQtdFRRNV92UTZTVHNnVHU1aDZXbHJOVQ?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "13:53",
+    "t": "La piscina Sinigaglia alla Como Nuoto e al Como 1907: offerta da 78mila euro all'anno",
+    "s": "QuiComo",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUY4NFUwcFBzbE5ZTFBaU0RxdjdiX1hESzJPNEFMZHFUbjZjZHllSVBKSFNIYnNvVWlyM29Zb1d1N1JMcHN5UnJQajM1OXNtZy0xWUNSTHNhTUFlaWtVYU93cHNUaHRXRmpMZ2poN01kT2NkOUthUWQtYUFOS2p0NlVXYk4zUTJHeE1NQzRiNVREWmJ3Njh3N0VnUlNLRDRiWmM4ZzFhRzhvZ2VTZ2ZvZHZTQ3ZpRXdoVGR1LWFGSQ?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "13:48",
+    "t": "Live Como - Lecce - Serie A: Punteggi & Highlights Calcio - 03/01/2027",
+    "s": "Eurosport.it",
+    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTFBxeUJlQnhaZERjWkNESm1WYzBzaWZkM3VXRWxpNmxqSWk2TV9sRmpIbkVYeVBxTFlCNkJSNi0wV2o5Mk9EWjUxaEpfa1MxRFJ1dmZhZnNMbGtuSHQtZTA4SEpIdE5jdFVSOXJscXlCeDhrYlJJWG9ONHFBNVpOYUE1S0dwekJCb0kw?oc=5"
+   },
+   {
+    "d": "2026-12-30",
+    "h": "13:00",
+    "t": "Como 1907, un 2026 da record: miglior difesa della Serie A e solidità europea",
+    "s": "www.calciocomo.it",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmZqUV9LVURUbVVlRXR0eDdTUUxuZ21sTnkwN0djU2tjeEQ0UXVPQkltdHY3eU1USnFXWV9uazJSZXQyYk81dkIwTjdTekJOU1Q4bDNfUWR3eFpZb1E4UTktSmJYT0NuRm1JQ1QwQldLb0RaMUFXVXZqVGZNUFkxSlFJNWY0SExvY0tyVmJ6VWllMW0yb3hCT1R1eWE2NU1rR2k1UQ?oc=5"
    }
   ]
  },
@@ -1087,7 +1092,7 @@
    ]
   }
  },
- "updated": "2026-12-30T10:34:16+00:00",
+ "updated": "2026-12-30T17:57:24+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
@@ -1096,7 +1101,7 @@
   "cantu 30 partite {'pos': 16, 'pts': 2, 'g': 13, 'up': {'n': 'Scafati', 'pos': 15, 'pts': 6}, 'dn': None}",
   "notizie milan 3",
   "notizie cantu 3",
-  "notizie como 2",
+  "notizie como 3",
   "stampa milan 8",
   "stampa cantu 8",
   "stampa como 8",
