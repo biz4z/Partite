@@ -500,6 +500,13 @@
   "como": [
    {
     "d": "2026-12-30",
+    "h": "20:00",
+    "t": "UFFICIALE – Il Como blinda Cassano: nuovo contratto fino al 2029",
+    "s": "www.calciocomo.it",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeWRqbW1aM2JfYTF4U3QyOGZWeW9YZE9ZRFdUSzl0eDlYaFRCd0pyRE4tSVZLcE1qLWhwYzh1MDBsblZpcGszdTlVWkg0ajFaQlduNHZLWHl0N19wY2d0bkJHQ2hyVWJqbmpkRklWa2tEdUg1YVphRFI3LXJka0NKSnIyYk5CcUlUTVZDc2NzaVd4UQ?oc=5"
+   },
+   {
+    "d": "2026-12-30",
     "h": "18:50",
     "t": "Como 1907 e Como Nuoto insieme per la piscina Sinigaglia: assegnata la nuova gestione",
     "s": "www.calciocomo.it",
@@ -546,13 +553,6 @@
     "t": "Calabro, contro il Como un precedente con vittoria al Sinigaglia",
     "s": "Calcio Lecce",
     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0ZLTENTanJhVU8wUExXZ3BpZUpKeHpKT0JzczVaZTR3blJBUzkwNVJsUGFRa2Y3LVdPWE9yTkhPYXZpYXk2azNNbjE4RXd2OFFDXzhCVWFNd0lSYWNFOUdCQUZWNlJMdExpRUZwU2pfN1VXQVFBaWdIZEpGMjhjYWZsN19MUUFxRGRBaDMweXhTT0UzczJNRjJsLVNhOFc2VTVPQQ?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "15:00",
-    "t": "Como Nuoto e Como 1907 gestiranno la Piscina Sinigaglia",
-    "s": "Como 1907",
-    "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSUIyNzhnQU5IRUFwWHpZcVFwbDhKcWhDdHJQejR2YjBPRElKSUxfdy1HQ3YweFB3N2VpejdueHNSdVBET2tXSVBUR1JCMXhXMGg1QzJWM1N6NFRsWksyZWN3MGdJYlpkQUIyNEVxNUMyQXhtMWlnWVdJbWpBYVp6YkoweWhvNnhz?oc=5"
    }
   ]
  },
@@ -1092,7 +1092,7 @@
    ]
   }
  },
- "updated": "2026-12-30T23:17:22+00:00",
+ "updated": "2026-12-31T03:44:19+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
