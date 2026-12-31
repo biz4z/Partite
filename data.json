@@ -347,6 +347,11 @@
   ],
   "cantu": [
    {
+    "d": "2026-12-31",
+    "t": "Gli ex di Cantù-Treviso",
+    "u": "https://pallacanestrocantu.com/gli-ex-di-cantu-treviso/"
+   },
+   {
     "d": "2026-12-30",
     "t": "Cantù-Treviso APRE il 2027",
     "u": "https://pallacanestrocantu.com/cantu-treviso-apre-il-2027/"
@@ -355,11 +360,6 @@
     "d": "2026-12-28",
     "t": "Andrea Tagliabue nominato Amministratore Unico di Pallacanestro Cantù",
     "u": "https://pallacanestrocantu.com/andrea-tagliabue-nominato-amministratore-unico-di-pallacanestro-cantu/"
-   },
-   {
-    "d": "2026-12-27",
-    "t": "Brotto: “Nella ripresa è cambiata l’inerzia”",
-    "u": "https://pallacanestrocantu.com/brotto-nella-ripresa-e-cambiata-linerzia/"
    }
   ],
   "como": [
@@ -383,63 +383,91 @@
  "press": {
   "milan": [
    {
-    "d": "2026-12-30",
-    "h": "18:40",
-    "t": "Dall'area sportiva al calciomercato: i poteri di Krosche al Milan",
-    "s": "Calcio e Finanza",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXV1bm5wNHl0cE1ndGJnOHpQOGZPc0JjSEF2UV9IV25YVTBPdU1sQjN0YzN1Xy13bzRUVWpOTTByMTJWMGV3TkROTXUtaFFybmtHMUhRbWREVENDbGEta1JMaEhzN2JYTi1yTjBxUVJCcmtaRHAxRno0R3dvLVIxQVlIaWhrY2xEcmxkRzE2RkxDUmQy?oc=5"
+    "d": "2026-12-31",
+    "h": "11:20",
+    "t": "Serie A: Endrick salta l'allenamento per una botta, il Milan monitora l'infortunio",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEaWVlMGxHZUJPQkRwYnJ0Y2xMeWQ2NW1OeXQwWlpDYXJqYlpoTmkyeHByZkFZbnBlU1FpUDdzLVFHblV5MVFTTjMzOFRmZzRVNVlUOVlSaw?oc=5"
    },
    {
-    "d": "2026-12-30",
-    "h": "17:54",
-    "t": "Da Lukaku ad Amad Diallo-Milan: le 5 trattative che vi siete persi oggi (30/12)",
-    "s": "Eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPX3dSOFVHQklFYVhLUmhCMVRSMGVRN0lBWERMRGhwa1lCd1dxRUFKUVdpRV82b25pN2ZacGJ2bTZ2cFBPaUI0cHRVUjlqTmx6OGM5UTFYejdGNnNIZVItLV9BeVNXUW53aHMwQVpqN2hHcVNCeXBLbkVKcmZ4Uy1odURKc0doV1VTZXlFMDlJOTlFcVJxamR0WW92alBIR2NTWGFRZmxJZm1ZcGlkZ3hOUEFQX2xrUC1JaFRJSXl2RGotVTNncWhranJnWVc0ekxXYzdxcllXdnpmS1RXUGJqUUpGUE0welVXMTJhNElVYTNuN2ozdGtCdEhiTXZuUmxoazBEUURfTExFRXhEMkVnX0tXMWxvVmI4d0E4SnVLQnptX3ZodVdVZml4NTA3d3p5UjJwM3h1OXRSQ2t0QWc?oc=5"
+    "d": "2026-12-31",
+    "h": "09:34",
+    "t": "Cagliari, chiesto al Milan Camarda in prestito per 18 mesi: fino al termine della stagione 2027/28",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81WWRuYkowTFlHN0FHOWU1YkRhbTYyNWM5QURfQ3NpTmdYOG8zekp4V1hLc0hJSEhfNGdiZzFGdF8zSWFwa3JZdDZNYVNRNUU?oc=5"
    },
    {
-    "d": "2026-12-30",
-    "h": "17:45",
-    "t": "Calciomercato Milan, Cassano: «Spenderei 80 milioni per Nico Paz, può arrivare al Pallone d'Oro»",
-    "s": "Il Messaggero",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTi04WW5tU2pjWG92SGJuRjZtb2RDaEcwQXh0cUZ6Ry1iRWdoaGZYcGY2QzFmbEQzUTNVbklkS3pJOC1rWlVrU2hrOFItVXVROUt2dFF1LWJzV0x5ZkRhTlVhRXhwdmFOUFh0RFVjaFhqYlphc0lyakVuR0RKUWhZOG1KMTAzN2xzZ2pFdTFIZjNReFVXOEh1aFJhaDdWazlkZ0paMjlSWTBBUlc1cEh3d9IBrgFBVV95cUxQem9VSkM1ZDc3LXkyNUZ5b29RLXJjTXFlZ2hXdUFzOHlMUy1IZXE1dGZMM2FyTGdWamRDYUh1M1B6WTB0ckloLWdZVmdqWndnUDVqcUd4MU42U0RiYjROUlNUNU4zTDY3NGdHY296V1RwVm5FVVJpbmhyREphMm53SWt0dE13WmxYNDFZOU96ZnRWWm1aaXhzQ1VTaERBQzctdHBWWUNObzI5Zm0zdXc?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "13:43",
-    "t": "Live Monza - Milan - Serie A: Punteggi & Highlights Calcio - 02/01/2027",
-    "s": "Eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3pNaXdra3VfT19NN2lXd1RVUU5Iazd1b2Iwam5id0QwdkNqOG1XYmRHVHhxT2MzbHhEcGpSODhFYnhGTWRpdWNvUC1aN09memJ5UWJEbFlYcFhNUE1ES3lBeUdjLTdUQkwyQ0FOc1diVXM5aXFJcWhzOE5sN1pUNnVIMV8weDZRODdaYg?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "13:42",
-    "t": "Monza-Milan: probabili formazioni e statistiche",
-    "s": "Eurosport.it",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGNNYTBsc1RZRmY5VjZnMjdtRmg1ZlRYY2pNYVhIclpkTzhYWTNOd0diTWVucTQwNzFBQWJmSXA4XzJNOVktaG5FRm9Hbk5JT3FON0oxcVU1WFpTeWNkMlU1V0NLdUJRTUxJVGo4aXJkc1VSMG9hWmVMaE9pblhybzFZUTM3Q0xCVmFmWlZQQWZJMFVzdnJUaFZhZmw5Uy0tMlJwb0JsZWxPM3BHbGEwZ0Z3SS1tVVNLeFVpckFsdkttTGk0ckhFN3hiOUtRcW8wQlpRbjd0QQ?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "13:36",
-    "t": "Milan, come vincere senza bomber: dallo scudetto di Pioli alla Juventus di Conte",
-    "s": "DAZN",
-    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX2VldnpwQldDemZHLVh1elppUDVxYlBTOC0yeGF2bGxIUXdOb21Qd3NRaDFYMWJNRnhnNlIzQnczVU9QenM3ZW00RlJURFB5cTNILUwtc0VFdWdaaS1FUHhHamRWNEFBVDFvRmtWQXVsTVljMjJPal96aDNYc05VWWxTaU9sYXI5M2JReEU4M2VuY1VZQ2xnZVR4d0VYYllPUUhWODJyTzdWSFRPTmNwY2NvS19CemZSUEhYZ1NtMF9sSHI0cU1lT1NRMjJ1cVBkcDlVbU5jR1VJZWM?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "12:56",
-    "t": "Milan, anche Moreira aspetta Endrick: \"Mi piace molto, contento se arriverà\"",
+    "d": "2026-12-31",
+    "h": "09:21",
+    "t": "Pulisic: \"Il Milan è casa, devo vincere. E mio nonno stravedeva per Modric\"",
     "s": "Sportmediaset",
-    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSjlCaXNSSnZlZjJzQ3VjeGxDdEhYNjNNSEJiSWpYSGViS1RpSzdtbzFGbGhseGs4N0E5UlpDdHBKTG1FVGxGcU5GMUJTX2Jpc3llakJ5T0hOZENTb2JLZVBXR2dOYW83cEhWdl9ScTV0b1ZabXd0Y1RVbTEyRzU1UzdEMy1SZmJObjJ2dEtwUFJQM2t1LWJ3RmhmOXRQbzUtT08xTHJTWll6ejFjdkdDSHEtLUJwVi16alRFelZZQ1FUXzZSQy01blpwMGRtZjNvUUlXaWhZd1RrekVWcjM40gF4QVVfeXFMTjQ1R0E2RkgtSG4zVERSQ3BEbkxfbUt0RmVOSUpqaHRMUEUxbDFMVUNabGtjSzZQaWZiYWJCNE9MWkt1ak1DS1B0WjRVUlpmT2hEaUVIdlZJSVRYS0FkbVd1NVRPRFY3OGZSNVU2bWZzeVRsUzdzZ1dS?oc=5"
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnB4X19fUUltcVJhTVdCUEpQTjV1U0llOXE0dTVDQ1Z3V2dUbmNCaGp1MEpETW9aMjNyZGpXbzR2RFF4LW9WVkN0MHZocEpidlZQZHpmbEs0LVo5NkRwRUJwYXZqRDdSOXpLc0dzV2hDUlltLXRKdnNCYkRlRk1BbW5NWnA3TTR0dW1CS3hac0xzNExyUS1ZU2ljMmlHaTFkOW1IZy13YXcyWmJNNkVPaE9UejlKVlJiTHlNX2txY9IBeEFVX3lxTE9Za0tWSDNJT1dWQU9NR0lSTWlQcnVsSGpYS0VHaTd4bUo2WTNLZkQ0S2k4Mk1WdjVabW80SllzN052NUZwYnh2b2Q3UVhXdEprb3Y3MTNhLTllR0h6YjcxR2Rhc3paRXZ6Yktvb082Uk5EUUlEbTlDWQ?oc=5"
    },
    {
-    "d": "2026-12-30",
-    "h": "12:00",
-    "t": "Paolo Maldini: \"Alcuni miei compagni mi dicevano che il Milan era troppo, poi in Inghilterra esplosero\"",
-    "s": "Fanpage",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWm9zOVJRMDZTeFVxZXNDY0pIVmlnVTRFNEs2TE1oMXdydjd0enVjd2pWN2VtWkhYb2NMOHBIWmxUYzVtWU9uck5UUkZrSWFEd3ZHU25oTC1iVFRSZUU1TFlnaTZEcnU1aTRRS08tS2RnQzdYWC1ZS3VmaGltVWw0YjZYb1AyaE5xdnhqVW5IWTRnVkEzT0lhZE51QnVOaWk2OC11SU9ZVkthN2tSNHk0TGdJeGo4OWVWM2IyMTlnTktKOHBfR1NJdTBzSmxxLXZtOFE?oc=5"
+    "d": "2026-12-31",
+    "h": "09:18",
+    "t": "Monza vs Milan precedenti: 5 successi rossoneri su 6 incroci",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zcmtoc0x4eE1lcHZ5R0Nyb050OGx1UHphbkNaN1czMWNwVnpHcFZwU1lNMUEzMFhUaExmd2lKa1RYcWt0ejBpWGJMTWt4U1k?oc=5"
+   },
+   {
+    "d": "2026-12-31",
+    "h": "09:11",
+    "t": "GdS: Cisse trascina il Milan con 10 gol in 20 partite, pronto l'aumento di stipendio",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Gby1NZVBMS2UtdGFHRGhZVUU1bTM4Q05qcUdQa3MxaVhFR0VLN21zcWRVdXRlWE11YUZGNzFYWGd5Ti1MUG9SQVk0Q3dQZVdFeWlBLTVrbw?oc=5"
+   },
+   {
+    "d": "2026-12-31",
+    "h": "09:09",
+    "t": "Serie A: Rabiot è il miglior marcatore del Milan nel 2026: i rossoneri senza un vero bomber",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MMEl2NWJENXkzdTAxbEJiSTNvV1Q3cHpsR0pzaVV6TzNNaHY2M3FUYlpWNHZqa1RnQUgtLTJCbndDVllhc0pNSm9DWk1LSnU2cjZ0a1VLdw?oc=5"
+   },
+   {
+    "d": "2026-12-31",
+    "h": "08:56",
+    "t": "Pulisic: indossare la maglia del Milan significa puntare in alto",
+    "s": "懂球帝",
+    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ibWpwZnlGSV9sYnNGS2tDYURFWWZBOG5lMXcxUHJvbkxCdVpUZjdtSkFHZGdiTmI2eHhadkpIeklKZnRLalJDd1BxZF9sX3pIWmI2aTJsVQ?oc=5"
+   },
+   {
+    "d": "2026-12-31",
+    "h": "08:33",
+    "t": "Modric e il futuro al Milan: \"Non ho ancora deciso, ma sono felice qui\"",
+    "s": "Sportmediaset",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTdJRnlhUGRxRmQ5ajZFMFJKckVXS0dvaHZJOEc3N2k0aWRMeGJGdmhvaDJyZ3kyenZPWlM1VERCbHUwRThQOFJxOHJtU01BeGJXZ3ZPbG5HY1RXd0NEYlFkTVA2TmdoMmZzdG9hSjBZS2k5T2lSVjJtSnREaEhyZWJOVXhHZEUzZzJIVmtKQ1JxMS1kZUxVcEZBLVc3VkY5Q3pvcFI3LUxBbWpYeUVMVFdfOWNVNEEwTGNiRzE5VdIBeEFVX3lxTE4tT3RSS3QxbmFmMlRJS0ctZ1ROMjF5aFhtODVqV3RYUG1GVjgwR1NyNlFSZmhpVWlDcnJqUmdtZUp5UzJ5WWhTMHhEZWJsNmwwaTBaSU9qRldwVVcxU0pZLVJxamNTY1BuTlllc3VjRkxjUEtFWDJRSg?oc=5"
    }
   ],
   "cantu": [
+   {
+    "d": "2026-12-31",
+    "h": "11:12",
+    "t": "Cantù, Flavio Vanetti sul cambio societario: «Roberto Allievi giubilato senza troppi complimenti",
+    "s": "Sportando",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEd0ZGxndmFENjFzZHlXaC1BVkdpWVlNWmc1VkxrQ0JKXzNVeklCVkZWS2l0S0lzVGRaNTlLVWoyWHN2Z2UtbFFzSkd2aVJwdlMtZTcwMGM3bEdEVUtFLVY3Tk1hZjBOdHJmVHpuc2xSN1RCS3NndlRNTlRKc2VqOTRFdENQNnY0c3pKYzJUc3JES0JTSjd5Skk5c29TOUlhUTRkNzZuQXJTU0VlWGE2TzZDRXZUVUR3MlV4a3oyYlo?oc=5"
+   },
+   {
+    "d": "2026-12-31",
+    "h": "11:11",
+    "t": "Cantù, Davide Moretti e Riccardo Moraschini ancora fuori contro Treviso",
+    "s": "Sportando",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNjlwcHp5SzB3dURWbUYwX1ppeFVvaVoyM1FYUGRrZ3ZLUndKQ01iaF8taUE0S1BSWHowQV9keFBDX2xuRUNuWFdsTlVOSThITF9yYjRSR0tMWHVrc09ZMWpWUTMza0x5dTR6d2lQRVg0cmtWLXdZaFBWdkNMcy1Tc1ZERmZKd29ETlpqUFBPcmo1ak0wUUgtV0kzWTBRNGc0VUE?oc=5"
+   },
+   {
+    "d": "2026-12-31",
+    "h": "09:53",
+    "t": "Corriere della Sera | Cantù, Allievi «giubilato senza troppi complimenti»",
+    "s": "Pianeta Basket",
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNek1VSUtnVDdyQTNaSXFQcGo3QXRITmhlZ1FaZTNFNHpVNWZGWHZYY1pIX2hvbnN2bHpLd1h3bEdJZ292cy1ocHlXZHk5NnZxUUw0UWZUVl9zY3E5LXIzSnRJcXhDZ0RQR1VUN3lFb1ZmSDNadWxDelQxUjluOHJlNzk3U3RtcTRoRGdZcmtEWS1PMVZ2Sl9jU1RySm5nbGdjMnlhejhOVFBOLWlvblJqVmo3NGYtV0Rm?oc=5"
+   },
+   {
+    "d": "2026-12-31",
+    "h": "09:06",
+    "t": "Pallacanestro Cantù, Simone Giofrè verso l’uscita: si cerca un accordo con la proprietà",
+    "s": "Sportando",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWs1N0tRU0I5UWtfZmZEUTV6aGRoWEdmWTAxR1c1TS1FV0YzWFg4QUpvMGR2a3F4ZDVMZDhDc1UzV0QyTlBEYXNPZUdoZ2NndmRrck90VEhaMnlsZFk0WU1sWGhwd3B1a0VubW9qU0s4eE5iUm5TVGpKc1dzTkVIZnFFWUFiRFNZYnJGZHVkYVdJV3lRMm1ybjF6bkI5eVB4S1RFanNVRmYycGw4bVMxQk5uZ24?oc=5"
+   },
    {
     "d": "2026-12-30",
     "h": "19:10",
@@ -467,34 +495,6 @@
     "t": "Cantù, scossone ai vertici: sfiduciato Giofrè, si va verso una nuova governance",
     "s": "Backdoor Podcast",
     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wUUJLalhOOV9VZERUWVQweTIwVmY0QU11OVVTdl92MFB1UGxXY196VTlFZm1uUFF0YjJaaktEUlBhdm9FRWkzaVVnblF0QWNWVjdIeXhoTllaa1dTTTdyU2lnTDJXUlpXMUk4N3BJUDliLXc?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "09:53",
-    "t": "Pallacanestro Cantù, Pier Luigi Marzorati difende Roberto Allievi. La Provincia: «Capro espiatorio",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3NndjllUUEzaTRVN21nOHVXN0xZdk5raC1rX2tWOW5JTmhnTk4xUXgyNnd5cTFzUGlEZXRuV1owZjdnMkFWVFI0OWZQZmtCX2c0dFhoc2ZKbDBTaFc4bnJyaFVzV2lpRzQycWdxcUZhQWJkYzBXNDJZc2RVT2ZJcDFEWmpiYnhtR3BuNElSbmNkZDlGbUVtNXRLTjllZFFSREc0aFFsNW42XzNGMU04aUZyVldpZ0NzLWs4Wk1pTW40UQ?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "09:49",
-    "t": "Pallacanestro Cantù, Simone Giofrè verso la separazione? Più responsabilità per Luca Rossini",
-    "s": "Sportando",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUm9mejNMcGtlYXdEVV9vX29DUHdrTkxxa2xiYmtDaHAtQUI3dE5Mc3paTm5ZSVM1TzJQY0wzVC1DZ0RPN2JnVC11SnhSdWF5WHEyNWhNNjlmOHAwSllzamJRblB3NVBTMHFDX19mWlBnUWdFWWEwdjVQZmZIOENYOHdYWHJQTU85UVEtLU85S0Z1dWRPaE1MMVI3emNleEd2VzFqRzZyakNUNEt6aTRvamRaaTlhS3FSZTNVeQ?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "09:45",
-    "t": "Pallacanestro Cantù, Giofrè verso l'addio? Più poteri a Rossini e Passeri",
-    "s": "Pianeta Basket",
-    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUtxd0duOENpMXhvVDhjXzlyRlpZamZ2UEUtNTh3ZVFzU1I2TjFhVXJnUmQ3QjlLN2I3bmdvSjBiQ0xHenZiRUpPRDdLYUZZUlBjeWVzOFdZZXZ3aVRJQzhlYzdxY1lsc29FSm5NUVNwV0RSZFJBRGRZeDJrWWlla0l4N25zN1VlVkxWYjhlZ0RXRFFnZWxuV3dhVE1SWDdMNDVzZnAwOW9KaW82T1RQVkpPN3ExNlA2aUJj?oc=5"
-   },
-   {
-    "d": "2026-12-30",
-    "h": "08:46",
-    "t": "Pallacanestro Cantù, il cambio non spaventa: «Serviva una società più snella»",
-    "s": "La Provincia di Como",
-    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOazFuamlzRnJJVlpWSlpSN2JuSUduWFAxQWVsa2o5MWVYNEd6N3pDOXR6VzRpR0hiUF9OZ0ZWRkFmeEFNSDJNWWlKTWloR1RlUlFlaFdfSkx2LVR5N01BVU9TTUVTdDNENnRFeGppanF2bUpNVXJySlp0SXNyNzdybkVrdGtpbVdCNnNjejVSQkVRSEdqZUtUYm1KNC1PUWVzeTV4REJkeTBENU9TVTF2UVZRSGpUWE9RbXRUYkM1cExYUDU5eFRIUUIyOFNQQQ?oc=5"
    }
   ],
   "como": [
@@ -831,7 +831,7 @@
   "2027-01-02|Monza – Milan": {
    "1": 21,
    "X": 25,
-   "2": 55
+   "2": 53
   },
   "2027-01-03|Como – Lecce": {
    "1": 74,
@@ -1092,7 +1092,7 @@
    ]
   }
  },
- "updated": "2026-12-31T03:44:19+00:00",
+ "updated": "2026-12-31T11:38:21+00:00",
  "log": [
   "classifica milan 3 35",
   "classifica como 5 33",
@@ -1104,7 +1104,7 @@
   "notizie como 3",
   "stampa milan 8",
   "stampa cantu 8",
-  "stampa como 8",
+  "ERR stampa como HTTP Error 429: Too Many Requests",
   "calendario milan 22 partite future",
   "calendario como 22 partite future",
   "ERR logo cantu HTTP Error 403: Forbidden",
